@@ -7,6 +7,152 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher",
+      "titleOriginal": "Arc’teryx launches its circular platform System 0™, designed by TEACHER",
+      "textOriginal": "System 0™ is a platform that links Arc’teryx ’s products, services, business model and guest experience in a journey towards a circular economy. Its process has five stages: finding preferred materials, designing for durability, prioritising repairability, simplifying circular behaviour and closing the loop. For its launch, Arc’teryx brought in creative product studio TEACHER , which shapes brands through digital products and experiences, to design and develop a dedicated digital experience on arcteryx.com that introduces System 0™ before revealing the brand’s Sperro SV jacket.\n\nSystem 0™ builds on ReBIRD™, a collection of guest services that Arc’teryx established in 2021, including Wash, Repair, Trade-In, Resale and Upcycle. “We see sustainability as a design challenge,” explains Arc’teryx’s Global Creative Director Chris Bright. “The opportunity is to rethink how products are made so they can be repaired, reused and kept in circulation for as long as possible.” Bright continues, “ReBIRD provides the infrastructure to extend the life of products already in the world, while System 0™ pushes that thinking further upstream into how products are designed and manufactured in the first place.”",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-01.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/_2000xAUTO_crop_center-center_85_none/15590978/Arcteryx-System-0-TEACHER-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "System 0™ is a platform that links Arc’teryx ’s products, services, business model and guest experience in a journey towards a circular economy. Its process has five stages: finding preferred materials, designing for durability, prioritising repairability, simplifying circular behaviour and closing the loop. For its launch, Arc’teryx brought in creative product studio TEACHER , which shapes brands through digital products and experiences, to design and develop a dedicated digital experience on arcteryx.com that introduces System 0™ before revealing the brand’s Sperro SV jacket."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-02.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "System 0™ builds on ReBIRD™, a collection of guest services that Arc’teryx established in 2021, including Wash, Repair, Trade-In, Resale and Upcycle. “We see sustainability as a design challenge,” explains Arc’teryx’s Global Creative Director Chris Bright. “The opportunity is to rethink how products are made so they can be repaired, reused and kept in circulation for as long as possible.” Bright continues, “ReBIRD provides the infrastructure to extend the life of products already in the world, while System 0™ pushes that thinking further upstream into how products are designed and manufactured in the first place.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/_2000xAUTO_crop_center-center_85_none/15590982/Arcteryx-System-0-TEACHER-03.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-04.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "With so many interconnected parts, System 0™ would have been hard to explain through conventional product pages. “A dedicated digital experience gave us the flexibility to bring visual and editorial storytelling together, making something technically complex feel approachable and compelling,” Global Brand Design Director JP Burcks tells us. “The challenge was to make the complexity simple to understand without losing its depth.” Arc’teryx had already set the creative direction for System 0™ and worked with forpeople on its strategy and identity, including the System 0™ logotype."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-05.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "For the site, it brought in two studios. TEACHER led the design and development end to end, translating the System 0™ story into a custom storytelling and shopping interface, while Services Généraux defined the art direction and visual world. “We needed to move quickly, and working with smaller, nimble studios meant we could stay lean, make decisions efficiently and avoid the complexity that comes with larger teams,” Burcks notes. Every week, TEACHER combined imagery and videos from Services Généraux with its own prototypes to see how the story was coming together, and the Arc’teryx team helped stress-test ideas, workshop copy and devise graphic treatments for each layout. A collaborative technical handoff and QA process then helped the site launch on a tight, fixed timeline."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/_2000xAUTO_crop_center-center_85_none/15590984/Arcteryx-System-0-TEACHER-06.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-07.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Starting from forpeople’s logotype, TEACHER built an extended visual and interactive world, working closely with Arc’teryx to develop the site’s visual language, storytelling and editorial layouts. “We wanted the experience to feel like a journal of sustainability and discovery, inviting visitors into the research, experimentation and decisions behind the process,” explains Partner Jordan Sowers. The typography uses two typefaces already in Arc’teryx’s brand, the serif ITC Élan and the sans serif Helvetica Now. “With several paths leading visitors into System 0™, it was important that the experience felt like Arc’teryx, while pushing the brand’s digital expression further than ever before,” he adds."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/_2000xAUTO_crop_center-center_85_none/15590987/Arcteryx-System-0-TEACHER-08.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-09.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "In Arc’teryx’s internal documentation of the System 0™ process, TEACHER found an infinity loop in the form of a technical diagram. “Our first instinct was to distil and refine it into a recognisable branded element for System 0™,” Sowers notes. Over many iterations, the studio organised the site around it, presenting the five stages of System 0™ as connected chapters. Each chapter covers one part of the process and ends by pointing visitors to the next, and the final chapter leads back to the first. The loop is “a symbol for circularity, a form of digital wayfinding and an interactive navigation system,” he details. It remains on screen throughout, so visitors can see where they are in the process."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-10.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Prototyping from day one is part of TEACHER’s practice, and the studio moved between motion studies, Figma and code to explore ideas through interaction and test how each one should adapt between desktop and mobile. “Every transition was an opportunity to reinforce the idea of circularity, establish continuity between the five stages and give visitors a sense of orientation as they moved through the experience,” Sowers explains. “My favourite little detail is hovering over the chapters while the fixed infinity loop animates to each step.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/_2000xAUTO_crop_center-center_85_none/15590988/Arcteryx-System-0-TEACHER-11.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "System 0™ launched in late August, and the brand’s Sperro SV jacket followed in early September, so the site shifted from introducing the platform to revealing the jacket. Arc’teryx describes the Sperro SV as its first GORE-TEX PRO ePE jacket made with recycled, recyclable nylon. The site presents it alongside the story of its materials, design decisions and development, with links through to buy it. During the launch campaign, Arc’teryx saw some of the strongest interest it has seen in the brand, including record Google search activity over a comparable period. “The site gave that attention somewhere meaningful to go, creating a home for the story and an opportunity for people to explore the thinking behind System 0™ in greater depth,” Burcks concludes."
+        }
+      ],
+      "caseStudyText": "System 0™ is a platform that links Arc’teryx ’s products, services, business model and guest experience in a journey towards a circular economy. Its process has five stages: finding preferred materials, designing for durability, prioritising repairability, simplifying circular behaviour and closing the loop. For its launch, Arc’teryx brought in creative product studio TEACHER , which shapes brands through digital products and experiences, to design and develop a dedicated digital experience on arcteryx.com that introduces System 0™ before revealing the brand’s Sperro SV jacket.\n\nSystem 0™ builds on ReBIRD™, a collection of guest services that Arc’teryx established in 2021, including Wash, Repair, Trade-In, Resale and Upcycle. “We see sustainability as a design challenge,” explains Arc’teryx’s Global Creative Director Chris Bright. “The opportunity is to rethink how products are made so they can be repaired, reused and kept in circulation for as long as possible.” Bright continues, “ReBIRD provides the infrastructure to extend the life of products already in the world, while System 0™ pushes that thinking further upstream into how products are designed and manufactured in the first place.”\n\nWith so many interconnected parts, System 0™ would have been hard to explain through conventional product pages. “A dedicated digital experience gave us the flexibility to bring visual and editorial storytelling together, making something technically complex feel approachable and compelling,” Global Brand Design Director JP Burcks tells us. “The challenge was to make the complexity simple to understand without losing its depth.” Arc’teryx had already set the creative direction for System 0™ and worked with forpeople on its strategy and identity, including the System 0™ logotype.\n\nFor the site, it brought in two studios. TEACHER led the design and development end to end, translating the System 0™ story into a custom storytelling and shopping interface, while Services Généraux defined the art direction and visual world. “We needed to move quickly, and working with smaller, nimble studios meant we could stay lean, make decisions efficiently and avoid the complexity that comes with larger teams,” Burcks notes. Every week, TEACHER combined imagery and videos from Services Généraux with its own prototypes to see how the story was coming together, and the Arc’teryx team helped stress-test ideas, workshop copy and devise graphic treatments for each layout. A collaborative technical handoff and QA process then helped the site launch on a tight, fixed timeline.\n\nStarting from forpeople’s logotype, TEACHER built an extended visual and interactive world, working closely with Arc’teryx to develop the site’s visual language, storytelling and editorial layouts. “We wanted the experience to feel like a journal of sustainability and discovery, inviting visitors into the research, experimentation and decisions behind the process,” explains Partner Jordan Sowers. The typography uses two typefaces already in Arc’teryx’s brand, the serif ITC Élan and the sans serif Helvetica Now. “With several paths leading visitors into System 0™, it was important that the experience felt like Arc’teryx, while pushing the brand’s digital expression further than ever before,” he adds.\n\nIn Arc’teryx’s internal documentation of the System 0™ process, TEACHER found an infinity loop in the form of a technical diagram. “Our first instinct was to distil and refine it into a recognisable branded element for System 0™,” Sowers notes. Over many iterations, the studio organised the site around it, presenting the five stages of System 0™ as connected chapters. Each chapter covers one part of the process and ends by pointing visitors to the next, and the final chapter leads back to the first. The loop is “a symbol for circularity, a form of digital wayfinding and an interactive navigation system,” he details. It remains on screen throughout, so visitors can see where they are in the process.\n\nPrototyping from day one is part of TEACHER’s practice, and the studio moved between motion studies, Figma and code to explore ideas through interaction and test how each one should adapt between desktop and mobile. “Every transition was an opportunity to reinforce the idea of circularity, establish continuity between the five stages and give visitors a sense of orientation as they moved through the experience,” Sowers explains. “My favourite little detail is hovering over the chapters while the fixed infinity loop animates to each step.”\n\nSystem 0™ launched in late August, and the brand’s Sperro SV jacket followed in early September, so the site shifted from introducing the platform to revealing the jacket. Arc’teryx describes the Sperro SV as its first GORE-TEX PRO ePE jacket made with recycled, recyclable nylon. The site presents it alongside the story of its materials, design decisions and development, with links through to buy it. During the launch campaign, Arc’teryx saw some of the strongest interest it has seen in the brand, including record Google search activity over a comparable period. “The site gave that attention somewhere meaningful to go, creating a home for the story and an opportunity for people to explore the thinking behind System 0™ in greater depth,” Burcks concludes.",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/_2000xAUTO_crop_center-center_85_none/15590978/Arcteryx-System-0-TEACHER-01.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-02.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/_2000xAUTO_crop_center-center_85_none/15590982/Arcteryx-System-0-TEACHER-03.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-04.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-05.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/_2000xAUTO_crop_center-center_85_none/15590984/Arcteryx-System-0-TEACHER-06.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-07.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/_2000xAUTO_crop_center-center_85_none/15590987/Arcteryx-System-0-TEACHER-08.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-09.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/Arcteryx-System-0-TEACHER-10.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher/_2000xAUTO_crop_center-center_85_none/15590988/Arcteryx-System-0-TEACHER-11.webp"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/why-violaine-j%C3%A9r%C3%A9my-gave-leather-goods-house-pol%C3%A8ne-a-serif-wordmark",
       "titleOriginal": "Why Violaine & Jérémy gave leather goods house Polène a serif wordmark",
       "textOriginal": "Polène is a French leather goods house founded in 2016 by three siblings from a family of textile artisans in Normandy. Its bags are designed in Paris and made by the craftsmen of Ubrique, a Spanish town specialising in luxury leather goods, from leather sourced at Spanish and Italian tanneries. By 2023, its reputation had grown well beyond France. Ahead of the launch of its first jewellery and accessories range, planned for June that year, Paris-based creative duo Violaine & Jérémy took on the full redesign of its identity, covering the logo, monogram, pattern, typefaces and colour palette, with applications across packaging, canvas and leather goods. In 2024, after the redesign, L Catterton, the investment fund backed by LVMH, took a minority stake in the house.\n\n“Polène came to our studio, and that first choice says something about the aesthetic direction its team had in mind. Our work is known for being decorative, warm and poetic,” Co-founders Violaine Orsoni and Jérémy Schneider tell us. The duo gave the redesign one guiding intention: “maturity, assurance, elegance.”",
@@ -4105,132 +4251,6 @@ const snapshot={
         {
           "type": "video",
           "url": "https://the-brandidentity.com/uploads/articles/2026/11/studio-kiln-designs-an-identity-for-reset-that-adapts-like-its-app/Reset-Studio-Kiln-08.mp4"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide",
-      "titleOriginal": "COPUS and Kontrapunkt design JUNO the bakery’s cookie brand and site",
-      "textOriginal": "The bakery’s identity started with its white paper bag, “chosen for its instant recognisability in a competitive landscape defined by brown kraft paper,” details Kontrapunkt’s Creative Director Laurits Hanak. “We elevated the white paper to become the canvas of not only the bag, but of the entire brand.” Across every application, Kontrapunkt aims for “as minimal a brand presence as possible, always keeping all brand elements at an absolute minimum.”\n\nThe bakery’s mascot is “inspired by the peacock that accompanies the ancient Roman goddess Juno,” Hanak notes. Its pose is understated, reflecting “meticulous craft but never flashy.” The peacock “is not perfectly geometric in its construction, but has some small quirks here and there to reflect the hands-on approach of JUNO the bakery,” he continues, describing it as “a splash of blue against white packaging and the buttery browns of the pastries.” The brand typeface is Plantin MT Std, chosen for “its beautifully crafted curves and serifs.”",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-06.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-06.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-01.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-02.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The bakery’s identity started with its white paper bag, “chosen for its instant recognisability in a competitive landscape defined by brown kraft paper,” details Kontrapunkt’s Creative Director Laurits Hanak. “We elevated the white paper to become the canvas of not only the bag, but of the entire brand.” Across every application, Kontrapunkt aims for “as minimal a brand presence as possible, always keeping all brand elements at an absolute minimum.”"
-        },
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-04.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-05-online-video-cutter.com.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The bakery’s mascot is “inspired by the peacock that accompanies the ancient Roman goddess Juno,” Hanak notes. Its pose is understated, reflecting “meticulous craft but never flashy.” The peacock “is not perfectly geometric in its construction, but has some small quirks here and there to reflect the hands-on approach of JUNO the bakery,” he continues, describing it as “a splash of blue against white packaging and the buttery browns of the pastries.” The brand typeface is Plantin MT Std, chosen for “its beautifully crafted curves and serifs.”"
-        },
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-03.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-08.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-07-online-video-cutter.com.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“For years, guests have asked us if we ship,” Glaser tells us. “Now,” Kontrapunkt’s Hanak notes, “a digital storefront by COPUS brings the warmth of the Østerbro bakery to friends and followers everywhere.” Partner Carl Kronika wanted the site to feel like “a window into JUNO” – “something simple and clean, almost tactile.” “The goal was that you should almost smell the cardamom before you add anything to your cart,” he adds. Short films open the site and sit between the products and stories. Cut down, they also run on social media. One of them shows the morning queue outside the bakery. “Filmed quietly and without staging, it works like a living postcard that shows the bakery’s energy better than any text or image could,” Kronika notes."
-        },
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-11.jpg"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Photographer Fritz Buziek shot at the bakery, at the production facility and around the neighbourhood. “The direction was warm, bright and sincere,” Kronika details. “Packshots show exactly what you get. Hands at work show the craft behind it.” Close-ups of bakes and ingredients like rose and cardamom “add natural colour to an otherwise calm palette,” he notes."
-        },
-        {
-          "type": "video",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-09-online-video-cutter.com.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-10.jpg"
-        }
-      ],
-      "caseStudyText": "The bakery’s identity started with its white paper bag, “chosen for its instant recognisability in a competitive landscape defined by brown kraft paper,” details Kontrapunkt’s Creative Director Laurits Hanak. “We elevated the white paper to become the canvas of not only the bag, but of the entire brand.” Across every application, Kontrapunkt aims for “as minimal a brand presence as possible, always keeping all brand elements at an absolute minimum.”\n\nThe bakery’s mascot is “inspired by the peacock that accompanies the ancient Roman goddess Juno,” Hanak notes. Its pose is understated, reflecting “meticulous craft but never flashy.” The peacock “is not perfectly geometric in its construction, but has some small quirks here and there to reflect the hands-on approach of JUNO the bakery,” he continues, describing it as “a splash of blue against white packaging and the buttery browns of the pastries.” The brand typeface is Plantin MT Std, chosen for “its beautifully crafted curves and serifs.”\n\n“For years, guests have asked us if we ship,” Glaser tells us. “Now,” Kontrapunkt’s Hanak notes, “a digital storefront by COPUS brings the warmth of the Østerbro bakery to friends and followers everywhere.” Partner Carl Kronika wanted the site to feel like “a window into JUNO” – “something simple and clean, almost tactile.” “The goal was that you should almost smell the cardamom before you add anything to your cart,” he adds. Short films open the site and sit between the products and stories. Cut down, they also run on social media. One of them shows the morning queue outside the bakery. “Filmed quietly and without staging, it works like a living postcard that shows the bakery’s energy better than any text or image could,” Kronika notes.\n\nPhotographer Fritz Buziek shot at the bakery, at the production facility and around the neighbourhood. “The direction was warm, bright and sincere,” Kronika details. “Packshots show exactly what you get. Hands at work show the craft behind it.” Close-ups of bakes and ingredients like rose and cardamom “add natural colour to an otherwise calm palette,” he notes.",
-      "caseStudyMedia": [
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-06.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-01.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-02.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-04.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-05-online-video-cutter.com.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-03.jpg"
-        },
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-08.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-07-online-video-cutter.com.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-11.jpg"
-        },
-        {
-          "type": "video",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-09-online-video-cutter.com.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://the-brandidentity.com/uploads/articles/2026/10/kontrapunkts-packaging-and-copus-site-take-juno-the-bakery-worldwide/JUNO-the-bakery-Kontrapunkt-10.jpg"
         }
       ]
     }
