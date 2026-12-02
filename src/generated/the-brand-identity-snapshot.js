@@ -7,6 +7,349 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible",
+      "titleOriginal": "Office of Overview brands Fermat to frame AI’s role in fashion design",
+      "textOriginal": "The distance between a designer’s sketch and a finished garment is measured in decisions. A change of fabric alters the silhouette. A detail that looks convincing on paper needs to be understood by the person making the sample. Barcelona-based Fermat brings those decisions into a shared AI platform, where fashion teams can turn sketches into realistic renders, explore materials, visualise garments on models and create sample-ready tech packs.\n\nFor Fermat, the challenge was adoption. Designers needed to see how AI could extend their ability to explore an idea while keeping creative judgement in their hands. The businesses buying the platform needed to understand how those decisions would carry through to production. Office of Overview built Fermat’s identity and website around the ambition of ‘closing the gap between idea and garment.’ Drawing on the visual language of garment construction, the London-based strategy and design practice gave that ambition a tangible form through a pattern system, tone of voice and art direction rooted in the work of making clothes.",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-00.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/_2000xAUTO_crop_center-center_85_none/15592694/Fermat-Office-of-Overview-00.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "The distance between a designer’s sketch and a finished garment is measured in decisions. A change of fabric alters the silhouette. A detail that looks convincing on paper needs to be understood by the person making the sample. Barcelona-based Fermat brings those decisions into a shared AI platform, where fashion teams can turn sketches into realistic renders, explore materials, visualise garments on models and create sample-ready tech packs."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-04.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-12.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "For Fermat, the challenge was adoption. Designers needed to see how AI could extend their ability to explore an idea while keeping creative judgement in their hands. The businesses buying the platform needed to understand how those decisions would carry through to production. Office of Overview built Fermat’s identity and website around the ambition of ‘closing the gap between idea and garment.’ Drawing on the visual language of garment construction, the London-based strategy and design practice gave that ambition a tangible form through a pattern system, tone of voice and art direction rooted in the work of making clothes."
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Fermat needed the credibility and confidence of an enterprise technology company while keeping the visual instinct, cultural relevance and creative expression that fashion expects. Lean too corporate and designers would struggle to connect with it; lean too far into fashion and it would risk undercutting how seriously the technology and its commercial proposition are taken. Office of Overview positioned it as a design platform made for fashion."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-05.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "For designers to see a place for AI in the studio, they needed to recognise their own practice in it. Office of Overview took Fermat’s ambition of ‘closing the gap between idea and garment’ as the starting point for the identity. Pattern making gave that idea a visual language. A pattern carries a designer’s intentions into the hands of the person making the garment."
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The link to computing emerged from the practice’s research. “Whilst researching the history of conventional garment and pattern making, we discovered an interesting overlap between machines made to streamline textile manufacturing and the invention of modern computing; they both shared a similar early methodology of analogue punch cards,” explains Design Director Avi Bamra. Office of Overview drew on what it calls “digital stitches and analogue weave cards” to build Fermat’s graphic system, giving an emerging technology a visual identity rooted in fashion’s own history."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-06.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The resulting graphic system is flexible, based on space, proximity and connection. Fermat’s symbol is a stack of blocks that comes in different widths. “We really wanted the logos to embody the creative concept of ‘Closing The Gap’ on the fashion design process: a machine-like system that communicates a strong sense of adaptability and dynamism,” Bamra notes. “It is a platform that works around you to produce the design you wish to create, allowing it to flex and adapt around you and your workflow.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-02.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Being inspired by how textiles are inherently a pattern of individual stitches bound together to create a larger surface area, we implemented that same idea as an art direction treatment as well as a graphic asset across the entire brand; literally creating digital tapestries from individual block ‘stitches,’” he explains. The same stitch motif extends to the block type system, which sets type on coloured blocks and takes its inspiration from textile manufacturing and construction."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-08.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/_2000xAUTO_crop_center-center_85_none/15592592/Fermat-Office-of-Overview-07.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Embodying that same consistent idea of ‘Closing the Gap,’ the Fermat colour palette is a balance between a set of neutral tones that help ground the functional side of the brand with vibrant hues that allow for energy and personality,” Bamra details. The primary typeface is Commercial Type’s Neue Haas Grotesk. “It is a precise and clear sans serif that embodies the sense of a function-first brand, but one that could be expressive in how we used it in layouts,” he continues."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/_2000xAUTO_crop_center-center_85_none/15592595/Fermat-Office-of-Overview-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/_2000xAUTO_crop_center-center_85_none/15592596/Fermat-Office-of-Overview-10.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "In Office of Overview’s words, the art direction “heroes the process.” “It meant giving equal weight to each step in the journey through imagery,” Bamra tells us. In the layouts, process images are paired to show how a particular garment was created, whether that is a smaller slice of the process or the full run from start to finish."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-11.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Motion plays a major role in allowing for the platform to communicate its frictionless functionality,” Bamra notes. “Smooth movement, paired with snappy velocities, create a brand that moves with a machine-like precision.” The tone of voice comes from closing the gap as well – the idea of “two opposites coming together,” as he puts it – and sits on a spectrum between pragmatic and playful that can be dialled up and down to suit more functional touchpoints."
+        }
+      ],
+      "caseStudyText": "The distance between a designer’s sketch and a finished garment is measured in decisions. A change of fabric alters the silhouette. A detail that looks convincing on paper needs to be understood by the person making the sample. Barcelona-based Fermat brings those decisions into a shared AI platform, where fashion teams can turn sketches into realistic renders, explore materials, visualise garments on models and create sample-ready tech packs.\n\nFor Fermat, the challenge was adoption. Designers needed to see how AI could extend their ability to explore an idea while keeping creative judgement in their hands. The businesses buying the platform needed to understand how those decisions would carry through to production. Office of Overview built Fermat’s identity and website around the ambition of ‘closing the gap between idea and garment.’ Drawing on the visual language of garment construction, the London-based strategy and design practice gave that ambition a tangible form through a pattern system, tone of voice and art direction rooted in the work of making clothes.\n\nFermat needed the credibility and confidence of an enterprise technology company while keeping the visual instinct, cultural relevance and creative expression that fashion expects. Lean too corporate and designers would struggle to connect with it; lean too far into fashion and it would risk undercutting how seriously the technology and its commercial proposition are taken. Office of Overview positioned it as a design platform made for fashion.\n\nFor designers to see a place for AI in the studio, they needed to recognise their own practice in it. Office of Overview took Fermat’s ambition of ‘closing the gap between idea and garment’ as the starting point for the identity. Pattern making gave that idea a visual language. A pattern carries a designer’s intentions into the hands of the person making the garment.\n\nThe link to computing emerged from the practice’s research. “Whilst researching the history of conventional garment and pattern making, we discovered an interesting overlap between machines made to streamline textile manufacturing and the invention of modern computing; they both shared a similar early methodology of analogue punch cards,” explains Design Director Avi Bamra. Office of Overview drew on what it calls “digital stitches and analogue weave cards” to build Fermat’s graphic system, giving an emerging technology a visual identity rooted in fashion’s own history.\n\nThe resulting graphic system is flexible, based on space, proximity and connection. Fermat’s symbol is a stack of blocks that comes in different widths. “We really wanted the logos to embody the creative concept of ‘Closing The Gap’ on the fashion design process: a machine-like system that communicates a strong sense of adaptability and dynamism,” Bamra notes. “It is a platform that works around you to produce the design you wish to create, allowing it to flex and adapt around you and your workflow.”\n\n“Being inspired by how textiles are inherently a pattern of individual stitches bound together to create a larger surface area, we implemented that same idea as an art direction treatment as well as a graphic asset across the entire brand; literally creating digital tapestries from individual block ‘stitches,’” he explains. The same stitch motif extends to the block type system, which sets type on coloured blocks and takes its inspiration from textile manufacturing and construction.\n\n“Embodying that same consistent idea of ‘Closing the Gap,’ the Fermat colour palette is a balance between a set of neutral tones that help ground the functional side of the brand with vibrant hues that allow for energy and personality,” Bamra details. The primary typeface is Commercial Type’s Neue Haas Grotesk. “It is a precise and clear sans serif that embodies the sense of a function-first brand, but one that could be expressive in how we used it in layouts,” he continues.\n\nIn Office of Overview’s words, the art direction “heroes the process.” “It meant giving equal weight to each step in the journey through imagery,” Bamra tells us. In the layouts, process images are paired to show how a particular garment was created, whether that is a smaller slice of the process or the full run from start to finish.\n\n“Motion plays a major role in allowing for the platform to communicate its frictionless functionality,” Bamra notes. “Smooth movement, paired with snappy velocities, create a brand that moves with a machine-like precision.” The tone of voice comes from closing the gap as well – the idea of “two opposites coming together,” as he puts it – and sits on a spectrum between pragmatic and playful that can be dialled up and down to suit more functional touchpoints.",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/_2000xAUTO_crop_center-center_85_none/15592694/Fermat-Office-of-Overview-00.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-04.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-12.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-05.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-06.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-02.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-08.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/_2000xAUTO_crop_center-center_85_none/15592592/Fermat-Office-of-Overview-07.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/_2000xAUTO_crop_center-center_85_none/15592595/Fermat-Office-of-Overview-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/_2000xAUTO_crop_center-center_85_none/15592596/Fermat-Office-of-Overview-10.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible/Fermat-Office-of-Overview-11.mp4"
+        }
+      ]
+    },
+    {
+      "canonicalUrl": "https://the-brandidentity.com/project/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds",
+      "titleOriginal": "Mude’s identity for SurrealScapes is made for a tribe of plant nerds",
+      "textOriginal": "SurrealScapes is a Sydney-based landscape design studio run by Managing Director Lucas Bollard and Co-director Alexa Ambrosius, who, while studying horticulture together, found they shared an obsession with plant identification. Its gardens prioritise native plants, chosen for the city’s heat and old, nutrient-poor soil. The pair had already spent about seven years working under the name Succulent Designs Sydney, but when they began developing SurrealScapes, they had little beyond a registered name and a website domain. “We were doing a lot of work, but it was hard to talk about it or describe it,” Bollard tells us. “For a long time, with any of the marketing stuff, we felt like we really struggled to find the words. So that was probably one of the main things we wanted to figure out to begin with, just how to begin talking about ourselves.”\n\nSydney and Canberra-based brand and creative agency Mude was brought in, and after four strategy workshops with the founders it created the identity, a 45-page brand guide, collateral, photography, film, the brand story and values copy, and the website. The brief was to make SurrealScapes’ native-first stance unmistakable and to build a tribe around it.",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-15.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/_2000xAUTO_crop_center-center_85_none/15592318/SurrealScapes-Mude-15.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "SurrealScapes is a Sydney-based landscape design studio run by Managing Director Lucas Bollard and Co-director Alexa Ambrosius, who, while studying horticulture together, found they shared an obsession with plant identification. Its gardens prioritise native plants, chosen for the city’s heat and old, nutrient-poor soil. The pair had already spent about seven years working under the name Succulent Designs Sydney, but when they began developing SurrealScapes, they had little beyond a registered name and a website domain. “We were doing a lot of work, but it was hard to talk about it or describe it,” Bollard tells us. “For a long time, with any of the marketing stuff, we felt like we really struggled to find the words. So that was probably one of the main things we wanted to figure out to begin with, just how to begin talking about ourselves.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-14.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Sydney and Canberra-based brand and creative agency Mude was brought in, and after four strategy workshops with the founders it created the identity, a 45-page brand guide, collateral, photography, film, the brand story and values copy, and the website. The brief was to make SurrealScapes’ native-first stance unmistakable and to build a tribe around it."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-02.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The way the founders tell it, the landscaping industry sells luxury and modernity, choosing white-and-gold finishes and arches because they look good at handover, and filling beds with European and exotic plants. A lot of gardens, they add, get ripped out and done again every five years or so. SurrealScapes puts natives first instead, so that a garden will look better in five years than it does on the day it goes in. In the founders’ account, plant knowledge is also the part a lot of people tend to switch off at, which is how two qualified horticulturists ended up lumped in with maintenance crews. The tribe they want to build is made up of people with a bit of the plant nerd in them."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-05.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Mude began with six creative territories, narrowed them to three directions and made a mood board for each. The founders asked for all three to be brought together. The first board was surreal and whimsical, with hazy garden photography and film grain. The second was geometric and contemporary, with big cut-out leaf shapes, and the third was dark and edgy, with grainy macro shots of protea and cactus, thin framing lines and data labels. The identity takes its base from the first, its geometric mark from the second and an edgier, futurist streak from the third. Its main reference is Banks’ Florilegium, the 738 copperplate engravings made from Sydney Parkinson’s drawings of the plants Joseph Banks collected on Cook’s first voyage. Mude crossed it with plant-ID software and the deliberate blur of pictorialist photography, the turn-of-the-century movement that softened its focus on purpose so photographs would look more like paintings. Mude also looked to “old botanical manuals and field notebooks where a naturalist would draw a plant and then pick apart every bit of it,” explains Founder & Creative Director Ben Develin. “That was one of the first references we pulled for the mood boards, because it captures how deep the founders go on plants, the nerdiness and the actual knowledge all in one image.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-06-new.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The founders wanted SurrealScapes to talk about the environment without the word sustainability, because, as they saw it, people are aware of greenwashing and the word can put them off. They also wanted it to stay cheerful, and pictured the brand as a guide somewhere between Doc Brown and Mary Poppins, playful but never cryptic and with no hard sell. Mude’s copy for the website’s About page never uses the word, explaining waste through grandparents and magpies instead: “We’re quite hopeless at throwing things away, like most grandparents, a good many magpies and nature itself, which has never needed a skip bin.” The values copy calls the founders’ obsession with plants “a condition we have no wish to cure, though we’d very much like to pass it on.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/_2000xAUTO_crop_center-center_85_none/15591043/SurrealScapes-Mude-07.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Four marks were tested across the full identity: a surreal moon, a letter ‘S’ cut like a gum leaf, a waratah and the kangaroo paw plant. Bollard chose the last one. The Western Australian native has velvety, tube-shaped flowers that curl open at the tip. Mude traced the outline from a photograph of the real plant, then stripped it back to a curved stem with half a dozen strokes fanning off it like fingers, the last few hooking over at the tips the way the flowers do."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-08-new.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Beside the kangaroo paw mark, the wordmark is set in Carter & Cone’s display serif Big Caslon CC, type designer Matthew Carter’s revival of the largest display sizes from the Caslon foundry, whose type goes back to the 1700s. The compressed serif on an early mood board felt a little too dainty to the founders, so Mude’s Sam Wixon went looking for something with more breathing room that still had an old-world feel. “Some of the other fonts that sit in that same world, like Garamond and Baskerville, felt a bit unbalanced to me, whereas this one felt the most balanced of the ones I looked at, and the italics were really nice, too,” he explains. The wordmark keeps both capital ‘S’s, the way the founders write the name. “It’s nice because you still see the surreal and the scapes as two parts of the one word,” Develin notes. Brand Designer Tracy Cao evened out the spacing and made one of the two ‘a’s a little smaller. “In the original font, the two ‘a’s are the same size, but when you zoom out there’s almost an optical illusion, where the letters around the ‘a’ on the right make it look bigger than the one on the left, and it kind of pokes out on top a little bit.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/_2000xAUTO_crop_center-center_85_none/15591032/SurrealScapes-Mude-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "For the small print, Mude chose type foundry Cadson Demak’s narrow sans serif Manop Variable, which handles the website’s menus, buttons and body copy and fills in the data on each plant. The palette has three colours, used at 60 per cent Sandstone, 30 per cent Woodland and 10 per cent Eucalypt. Eucalypt, the lighter green, is named after the gum leaf, and Woodland is a near-black forest green. Sandstone, a warm cream, exists because the founders asked in the workshops for the stone to feature in the branding. A lot of Sydney’s old architecture is built from the rock, and SurrealScapes reuses it when it turns up on site, turning it into paving or steps so it does not end up at the tip. The business card has a photograph of the stone’s texture on the front."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/_2000xAUTO_crop_center-center_85_none/15591039/SurrealScapes-Mude-09.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The founders also asked to see native plants up close, so the art direction works mostly in close-up, cropping the ridges of a cactus or the swirl through a block of sandstone tight enough to fill a page. Mude graded photographer Benni Ling’s shoots to desaturated greens and ochres, with film grain over almost everything. The first of two layers over the photography is frosted glass, which, in Develin’s words, came “from wanting the brand to feel a bit surreal, like you’re looking at the garden through a greenhouse window that’s fogged up.” A square of it blurs whatever sits behind and leaves the rest of the picture sharp, so on the cover of the brand guide one flower head goes soft while the stems around it stay in focus. Print has no real equivalent of frosted glass, so in the stationery, the envelope is translucent, and the plant photograph on the letter inside shows through, misted."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/_2000xAUTO_crop_center-center_85_none/15591041/SurrealScapes-Mude-10.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The second layer is a set of thin tracking boxes with data labels, which hover over the plants in a nod to the plant identification that the two founders bonded over. Manop supplies the tiny decimal readouts inside them. Motion Designer Po Menghi took the boxes further for film and social. “It would be cool to track small details – it could be a petal; it could be a leaf; it could be something passing by,” Menghi explains. “It really emphasises the nerdy side of the brand.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-11.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "On the website, the menu that floats at the bottom of every page is a small pill of frosted glass. “In Figma it’s one effect, but in code you’re building every part of it yourself,” Developer Elnaz Mahzoon reveals. “The footer took the longest. Each letter of the wordmark is its own bit of glass over a photo of a cactus.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/_2000xAUTO_crop_center-center_85_none/15591037/SurrealScapes-Mude-12.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "As visitors move the mouse around the site, a small tracking box pops up near the cursor every few hundred pixels, with a line running back to the cursor and a label giving its position on the screen, then fades after a couple of seconds. “When you’re moving your mouse around and it’s following it, it’s kind of like you’re scanning the image,” Wixon observes. On the About page, small frosted squares sit over an illustration of a waratah, the floral emblem of New South Wales, in place of the tracking boxes. The website’s plant profiles list where each species comes from, in fields that Ambrosius set: origin, family, height, spread, aspect, soil, water and maintenance."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-13.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“The sort of people that we’re having apply are definitely much more aligned with what we’re looking for,” Bollard notes about the studio’s job applicants since the identity launched. “So it’s really good to be able to see that we can start building that little tribe out.”"
+        }
+      ],
+      "caseStudyText": "SurrealScapes is a Sydney-based landscape design studio run by Managing Director Lucas Bollard and Co-director Alexa Ambrosius, who, while studying horticulture together, found they shared an obsession with plant identification. Its gardens prioritise native plants, chosen for the city’s heat and old, nutrient-poor soil. The pair had already spent about seven years working under the name Succulent Designs Sydney, but when they began developing SurrealScapes, they had little beyond a registered name and a website domain. “We were doing a lot of work, but it was hard to talk about it or describe it,” Bollard tells us. “For a long time, with any of the marketing stuff, we felt like we really struggled to find the words. So that was probably one of the main things we wanted to figure out to begin with, just how to begin talking about ourselves.”\n\nSydney and Canberra-based brand and creative agency Mude was brought in, and after four strategy workshops with the founders it created the identity, a 45-page brand guide, collateral, photography, film, the brand story and values copy, and the website. The brief was to make SurrealScapes’ native-first stance unmistakable and to build a tribe around it.\n\nThe way the founders tell it, the landscaping industry sells luxury and modernity, choosing white-and-gold finishes and arches because they look good at handover, and filling beds with European and exotic plants. A lot of gardens, they add, get ripped out and done again every five years or so. SurrealScapes puts natives first instead, so that a garden will look better in five years than it does on the day it goes in. In the founders’ account, plant knowledge is also the part a lot of people tend to switch off at, which is how two qualified horticulturists ended up lumped in with maintenance crews. The tribe they want to build is made up of people with a bit of the plant nerd in them.\n\nMude began with six creative territories, narrowed them to three directions and made a mood board for each. The founders asked for all three to be brought together. The first board was surreal and whimsical, with hazy garden photography and film grain. The second was geometric and contemporary, with big cut-out leaf shapes, and the third was dark and edgy, with grainy macro shots of protea and cactus, thin framing lines and data labels. The identity takes its base from the first, its geometric mark from the second and an edgier, futurist streak from the third. Its main reference is Banks’ Florilegium, the 738 copperplate engravings made from Sydney Parkinson’s drawings of the plants Joseph Banks collected on Cook’s first voyage. Mude crossed it with plant-ID software and the deliberate blur of pictorialist photography, the turn-of-the-century movement that softened its focus on purpose so photographs would look more like paintings. Mude also looked to “old botanical manuals and field notebooks where a naturalist would draw a plant and then pick apart every bit of it,” explains Founder & Creative Director Ben Develin. “That was one of the first references we pulled for the mood boards, because it captures how deep the founders go on plants, the nerdiness and the actual knowledge all in one image.”\n\nThe founders wanted SurrealScapes to talk about the environment without the word sustainability, because, as they saw it, people are aware of greenwashing and the word can put them off. They also wanted it to stay cheerful, and pictured the brand as a guide somewhere between Doc Brown and Mary Poppins, playful but never cryptic and with no hard sell. Mude’s copy for the website’s About page never uses the word, explaining waste through grandparents and magpies instead: “We’re quite hopeless at throwing things away, like most grandparents, a good many magpies and nature itself, which has never needed a skip bin.” The values copy calls the founders’ obsession with plants “a condition we have no wish to cure, though we’d very much like to pass it on.”\n\nFour marks were tested across the full identity: a surreal moon, a letter ‘S’ cut like a gum leaf, a waratah and the kangaroo paw plant. Bollard chose the last one. The Western Australian native has velvety, tube-shaped flowers that curl open at the tip. Mude traced the outline from a photograph of the real plant, then stripped it back to a curved stem with half a dozen strokes fanning off it like fingers, the last few hooking over at the tips the way the flowers do.\n\nBeside the kangaroo paw mark, the wordmark is set in Carter & Cone’s display serif Big Caslon CC, type designer Matthew Carter’s revival of the largest display sizes from the Caslon foundry, whose type goes back to the 1700s. The compressed serif on an early mood board felt a little too dainty to the founders, so Mude’s Sam Wixon went looking for something with more breathing room that still had an old-world feel. “Some of the other fonts that sit in that same world, like Garamond and Baskerville, felt a bit unbalanced to me, whereas this one felt the most balanced of the ones I looked at, and the italics were really nice, too,” he explains. The wordmark keeps both capital ‘S’s, the way the founders write the name. “It’s nice because you still see the surreal and the scapes as two parts of the one word,” Develin notes. Brand Designer Tracy Cao evened out the spacing and made one of the two ‘a’s a little smaller. “In the original font, the two ‘a’s are the same size, but when you zoom out there’s almost an optical illusion, where the letters around the ‘a’ on the right make it look bigger than the one on the left, and it kind of pokes out on top a little bit.”\n\nFor the small print, Mude chose type foundry Cadson Demak’s narrow sans serif Manop Variable, which handles the website’s menus, buttons and body copy and fills in the data on each plant. The palette has three colours, used at 60 per cent Sandstone, 30 per cent Woodland and 10 per cent Eucalypt. Eucalypt, the lighter green, is named after the gum leaf, and Woodland is a near-black forest green. Sandstone, a warm cream, exists because the founders asked in the workshops for the stone to feature in the branding. A lot of Sydney’s old architecture is built from the rock, and SurrealScapes reuses it when it turns up on site, turning it into paving or steps so it does not end up at the tip. The business card has a photograph of the stone’s texture on the front.\n\nThe founders also asked to see native plants up close, so the art direction works mostly in close-up, cropping the ridges of a cactus or the swirl through a block of sandstone tight enough to fill a page. Mude graded photographer Benni Ling’s shoots to desaturated greens and ochres, with film grain over almost everything. The first of two layers over the photography is frosted glass, which, in Develin’s words, came “from wanting the brand to feel a bit surreal, like you’re looking at the garden through a greenhouse window that’s fogged up.” A square of it blurs whatever sits behind and leaves the rest of the picture sharp, so on the cover of the brand guide one flower head goes soft while the stems around it stay in focus. Print has no real equivalent of frosted glass, so in the stationery, the envelope is translucent, and the plant photograph on the letter inside shows through, misted.\n\nThe second layer is a set of thin tracking boxes with data labels, which hover over the plants in a nod to the plant identification that the two founders bonded over. Manop supplies the tiny decimal readouts inside them. Motion Designer Po Menghi took the boxes further for film and social. “It would be cool to track small details – it could be a petal; it could be a leaf; it could be something passing by,” Menghi explains. “It really emphasises the nerdy side of the brand.”\n\nOn the website, the menu that floats at the bottom of every page is a small pill of frosted glass. “In Figma it’s one effect, but in code you’re building every part of it yourself,” Developer Elnaz Mahzoon reveals. “The footer took the longest. Each letter of the wordmark is its own bit of glass over a photo of a cactus.”\n\nAs visitors move the mouse around the site, a small tracking box pops up near the cursor every few hundred pixels, with a line running back to the cursor and a label giving its position on the screen, then fades after a couple of seconds. “When you’re moving your mouse around and it’s following it, it’s kind of like you’re scanning the image,” Wixon observes. On the About page, small frosted squares sit over an illustration of a waratah, the floral emblem of New South Wales, in place of the tracking boxes. The website’s plant profiles list where each species comes from, in fields that Ambrosius set: origin, family, height, spread, aspect, soil, water and maintenance.\n\n“The sort of people that we’re having apply are definitely much more aligned with what we’re looking for,” Bollard notes about the studio’s job applicants since the identity launched. “So it’s really good to be able to see that we can start building that little tribe out.”",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/_2000xAUTO_crop_center-center_85_none/15592318/SurrealScapes-Mude-15.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-14.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-02.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-05.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-06-new.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/_2000xAUTO_crop_center-center_85_none/15591043/SurrealScapes-Mude-07.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-08-new.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/_2000xAUTO_crop_center-center_85_none/15591032/SurrealScapes-Mude-01.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/_2000xAUTO_crop_center-center_85_none/15591039/SurrealScapes-Mude-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/_2000xAUTO_crop_center-center_85_none/15591041/SurrealScapes-Mude-10.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-11.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/_2000xAUTO_crop_center-center_85_none/15591037/SurrealScapes-Mude-12.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/mudes-identity-for-surrealscapes-is-made-for-a-tribe-of-plant-nerds/SurrealScapes-Mude-13.mp4"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/the-collected-works-put-its-website-on-a-truck-then-made-a-video-game",
       "titleOriginal": "The Collected Works put its website on a truck, then made a video game",
       "textOriginal": "To launch its refreshed website, New York City and New Orleans-based design studio The Collected Works rented an LED truck, loaded a reel onto its screens and drove it around Manhattan for eight hours. A film crew followed the truck, and the studio cut the footage into a 90-second film with a voiceover narrator and a bebop jazz soundtrack. Then, it made a video game. OUT OF OFFICE is a free multiplayer arcade driving game inspired by Crazy Taxi, in which players drive the LED truck through the studio’s own version of New York. “There’s something inherently funny about hiring a truck, plotting a route through Manhattan, coordinating a film crew and spending an entire day documenting what is ultimately just a website announcement,” explains Partner Jose Fresneda. “I think we liked that disproportionate amount of effort.”\n\n“We’ve been doing this for 13 years, and I think one of the things that has always defined our studio is a particular combination of curiosity, humour and experimentation,” Partner & Creative Director Justin Colt tells us. “That’s something clients experience when they work with us, but it wasn’t necessarily coming through on our old website.” In typical fashion for a self-initiated project, the refresh began as a few cosmetic updates and grew into a much larger project.",
@@ -4000,139 +4343,6 @@ const snapshot={
         {
           "type": "video",
           "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-16.mp4"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand",
-      "titleOriginal": "Children’s curiosity leads Kind Studio’s Hatching Dragons rebrand",
-      "textOriginal": "Hatching Dragons is a group of multilingual nurseries in London whose brand had fallen behind what the business had become. “When we started, Hatching Dragons was known as a bilingual Mandarin nursery,” explains Head of Brand & Marketing Marisa Forstyk. “That was true, but it was no longer the whole story. Our curriculum had evolved, and we’d come to see ourselves as early-years development specialists.”\n\nLondon-based branding studio Kind Studio was commissioned to create the strategy, identity and website. “We asked them for an identity that said what we actually are: multicultural by design, rigorous and still joyful,” Forstyk tells us. “We’re preparing to grow. Opening a new nursery under the old identity would have meant explaining ourselves twice, ” Managing Director Andy Gowland adds. A new nursery in Shoreditch is the first Hatching Dragons site to be built around the rebrand from the start.",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15147130.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/Hatching-Dragons-Kind-Studio-01.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "Hatching Dragons is a group of multilingual nurseries in London whose brand had fallen behind what the business had become. “When we started, Hatching Dragons was known as a bilingual Mandarin nursery,” explains Head of Brand & Marketing Marisa Forstyk. “That was true, but it was no longer the whole story. Our curriculum had evolved, and we’d come to see ourselves as early-years development specialists.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/_2000xAUTO_crop_center-center_85_none/Hatching-Dragons-Kind-Studio-02.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/_2000xAUTO_crop_center-center_85_none/15147516/Hatching-Dragons-Kind-Studio-03.webp.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "London-based branding studio Kind Studio was commissioned to create the strategy, identity and website. “We asked them for an identity that said what we actually are: multicultural by design, rigorous and still joyful,” Forstyk tells us. “We’re preparing to grow. Opening a new nursery under the old identity would have meant explaining ourselves twice, ” Managing Director Andy Gowland adds. A new nursery in Shoreditch is the first Hatching Dragons site to be built around the rebrand from the start."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/Hatching-Dragons-Kind-Studio-04.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The strategy starts from Hatching Dragons’ belief that the most formative events in a child’s life are the small, daily moments of curiosity, cross-cultural connection and discovery. “Many nursery brands feel sanitised,” Kind Studio’s Creative Director Sean Vellacott-Murphy tells us. “You’re trying to communicate safety and care, so you walk the middle line and don’t really say anything at all.” “Our job was to design an identity that’s engaging for both children and their parents – full of moments that make you smile,” he adds."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/Hatching-Dragons-Kind-Studio-08-_smaller.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/Hatching-Dragons-Kind-Studio-09-_smaller.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The identity’s mascot starts with the name. “Hatching Dragons was always the name for the business,” Vellacott-Murphy explains. “We decided that it perfectly encapsulates the kind of character the team wants to build in the next generation.” From there, the studio designed Lumi, a young dragon that guides the children through their early-years education and grows alongside them. “A familiar, friendly figure who becomes a lasting benchmark of how far they’ve come,” he continues. Each age group has its own crest patch, which children receive when they graduate to the next room. The patches show Lumi growing from an egg into a flying dragon. “The children took to a new mascot straight away, which tells you it’s exciting in the way it needs to be,” Forstyk observes. With Hatching Dragons building towards a globally scalable brand, Lumi is “a character who feels universal,” Vellacott-Murphy adds."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/_2000xAUTO_crop_center-center_85_none/Hatching-Dragons-Kind-Studio-11.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/_2000xAUTO_crop_center-center_85_none/Hatching-Dragons-Kind-Studio-12.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Alongside Lumi, the studio created fossils, abstract forms that represent dragon anatomy and archaeological discovery and appear across every touchpoint. “We started, as we do on all good projects, by closing the laptop. We began by drawing and collaging shapes by hand, giving them a quality that felt made rather than generated. We looked at classic fairy tales and stories for inspiration,” Vellacott-Murphy details. “The scanned forms had a nice patina, but we wanted to make them feel unearthed: found textures from old books, risograph offcuts and paper stocks were layered to give them their natural and organic texture.” The group’s plans to grow shaped the fossils too, giving the brand “a visual language rooted in abstract forms rather than culturally specific references.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/_2000xAUTO_crop_center-center_85_none/Hatching-Dragons-Kind-Studio-06.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The brand typeface is Luzi Type’s geometric sans serif Buenos Aires. “We chose it for its playful quirks without sacrificing legibility, which matters enormously when you’re speaking to such a wide audience,” Vellacott-Murphy tells us. Body copy is in DM Sans, an open-source typeface that is available across many platforms. “For a business that’s building towards multiple locations and multiple languages, it’s essential to be flexible and consistent in your type,” Vellacott-Murphy adds. The palette is built on unexpected but complementary colour pairings, and it can be dialled up or scaled back depending on the application."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/Hatching-Dragons-Kind-Studio-05.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“The website is often the first conversation a parent has with a provider,” Vellacott-Murphy explains. “They’re making an extremely personal and emotional decision.” Kind Studio structured the site around that first conversation, with every content decision guided by a tone-of-voice framework that it developed with Hatching Dragons. “We wanted to create a calm and warm experience where parents feel as though they’re making an informed and safe decision about their child’s future. The same texture and warmth from the identity is carried through the whole user experience,” he continues. “Parents told us it finally looks like the place they chose,” Managing Director Andy Gowland notes of the rebrand."
-        }
-      ],
-      "caseStudyText": "Hatching Dragons is a group of multilingual nurseries in London whose brand had fallen behind what the business had become. “When we started, Hatching Dragons was known as a bilingual Mandarin nursery,” explains Head of Brand & Marketing Marisa Forstyk. “That was true, but it was no longer the whole story. Our curriculum had evolved, and we’d come to see ourselves as early-years development specialists.”\n\nLondon-based branding studio Kind Studio was commissioned to create the strategy, identity and website. “We asked them for an identity that said what we actually are: multicultural by design, rigorous and still joyful,” Forstyk tells us. “We’re preparing to grow. Opening a new nursery under the old identity would have meant explaining ourselves twice, ” Managing Director Andy Gowland adds. A new nursery in Shoreditch is the first Hatching Dragons site to be built around the rebrand from the start.\n\nThe strategy starts from Hatching Dragons’ belief that the most formative events in a child’s life are the small, daily moments of curiosity, cross-cultural connection and discovery. “Many nursery brands feel sanitised,” Kind Studio’s Creative Director Sean Vellacott-Murphy tells us. “You’re trying to communicate safety and care, so you walk the middle line and don’t really say anything at all.” “Our job was to design an identity that’s engaging for both children and their parents – full of moments that make you smile,” he adds.\n\nThe identity’s mascot starts with the name. “Hatching Dragons was always the name for the business,” Vellacott-Murphy explains. “We decided that it perfectly encapsulates the kind of character the team wants to build in the next generation.” From there, the studio designed Lumi, a young dragon that guides the children through their early-years education and grows alongside them. “A familiar, friendly figure who becomes a lasting benchmark of how far they’ve come,” he continues. Each age group has its own crest patch, which children receive when they graduate to the next room. The patches show Lumi growing from an egg into a flying dragon. “The children took to a new mascot straight away, which tells you it’s exciting in the way it needs to be,” Forstyk observes. With Hatching Dragons building towards a globally scalable brand, Lumi is “a character who feels universal,” Vellacott-Murphy adds.\n\nAlongside Lumi, the studio created fossils, abstract forms that represent dragon anatomy and archaeological discovery and appear across every touchpoint. “We started, as we do on all good projects, by closing the laptop. We began by drawing and collaging shapes by hand, giving them a quality that felt made rather than generated. We looked at classic fairy tales and stories for inspiration,” Vellacott-Murphy details. “The scanned forms had a nice patina, but we wanted to make them feel unearthed: found textures from old books, risograph offcuts and paper stocks were layered to give them their natural and organic texture.” The group’s plans to grow shaped the fossils too, giving the brand “a visual language rooted in abstract forms rather than culturally specific references.”\n\nThe brand typeface is Luzi Type’s geometric sans serif Buenos Aires. “We chose it for its playful quirks without sacrificing legibility, which matters enormously when you’re speaking to such a wide audience,” Vellacott-Murphy tells us. Body copy is in DM Sans, an open-source typeface that is available across many platforms. “For a business that’s building towards multiple locations and multiple languages, it’s essential to be flexible and consistent in your type,” Vellacott-Murphy adds. The palette is built on unexpected but complementary colour pairings, and it can be dialled up or scaled back depending on the application.\n\n“The website is often the first conversation a parent has with a provider,” Vellacott-Murphy explains. “They’re making an extremely personal and emotional decision.” Kind Studio structured the site around that first conversation, with every content decision guided by a tone-of-voice framework that it developed with Hatching Dragons. “We wanted to create a calm and warm experience where parents feel as though they’re making an informed and safe decision about their child’s future. The same texture and warmth from the identity is carried through the whole user experience,” he continues. “Parents told us it finally looks like the place they chose,” Managing Director Andy Gowland notes of the rebrand.",
-      "caseStudyMedia": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/Hatching-Dragons-Kind-Studio-01.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/_2000xAUTO_crop_center-center_85_none/Hatching-Dragons-Kind-Studio-02.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/_2000xAUTO_crop_center-center_85_none/15147516/Hatching-Dragons-Kind-Studio-03.webp.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/Hatching-Dragons-Kind-Studio-04.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/Hatching-Dragons-Kind-Studio-08-_smaller.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/Hatching-Dragons-Kind-Studio-09-_smaller.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/_2000xAUTO_crop_center-center_85_none/Hatching-Dragons-Kind-Studio-11.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/_2000xAUTO_crop_center-center_85_none/Hatching-Dragons-Kind-Studio-12.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/_2000xAUTO_crop_center-center_85_none/Hatching-Dragons-Kind-Studio-06.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/childrens-curiosity-leads-kind-studios-hatching-dragons-rebrand/Hatching-Dragons-Kind-Studio-05.mp4"
         }
       ]
     }
