@@ -7,6 +7,371 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1",
+      "titleOriginal": "How Wedge broke the rules of frozen food branding for Ojalá",
+      "textOriginal": "Ojalá is a frozen food brand of Mexican dishes that are ready in minutes, launched by the family business behind Chef Bombay. “After years of building, we wanted to explore what we could do with another cuisine,” explains Marketing Director Khadija Jiwani. “We saw a lot of opportunity in Mexican frozen food, both in terms of the variety of products available and how they were being made. We wanted to bring the same approach we take with Chef Bombay to Ojalá, making good food from scratch without taking shortcuts.” The business turned to Montreal and Los Angeles-based design studio Wedge to create the identity and packaging.\n\nThe name, a Spanish word and common expression in Latin America that translates to ‘I wish for’ or ‘I hope for,’ came from Jiwani. Wedge’s Creative Director Sarah Di Domenico remembers her words in Wedge’s introductory call: “Ojalá is a promise of magic and possibility. A promise of great-tasting food with flavours of home. I know the CPG rules, but I want you to break the rules.” Jiwani also adds that “there’s so much inspiration to draw from Mexican visual culture, and we really wanted to give the Wedge team the freedom to explore that.”",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/Ojala-Wedge-01.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592602/Ojala-Wedge-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "Ojalá is a frozen food brand of Mexican dishes that are ready in minutes, launched by the family business behind Chef Bombay. “After years of building, we wanted to explore what we could do with another cuisine,” explains Marketing Director Khadija Jiwani. “We saw a lot of opportunity in Mexican frozen food, both in terms of the variety of products available and how they were being made. We wanted to bring the same approach we take with Chef Bombay to Ojalá, making good food from scratch without taking shortcuts.” The business turned to Montreal and Los Angeles-based design studio Wedge to create the identity and packaging."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/Ojala-Wedge-02.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The name, a Spanish word and common expression in Latin America that translates to ‘I wish for’ or ‘I hope for,’ came from Jiwani. Wedge’s Creative Director Sarah Di Domenico remembers her words in Wedge’s introductory call: “Ojalá is a promise of magic and possibility. A promise of great-tasting food with flavours of home. I know the CPG rules, but I want you to break the rules.” Jiwani also adds that “there’s so much inspiration to draw from Mexican visual culture, and we really wanted to give the Wedge team the freedom to explore that.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592604/Ojala-Wedge-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592606/Ojala-Wedge-04.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Instead of looking at category conventions, it felt more important to translate the soul of this product and the brand vision through the design,” Di Domenico explains. “At the end of the day, Ojalá is traditional recipes with vibrant flavours inspired by authentic street food. So naturally, inspiration came from the street.” For Wedge, the best Mexican food is found on the streets and in homes, so the big idea, ‘Auténtica Comida Mexicana,’ pairs the recipes and ingredients of that food with the colours and hand-painted typography of Mexico’s street food carts and signs. Those hand-painted signs are known as rótulos mexicanos, and also appear in Mexican communities across the United States."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592608/Ojala-Wedge-05.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Wedge worked with Giovanni Bautista, a third-generation traditional sign painter from Oaxaca, Mexico, and Creative Director of Rótulos Bautista, a family workshop founded in 1983. “Giovanni’s touch extended to hand-painted product names as well as the food and ingredient artworks, adding a tactile quality through the use of traditional lettering techniques,” details Designer David Diaz. Wedge translated its direction and feedback into Spanish, and Bautista painted, scanned and shared versions. The design team then created digital tests on the packaging, sending notes on composition and details “to get it right and feel tasty.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/Ojala-Wedge-07.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Typography brings the spirit of rótulos mexicanos into both the packaging and visual identity,” Diaz notes. “Irregular spacing, colourful lettering and drop shadows are hallmarks of this vernacular language,” he adds. For headlines, Wedge mixed two similar but different House Industries typefaces, Sign Painter and House Movements, “to bring an imperfection,” Design Director Justin Lortie tells us. Los Andes’ Lota Grotesque Alt 2 is mostly used for long-form body copy, and Aleksandar Petkov Aleksandrov’s Typograph Pro sets the subheads."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592653/Ojala-Wedge-06_2026-11-26-134928_wtfv.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592654/Ojala-Wedge-07.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The wordmark took its final shape during the design process. “Our first iteration of the logo had the traditional accent over the A. As we developed the design, the logo became more of a block with a flat accent,” Lortie explains. “The system is built with so many elements that this detail allowed us to maintain breathing room around it.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592609/Ojala-Wedge-09.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The logo is always black, and the colour around it comes from the same street signs. “The source of inspiration is literally the rótulos – the colourful sign painting language of Mexican street food carts and signage that define the urban landscape,” Lortie says. Product names always use a variation and combination of green and red, and the background is “the changing variable in terms of colour that helps create an eclectic feeling,” he adds."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592657/Ojala-Wedge-12.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592658/Ojala-Wedge-13.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Spanish runs through the packaging, too. “‘Auténticos sabores mexicanos’ is always written, creating a texture on every product, like an authenticator of quality in the non-traditional sense,” Lortie notes. The line means ‘authentic Mexican flavours,’ and ‘¡Buen provecho!’ – a common expression meaning ‘Enjoy your meal!’ – is the brand’s tagline. Ojalá is Canadian-owned, so the copy around these Spanish lines is bilingual, in English and French."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592655/Ojala-Wedge-09_2026-11-26-134931_pldy.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592656/Ojala-Wedge-10_2026-11-26-134932_ipqm.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“We didn’t want to design another frozen food brand that looked like everything else in the aisle,” says Jiwani, who thinks the finished identity and packaging reflect “the time, thoughtfulness and creativity that goes into the products because that same effort and creativity went into the packaging.”"
+        }
+      ],
+      "caseStudyText": "Ojalá is a frozen food brand of Mexican dishes that are ready in minutes, launched by the family business behind Chef Bombay. “After years of building, we wanted to explore what we could do with another cuisine,” explains Marketing Director Khadija Jiwani. “We saw a lot of opportunity in Mexican frozen food, both in terms of the variety of products available and how they were being made. We wanted to bring the same approach we take with Chef Bombay to Ojalá, making good food from scratch without taking shortcuts.” The business turned to Montreal and Los Angeles-based design studio Wedge to create the identity and packaging.\n\nThe name, a Spanish word and common expression in Latin America that translates to ‘I wish for’ or ‘I hope for,’ came from Jiwani. Wedge’s Creative Director Sarah Di Domenico remembers her words in Wedge’s introductory call: “Ojalá is a promise of magic and possibility. A promise of great-tasting food with flavours of home. I know the CPG rules, but I want you to break the rules.” Jiwani also adds that “there’s so much inspiration to draw from Mexican visual culture, and we really wanted to give the Wedge team the freedom to explore that.”\n\n“Instead of looking at category conventions, it felt more important to translate the soul of this product and the brand vision through the design,” Di Domenico explains. “At the end of the day, Ojalá is traditional recipes with vibrant flavours inspired by authentic street food. So naturally, inspiration came from the street.” For Wedge, the best Mexican food is found on the streets and in homes, so the big idea, ‘Auténtica Comida Mexicana,’ pairs the recipes and ingredients of that food with the colours and hand-painted typography of Mexico’s street food carts and signs. Those hand-painted signs are known as rótulos mexicanos, and also appear in Mexican communities across the United States.\n\nWedge worked with Giovanni Bautista, a third-generation traditional sign painter from Oaxaca, Mexico, and Creative Director of Rótulos Bautista, a family workshop founded in 1983. “Giovanni’s touch extended to hand-painted product names as well as the food and ingredient artworks, adding a tactile quality through the use of traditional lettering techniques,” details Designer David Diaz. Wedge translated its direction and feedback into Spanish, and Bautista painted, scanned and shared versions. The design team then created digital tests on the packaging, sending notes on composition and details “to get it right and feel tasty.”\n\n“Typography brings the spirit of rótulos mexicanos into both the packaging and visual identity,” Diaz notes. “Irregular spacing, colourful lettering and drop shadows are hallmarks of this vernacular language,” he adds. For headlines, Wedge mixed two similar but different House Industries typefaces, Sign Painter and House Movements, “to bring an imperfection,” Design Director Justin Lortie tells us. Los Andes’ Lota Grotesque Alt 2 is mostly used for long-form body copy, and Aleksandar Petkov Aleksandrov’s Typograph Pro sets the subheads.\n\nThe wordmark took its final shape during the design process. “Our first iteration of the logo had the traditional accent over the A. As we developed the design, the logo became more of a block with a flat accent,” Lortie explains. “The system is built with so many elements that this detail allowed us to maintain breathing room around it.”\n\nThe logo is always black, and the colour around it comes from the same street signs. “The source of inspiration is literally the rótulos – the colourful sign painting language of Mexican street food carts and signage that define the urban landscape,” Lortie says. Product names always use a variation and combination of green and red, and the background is “the changing variable in terms of colour that helps create an eclectic feeling,” he adds.\n\nSpanish runs through the packaging, too. “‘Auténticos sabores mexicanos’ is always written, creating a texture on every product, like an authenticator of quality in the non-traditional sense,” Lortie notes. The line means ‘authentic Mexican flavours,’ and ‘¡Buen provecho!’ – a common expression meaning ‘Enjoy your meal!’ – is the brand’s tagline. Ojalá is Canadian-owned, so the copy around these Spanish lines is bilingual, in English and French.\n\n“We didn’t want to design another frozen food brand that looked like everything else in the aisle,” says Jiwani, who thinks the finished identity and packaging reflect “the time, thoughtfulness and creativity that goes into the products because that same effort and creativity went into the packaging.”",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592602/Ojala-Wedge-01.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/Ojala-Wedge-02.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592604/Ojala-Wedge-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592606/Ojala-Wedge-04.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592608/Ojala-Wedge-05.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/Ojala-Wedge-07.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592653/Ojala-Wedge-06_2026-11-26-134928_wtfv.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592654/Ojala-Wedge-07.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592609/Ojala-Wedge-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592657/Ojala-Wedge-12.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592658/Ojala-Wedge-13.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592655/Ojala-Wedge-09_2026-11-26-134931_pldy.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1/_2000xAUTO_crop_center-center_85_none/15592656/Ojala-Wedge-10_2026-11-26-134932_ipqm.webp"
+        }
+      ]
+    },
+    {
+      "canonicalUrl": "https://the-brandidentity.com/project/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches",
+      "titleOriginal": "How Velvele rebranded a Turkish dessert chain of more than 80 branches",
+      "textOriginal": "Bolulu Hasan Usta began in 1982 as a traditional dessert shop in Kemeraltı, one of Turkish city İzmir’s historic neighbourhoods, and later took on café culture as it grew. By the brand’s own account, the taste of its kazandibi – a caramelised milk pudding and one of its signature desserts – travelled beyond the neighbourhood soon after it opened. Today, it has more than 80 branches across Turkey, and almost everyone in the country, across generations and backgrounds, holds a memory of it. Younger audiences, though, had yet to build the same connection.\n\nMilan-based creative studio Velvele was commissioned to rebrand the business, covering the strategy, identity, packaging, art direction and social media. “After almost 45 years, most of its customers have known the brand since childhood, so the bond is very personal,” Creative Director & Founder Çağıl Aygen tells us.",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/Bolulu-Hasan-Usta-Velvele-01.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591076/Bolulu-Hasan-Usta-Velvele-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "Bolulu Hasan Usta began in 1982 as a traditional dessert shop in Kemeraltı, one of Turkish city İzmir’s historic neighbourhoods, and later took on café culture as it grew. By the brand’s own account, the taste of its kazandibi – a caramelised milk pudding and one of its signature desserts – travelled beyond the neighbourhood soon after it opened. Today, it has more than 80 branches across Turkey, and almost everyone in the country, across generations and backgrounds, holds a memory of it. Younger audiences, though, had yet to build the same connection."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591079/Bolulu-Hasan-Usta-Velvele-04.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Milan-based creative studio Velvele was commissioned to rebrand the business, covering the strategy, identity, packaging, art direction and social media. “After almost 45 years, most of its customers have known the brand since childhood, so the bond is very personal,” Creative Director & Founder Çağıl Aygen tells us."
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "As the family business passed from father to sons, the aim became to strengthen its connection with younger audiences, as well as to target a more premium segment. “Our main expectation going into the rebrand was a more contemporary, cohesive identity that looks to the future and still protects this strong heritage,” explains Tuğçe Noyaner from Bolulu Hasan Usta’s brand management and marketing team. She ties the timing of the rebrand to the brand’s growth as it approaches its 45th year: a new production facility, plans to expand the range, and retail and export goals. The name refers to founder Hasan, whose roots lie in the Anatolian town of Bolu, which Velvele made the foundation of its visual strategy."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591089/Bolulu-Hasan-Usta-Velvele-16.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591087/Bolulu-Hasan-Usta-Velvele-15.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The identity “is evolving to communicate more clearly, but the brand isn’t changing what it is,” Aygen notes. “The old logo already had a geometric shape, so we took that form and pushed it further.” Velvele reworked it into a hexagon inspired by the patterns and traditional craftsmanship of Anatolian culture. “In this culture, the hexagon stands for balance born from duality: sky and ground, the cosmos and nature,” he explains."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591081/Bolulu-Hasan-Usta-Velvele-06.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The identity’s typeface has small irregularities. “To understand the typeface, you first need to understand Turkish desserts,” Aygen tells us. “Unlike French pâtisserie or Italian dolci, Turkish desserts look simple at first glance. But the flavour is rich and layered.” For Velvele, the irregularities share the desserts’ “sincerity over spectacle.” “The subtle imperfections in the logo are a tribute to the tradition and craftsmanship behind the brand,” Aygen adds. “Think of the historical restaurants and cafés: their logos, signs and labels were rarely perfect. Most never worked with a graphic designer or an agency. The logo was whatever the local print shop could offer, and the menus were often handwritten by the owner or someone close to them.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/Bolulu-Hasan-Usta-Velvele-08.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15592727/Bolulu-Hasan-Usta-Velvele-09_2026-11-26-160318_sprk.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "For years, the brand had used a ‘BHU’ monogram of its initials. Velvele kept it and redrew it inside a hexagon. There are now two versions of the logo – one with the monogram and one with the full name. In the branches, they sit side by side, and on the packaging the full Bolulu Hasan Usta name takes centre stage, with the monogram working as a signature. Keeping the monogram mattered beyond customers, since the brand also has long-standing relationships with investors and branch owners through its franchise system. “Since the monogram has been part of the brand for so long, leaving it behind completely would have been too dramatic a shift,” Aygen details."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591086/Bolulu-Hasan-Usta-Velvele-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591088/Bolulu-Hasan-Usta-Velvele-10.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The menu has grown from traditional desserts to European flavours, and it now serves breakfast, lunch and dinner. As a result, across more than 40 products in seven ranges, Velvele needed “to make the entire packaging range feel in harmony, while keeping each category easy to tell apart,” Aygen explains. The core palette comes from the original line of milk-based desserts: yellow from kaymak, the Turkish clotted cream; brown from kazandibi, which also brings chocolate to mind; and white from milk itself. Packaging for the traditional desserts, the brand’s original milk-based line, pairs yellow with brown, and the white of the desserts stands out against the brown. Brown also suits the refrigerated units that these products sit in, where its warmth gives them a stronger presence against the cooler retail setting. Pastries are led by yellow. Their zero-glue box is easier to open and close and, Aygen notes, “reflects our commitment to being more sustainable and chemical-free.” Ice cream keeps yellow as its anchor alongside colourful tones for children and a retro, 80s-inspired composition for adults. Grab-and-go products such as jams, juices, grissini and biscotti sit near the cashier and are often bought on impulse, so they come in transparent cylinders that show the product and are easy to hold and carry."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/Bolulu-Hasan-Usta-Velvele-13.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The cakes, premium chocolates and macarons, Noyaner notes, “show that alongside its identity as a maker of traditional milk-based desserts, Bolulu Hasan Usta has a much broader world of products.” The chocolate and macaron packaging has a symbol of its own – a flower taken from İzmir Marşı, the Anthem of İzmir, and its line about flowers blooming on the city’s mountains. İzmir is “a port city, and even though it’s the third-largest city in Turkey, it still feels like a summer town,” Aygen tells us. “Since İzmir is so closely tied to Turkey’s own ‘la dolce vita,’ we wanted to connect it with the brand and bring it to the forefront.” Velvele built the flower by arranging the hexagon in different ways, and it is also worked into the chocolates of one of the brand’s lines. “For the more premium products, we brought the flowers forward and let the logo step back, giving more space to the lifestyle the brand offers rather than to name recognition.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591090/Bolulu-Hasan-Usta-Velvele-11.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591091/Bolulu-Hasan-Usta-Velvele-12.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Because the brand is so widely known, “we had to be careful with every innovation we brought in and make sure it stayed accessible to everyone,” Aygen explains. “The chocolates are BHU’s premium line, so we had more freedom to be creative there.” Chocolate “naturally belongs to a brown visual world,” Velvele notes, so the studio kept the box brown outside for instant recognition and put the brand’s yellow inside as a surprise. A paper layer replaces the classic cushion pad. “It holds each chocolate in place and turns opening the box into a small treasure hunt,” he details. As customers lift the paper towards the sides of the box to reach the chocolates, it folds into a hexagon that echoes the brand’s logomark, and as the chocolates are eaten, a bright yellow base appears underneath."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/Bolulu-Hasan-Usta-Velvele-14.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "On the branch menus, Velvele reversed the usual order, opening on desserts before savoury dishes, since milk-based desserts remain at the heart of the brand. The dessert section is deliberately smaller, so desserts open the menu without taking it over. Signage in Turkey is “rarely regulated,” the studio observes, and storefronts “often lean towards bold, extravagant expressions,” so Velvele kept Bolulu Hasan Usta’s storefronts minimal and calm. The brand is rolling the identity out across its branches step by step, aiming for the same standard in every location. “We didn’t see the new identity as just a logo refresh. We treated it as a complete transformation of the brand’s visual language,” Noyaner explains."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591077/Bolulu-Hasan-Usta-Velvele-02.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591078/Bolulu-Hasan-Usta-Velvele-03.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Velvele created the lifestyle visuals for the brand’s advertising campaign in-house with AI, marking the first commercial project in which the studio has used generative image tools for the final output. The decision came from practical considerations, including production timelines, budget constraints and the flexibility to produce visuals across different campaigns. Each of these images goes through an art direction process that covers the selection of models and their expressions, gestures and clothing, as well as the composition, atmosphere and lighting. “We see AI as another creative tool, much like Photoshop or Figma,” Aygen tells us. “Having access to the same tools doesn’t necessarily lead to the same results, and we believe the same applies to AI. What makes the difference is the creative thinking, visual sensitivity and art direction behind it.”"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Thanks to the rebrand, Bolulu Hasan Usta now “reaches a new generation while also engaging a more premium audience,” Aygen concludes."
+        }
+      ],
+      "caseStudyText": "Bolulu Hasan Usta began in 1982 as a traditional dessert shop in Kemeraltı, one of Turkish city İzmir’s historic neighbourhoods, and later took on café culture as it grew. By the brand’s own account, the taste of its kazandibi – a caramelised milk pudding and one of its signature desserts – travelled beyond the neighbourhood soon after it opened. Today, it has more than 80 branches across Turkey, and almost everyone in the country, across generations and backgrounds, holds a memory of it. Younger audiences, though, had yet to build the same connection.\n\nMilan-based creative studio Velvele was commissioned to rebrand the business, covering the strategy, identity, packaging, art direction and social media. “After almost 45 years, most of its customers have known the brand since childhood, so the bond is very personal,” Creative Director & Founder Çağıl Aygen tells us.\n\nAs the family business passed from father to sons, the aim became to strengthen its connection with younger audiences, as well as to target a more premium segment. “Our main expectation going into the rebrand was a more contemporary, cohesive identity that looks to the future and still protects this strong heritage,” explains Tuğçe Noyaner from Bolulu Hasan Usta’s brand management and marketing team. She ties the timing of the rebrand to the brand’s growth as it approaches its 45th year: a new production facility, plans to expand the range, and retail and export goals. The name refers to founder Hasan, whose roots lie in the Anatolian town of Bolu, which Velvele made the foundation of its visual strategy.\n\nThe identity “is evolving to communicate more clearly, but the brand isn’t changing what it is,” Aygen notes. “The old logo already had a geometric shape, so we took that form and pushed it further.” Velvele reworked it into a hexagon inspired by the patterns and traditional craftsmanship of Anatolian culture. “In this culture, the hexagon stands for balance born from duality: sky and ground, the cosmos and nature,” he explains.\n\nThe identity’s typeface has small irregularities. “To understand the typeface, you first need to understand Turkish desserts,” Aygen tells us. “Unlike French pâtisserie or Italian dolci, Turkish desserts look simple at first glance. But the flavour is rich and layered.” For Velvele, the irregularities share the desserts’ “sincerity over spectacle.” “The subtle imperfections in the logo are a tribute to the tradition and craftsmanship behind the brand,” Aygen adds. “Think of the historical restaurants and cafés: their logos, signs and labels were rarely perfect. Most never worked with a graphic designer or an agency. The logo was whatever the local print shop could offer, and the menus were often handwritten by the owner or someone close to them.”\n\nFor years, the brand had used a ‘BHU’ monogram of its initials. Velvele kept it and redrew it inside a hexagon. There are now two versions of the logo – one with the monogram and one with the full name. In the branches, they sit side by side, and on the packaging the full Bolulu Hasan Usta name takes centre stage, with the monogram working as a signature. Keeping the monogram mattered beyond customers, since the brand also has long-standing relationships with investors and branch owners through its franchise system. “Since the monogram has been part of the brand for so long, leaving it behind completely would have been too dramatic a shift,” Aygen details.\n\nThe menu has grown from traditional desserts to European flavours, and it now serves breakfast, lunch and dinner. As a result, across more than 40 products in seven ranges, Velvele needed “to make the entire packaging range feel in harmony, while keeping each category easy to tell apart,” Aygen explains. The core palette comes from the original line of milk-based desserts: yellow from kaymak, the Turkish clotted cream; brown from kazandibi, which also brings chocolate to mind; and white from milk itself. Packaging for the traditional desserts, the brand’s original milk-based line, pairs yellow with brown, and the white of the desserts stands out against the brown. Brown also suits the refrigerated units that these products sit in, where its warmth gives them a stronger presence against the cooler retail setting. Pastries are led by yellow. Their zero-glue box is easier to open and close and, Aygen notes, “reflects our commitment to being more sustainable and chemical-free.” Ice cream keeps yellow as its anchor alongside colourful tones for children and a retro, 80s-inspired composition for adults. Grab-and-go products such as jams, juices, grissini and biscotti sit near the cashier and are often bought on impulse, so they come in transparent cylinders that show the product and are easy to hold and carry.\n\nThe cakes, premium chocolates and macarons, Noyaner notes, “show that alongside its identity as a maker of traditional milk-based desserts, Bolulu Hasan Usta has a much broader world of products.” The chocolate and macaron packaging has a symbol of its own – a flower taken from İzmir Marşı, the Anthem of İzmir, and its line about flowers blooming on the city’s mountains. İzmir is “a port city, and even though it’s the third-largest city in Turkey, it still feels like a summer town,” Aygen tells us. “Since İzmir is so closely tied to Turkey’s own ‘la dolce vita,’ we wanted to connect it with the brand and bring it to the forefront.” Velvele built the flower by arranging the hexagon in different ways, and it is also worked into the chocolates of one of the brand’s lines. “For the more premium products, we brought the flowers forward and let the logo step back, giving more space to the lifestyle the brand offers rather than to name recognition.”\n\nBecause the brand is so widely known, “we had to be careful with every innovation we brought in and make sure it stayed accessible to everyone,” Aygen explains. “The chocolates are BHU’s premium line, so we had more freedom to be creative there.” Chocolate “naturally belongs to a brown visual world,” Velvele notes, so the studio kept the box brown outside for instant recognition and put the brand’s yellow inside as a surprise. A paper layer replaces the classic cushion pad. “It holds each chocolate in place and turns opening the box into a small treasure hunt,” he details. As customers lift the paper towards the sides of the box to reach the chocolates, it folds into a hexagon that echoes the brand’s logomark, and as the chocolates are eaten, a bright yellow base appears underneath.\n\nOn the branch menus, Velvele reversed the usual order, opening on desserts before savoury dishes, since milk-based desserts remain at the heart of the brand. The dessert section is deliberately smaller, so desserts open the menu without taking it over. Signage in Turkey is “rarely regulated,” the studio observes, and storefronts “often lean towards bold, extravagant expressions,” so Velvele kept Bolulu Hasan Usta’s storefronts minimal and calm. The brand is rolling the identity out across its branches step by step, aiming for the same standard in every location. “We didn’t see the new identity as just a logo refresh. We treated it as a complete transformation of the brand’s visual language,” Noyaner explains.\n\nVelvele created the lifestyle visuals for the brand’s advertising campaign in-house with AI, marking the first commercial project in which the studio has used generative image tools for the final output. The decision came from practical considerations, including production timelines, budget constraints and the flexibility to produce visuals across different campaigns. Each of these images goes through an art direction process that covers the selection of models and their expressions, gestures and clothing, as well as the composition, atmosphere and lighting. “We see AI as another creative tool, much like Photoshop or Figma,” Aygen tells us. “Having access to the same tools doesn’t necessarily lead to the same results, and we believe the same applies to AI. What makes the difference is the creative thinking, visual sensitivity and art direction behind it.”\n\nThanks to the rebrand, Bolulu Hasan Usta now “reaches a new generation while also engaging a more premium audience,” Aygen concludes.",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591076/Bolulu-Hasan-Usta-Velvele-01.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591079/Bolulu-Hasan-Usta-Velvele-04.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591089/Bolulu-Hasan-Usta-Velvele-16.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591087/Bolulu-Hasan-Usta-Velvele-15.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591081/Bolulu-Hasan-Usta-Velvele-06.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/Bolulu-Hasan-Usta-Velvele-08.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15592727/Bolulu-Hasan-Usta-Velvele-09_2026-11-26-160318_sprk.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591086/Bolulu-Hasan-Usta-Velvele-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591088/Bolulu-Hasan-Usta-Velvele-10.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/Bolulu-Hasan-Usta-Velvele-13.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591090/Bolulu-Hasan-Usta-Velvele-11.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591091/Bolulu-Hasan-Usta-Velvele-12.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/Bolulu-Hasan-Usta-Velvele-14.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591077/Bolulu-Hasan-Usta-Velvele-02.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-velvele-rebranded-a-turkish-dessert-chain-of-more-than-80-branches/_2000xAUTO_crop_center-center_85_none/15591078/Bolulu-Hasan-Usta-Velvele-03.webp"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/office-of-overview-brands-an-ai-tool-to-make-fashion-design-possible",
       "titleOriginal": "Office of Overview brands Fermat to frame AI’s role in fashion design",
       "textOriginal": "The distance between a designer’s sketch and a finished garment is measured in decisions. A change of fabric alters the silhouette. A detail that looks convincing on paper needs to be understood by the person making the sample. Barcelona-based Fermat brings those decisions into a shared AI platform, where fashion teams can turn sketches into realistic renders, explore materials, visualise garments on models and create sample-ready tech packs.\n\nFor Fermat, the challenge was adoption. Designers needed to see how AI could extend their ability to explore an idea while keeping creative judgement in their hands. The businesses buying the platform needed to understand how those decisions would carry through to production. Office of Overview built Fermat’s identity and website around the ambition of ‘closing the gap between idea and garment.’ Drawing on the visual language of garment construction, the London-based strategy and design practice gave that ambition a tangible form through a pattern system, tone of voice and art direction rooted in the work of making clothes.",
@@ -4013,336 +4378,6 @@ const snapshot={
         {
           "type": "image",
           "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15207154/Enroute-Tinloof-09.webp"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex",
-      "titleOriginal": "Survive the fiscal year in Better Half / Cult Holdings’ game for Brex",
-      "textOriginal": "Fiscal Mania is an original arcade game in which players have to survive a fiscal year. New York-based creative studio Better Half / Cult Holdings created it for Brex , a finance platform for growing companies, along with the arcade cabinets that house it, a microsite and launch events in New York and San Francisco.\n\nBrex’s core promise is eliminating operational drag – the build-up of administrative friction – for finance leaders. The company brought it to the studio with “a clear challenge: connect that promise to culture by showing it, not just pitching it,” the Brex team tells us. Better Half / Cult Holdings pitched several creative angles, and Brex chose video game speedrunning – the practice of finishing a game as fast as possible. “Speedrunning gave us a sharp metaphor for solving operational drag.”",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/Fiscal-Mania-BetterHalfCult-Holdings-Co.-01.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/_2000xAUTO_crop_center-center_85_none/15303061/Fiscal-Mania-BetterHalfCult-Holdings-Co.-01.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "Fiscal Mania is an original arcade game in which players have to survive a fiscal year. New York-based creative studio Better Half / Cult Holdings created it for Brex , a finance platform for growing companies, along with the arcade cabinets that house it, a microsite and launch events in New York and San Francisco."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/Fiscal-Mania-BetterHalfCult-Holdings-Co.-02.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Brex’s core promise is eliminating operational drag – the build-up of administrative friction – for finance leaders. The company brought it to the studio with “a clear challenge: connect that promise to culture by showing it, not just pitching it,” the Brex team tells us. Better Half / Cult Holdings pitched several creative angles, and Brex chose video game speedrunning – the practice of finishing a game as fast as possible. “Speedrunning gave us a sharp metaphor for solving operational drag.”"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Brex was founded by builders and still writes its own software. CEO Pedro Franceschi taught himself to code at the age of eight, and by 12 he was hacking iPhones well enough to get notices from Apple. “Making a real arcade game, with a cabinet you can play, felt like the most honest way to show who we are.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/_2000xAUTO_crop_center-center_85_none/15303397/Fiscal-Mania-BetterHalfCult-Holdings-Co.-03.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“We defined the world first. What would it look like to build a fictional training simulator designed to teach a CFO how to pilot AI-powered finances?” asks Better Half / Cult Holdings’ Chief Strategy Officer Alyssa Bonanno Mayer. Fiscal Mania is a bullet hell, a style of arcade game in which enemies arrive in endless waves that create chaotic patterns on screen. Both teams wanted lore deep enough to say who, inside the game’s fiction, developed it. “The game genre and connection to test-piloting gave us the answer,” details Senior Creative Strategist Bec Hac. The developer is Brex Systems, Inc. – a fictional arm of Brex. “We imagine Brex Systems as having a public, mainline series of products, but HyperAgent-01: Fiscal Mania as a kind of leaked prototype – an experiment too wild for public consumption that somehow broke containment,” Hac explains."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/_2000xAUTO_crop_center-center_85_none/15303442/Fiscal-Mania-BetterHalfCult-Holdings-Co.-05.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/_2000xAUTO_crop_center-center_85_none/15303448/Fiscal-Mania-BetterHalfCult-Holdings-Co.-06.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Players take the role of the Commander of Fiscal Order, a CFO shrunk to quantum scale and sent into a company’s mainframe aboard an AI-powered agent, and make their way through 12 levels and four quarters. The genre’s endless waves “resonated with the sentiment that many financial professionals and teams reported of the ceaseless wave of complexity that they face on a daily basis,” Hac notes."
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Unpaid invoices, rogue expenses and recurring charges become ships and turrets, each with its own attack pattern. Destroying any of these financial obligations would be fraud, so the Commander has no weapons. Success comes down to speed and precision. “We knew expenses would be our most common enemy; just as in real life, they are generally manageable, but the threat came from the sheer amount of them that builds quarter to quarter,” Hac tells us. Less common enemies represent bigger problems, such as the Corporate Offsite “that shoots champagne flutes and business cards.” Bosses “upend the rules of the game – such as the Audit that limits your movement path, or the Policy Violation that reverses the level’s controls,” she adds. The final boss is Operational Drag itself."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/_2000xAUTO_crop_center-center_85_none/15303483/Fiscal-Mania-BetterHalfCult-Holdings-Co.-04.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "To picture the simulator that Bonanno Mayer describes, the studio drew on bullet-hell classics such as Ikaruga and DonPachi, as well as video game culture more broadly. “We’re trying to strike a balance between the imagination of vintage references like the original Tron and Galaga, mixed with more modern club flyers, fighter jet UI and financial readouts,” she explains. The Fiscal Mania title is a custom, “hand-lettered piece inspired by arcade cabinet graphics and the geometry of the Brex flag logo,” details Creative Director Joe Haddad. It comes in a flat version for legibility and an airbrushed one with layers of bevels, 3D extrusions and lighting effects."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/Fiscal-Mania-BetterHalfCult-Holdings-Co.-07.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“The larger type scheme falls out of our thematic positioning of Brex as this reclusive, skunk-works game developer,” Haddad notes. Ornamental & Title Type’s geometric, motorsport-inspired Leto sets the Brex Systems lockups and works “especially well outlined.” Blaze Type’s neo-grotesque Slussen and Isa Ozler’s Kode Mono appear in the game identity’s small technical details, and Dinamo’s ABC Bingo, outlined and stretched, is used for the game-system lockups and the large Game Over screen."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/Fiscal-Mania-BetterHalfCult-Holdings-Co.-08.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Production partner Studio AM developed the game and fabricated the cabinets in illuminated acrylic and stainless steel. “We knew we wanted something in transparent acrylic, reminiscent of early game consoles,” explains Chief Creative Officer Will Mayer. The Brex Systems fiction shaped the cabinets, with a look influenced by warning labels and fighter jet markings. Studio AM suggested “cutting the Brex logos directly into the steel plating.”"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "A camera-powered system on the cabinets turns players into pixel-art avatars. Better Half / Cult Holdings’ creative technology team developed it, and Studio AM helped build it into the machines. The system uses “digital caricature within a strict set of visual parameters to maintain stylistic consistency across players,” Bonanno Mayer notes."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/_2000xAUTO_crop_center-center_85_none/15303682/Fiscal-Mania-BetterHalfCult-Holdings-Co.-09.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“We wanted it to feel like an early video game walkthrough guide, where you were genuinely discovering something,” Mayer tells us of the microsite. Developed by Gardener, it works as a classified terminal, with fictional archives, enemy dossiers, a live leaderboard and the game itself to play."
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Four Four Entertainment produced the events in both cities, and Hi Touch fabricated custom trophies. In New York, the cabinets were put on the street so people could walk up and play, and San Francisco hosted a full arcade night for founders, finance leaders and builders. Players in both cities fed one live leaderboard, competing to finish the fiscal year in record time."
-        }
-      ],
-      "caseStudyText": "Fiscal Mania is an original arcade game in which players have to survive a fiscal year. New York-based creative studio Better Half / Cult Holdings created it for Brex , a finance platform for growing companies, along with the arcade cabinets that house it, a microsite and launch events in New York and San Francisco.\n\nBrex’s core promise is eliminating operational drag – the build-up of administrative friction – for finance leaders. The company brought it to the studio with “a clear challenge: connect that promise to culture by showing it, not just pitching it,” the Brex team tells us. Better Half / Cult Holdings pitched several creative angles, and Brex chose video game speedrunning – the practice of finishing a game as fast as possible. “Speedrunning gave us a sharp metaphor for solving operational drag.”\n\nBrex was founded by builders and still writes its own software. CEO Pedro Franceschi taught himself to code at the age of eight, and by 12 he was hacking iPhones well enough to get notices from Apple. “Making a real arcade game, with a cabinet you can play, felt like the most honest way to show who we are.”\n\n“We defined the world first. What would it look like to build a fictional training simulator designed to teach a CFO how to pilot AI-powered finances?” asks Better Half / Cult Holdings’ Chief Strategy Officer Alyssa Bonanno Mayer. Fiscal Mania is a bullet hell, a style of arcade game in which enemies arrive in endless waves that create chaotic patterns on screen. Both teams wanted lore deep enough to say who, inside the game’s fiction, developed it. “The game genre and connection to test-piloting gave us the answer,” details Senior Creative Strategist Bec Hac. The developer is Brex Systems, Inc. – a fictional arm of Brex. “We imagine Brex Systems as having a public, mainline series of products, but HyperAgent-01: Fiscal Mania as a kind of leaked prototype – an experiment too wild for public consumption that somehow broke containment,” Hac explains.\n\nPlayers take the role of the Commander of Fiscal Order, a CFO shrunk to quantum scale and sent into a company’s mainframe aboard an AI-powered agent, and make their way through 12 levels and four quarters. The genre’s endless waves “resonated with the sentiment that many financial professionals and teams reported of the ceaseless wave of complexity that they face on a daily basis,” Hac notes.\n\nUnpaid invoices, rogue expenses and recurring charges become ships and turrets, each with its own attack pattern. Destroying any of these financial obligations would be fraud, so the Commander has no weapons. Success comes down to speed and precision. “We knew expenses would be our most common enemy; just as in real life, they are generally manageable, but the threat came from the sheer amount of them that builds quarter to quarter,” Hac tells us. Less common enemies represent bigger problems, such as the Corporate Offsite “that shoots champagne flutes and business cards.” Bosses “upend the rules of the game – such as the Audit that limits your movement path, or the Policy Violation that reverses the level’s controls,” she adds. The final boss is Operational Drag itself.\n\nTo picture the simulator that Bonanno Mayer describes, the studio drew on bullet-hell classics such as Ikaruga and DonPachi, as well as video game culture more broadly. “We’re trying to strike a balance between the imagination of vintage references like the original Tron and Galaga, mixed with more modern club flyers, fighter jet UI and financial readouts,” she explains. The Fiscal Mania title is a custom, “hand-lettered piece inspired by arcade cabinet graphics and the geometry of the Brex flag logo,” details Creative Director Joe Haddad. It comes in a flat version for legibility and an airbrushed one with layers of bevels, 3D extrusions and lighting effects.\n\n“The larger type scheme falls out of our thematic positioning of Brex as this reclusive, skunk-works game developer,” Haddad notes. Ornamental & Title Type’s geometric, motorsport-inspired Leto sets the Brex Systems lockups and works “especially well outlined.” Blaze Type’s neo-grotesque Slussen and Isa Ozler’s Kode Mono appear in the game identity’s small technical details, and Dinamo’s ABC Bingo, outlined and stretched, is used for the game-system lockups and the large Game Over screen.\n\nProduction partner Studio AM developed the game and fabricated the cabinets in illuminated acrylic and stainless steel. “We knew we wanted something in transparent acrylic, reminiscent of early game consoles,” explains Chief Creative Officer Will Mayer. The Brex Systems fiction shaped the cabinets, with a look influenced by warning labels and fighter jet markings. Studio AM suggested “cutting the Brex logos directly into the steel plating.”\n\nA camera-powered system on the cabinets turns players into pixel-art avatars. Better Half / Cult Holdings’ creative technology team developed it, and Studio AM helped build it into the machines. The system uses “digital caricature within a strict set of visual parameters to maintain stylistic consistency across players,” Bonanno Mayer notes.\n\n“We wanted it to feel like an early video game walkthrough guide, where you were genuinely discovering something,” Mayer tells us of the microsite. Developed by Gardener, it works as a classified terminal, with fictional archives, enemy dossiers, a live leaderboard and the game itself to play.\n\nFour Four Entertainment produced the events in both cities, and Hi Touch fabricated custom trophies. In New York, the cabinets were put on the street so people could walk up and play, and San Francisco hosted a full arcade night for founders, finance leaders and builders. Players in both cities fed one live leaderboard, competing to finish the fiscal year in record time.",
-      "caseStudyMedia": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/_2000xAUTO_crop_center-center_85_none/15303061/Fiscal-Mania-BetterHalfCult-Holdings-Co.-01.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/Fiscal-Mania-BetterHalfCult-Holdings-Co.-02.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/_2000xAUTO_crop_center-center_85_none/15303397/Fiscal-Mania-BetterHalfCult-Holdings-Co.-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/_2000xAUTO_crop_center-center_85_none/15303442/Fiscal-Mania-BetterHalfCult-Holdings-Co.-05.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/_2000xAUTO_crop_center-center_85_none/15303448/Fiscal-Mania-BetterHalfCult-Holdings-Co.-06.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/_2000xAUTO_crop_center-center_85_none/15303483/Fiscal-Mania-BetterHalfCult-Holdings-Co.-04.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/Fiscal-Mania-BetterHalfCult-Holdings-Co.-07.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/Fiscal-Mania-BetterHalfCult-Holdings-Co.-08.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/survive-the-fiscal-year-in-better-half-cult-holdings-game-for-brex/_2000xAUTO_crop_center-center_85_none/15303682/Fiscal-Mania-BetterHalfCult-Holdings-Co.-09.webp"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/how-afternow-put-kinetiks-identity-and-four-products-into-one-system",
-      "titleOriginal": "How Afternow put Kinetik’s identity and four products into one system",
-      "textOriginal": "Kinetik is a healthcare transportation platform that gets members to their appointments, working with health plans, brokers and transportation providers. Croatian agency Afternow has worked with Kinetik for four years, leading its rebrand, redesigning its website twice and rebuilding the design system behind four of its products.\n\nKinetik first commissioned Afternow in 2022 for a three-month product engagement on its trip scheduler, now Kinetik Atlas, where trip assignment, tracking and billing were spread across separate systems and the product had outgrown its own structure. The first job was structure – a full audit of the product’s features, clear documentation and a shared picture of how each party moves through the ecosystem. “The work kept growing because it kept working,” explains Kinetik’s Chief of Staff Elizabeth Jepsen. The Kinetik Health member app followed in July 2024, and the partnership now includes a marketing retainer. The identity debuted on 8th July 2026 in New York, during Kinetik’s State of NEMT (non-emergency medical transportation) 2026 webinar, and the redesigned website went live the same day.",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-02_2026-11-02-142409_qqvi.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/_2000xAUTO_crop_center-center_85_none/15545356/Kinetik-Afternow-02_2026-11-02-142409_qqvi.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "Kinetik is a healthcare transportation platform that gets members to their appointments, working with health plans, brokers and transportation providers. Croatian agency Afternow has worked with Kinetik for four years, leading its rebrand, redesigning its website twice and rebuilding the design system behind four of its products."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-01.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Kinetik first commissioned Afternow in 2022 for a three-month product engagement on its trip scheduler, now Kinetik Atlas, where trip assignment, tracking and billing were spread across separate systems and the product had outgrown its own structure. The first job was structure – a full audit of the product’s features, clear documentation and a shared picture of how each party moves through the ecosystem. “The work kept growing because it kept working,” explains Kinetik’s Chief of Staff Elizabeth Jepsen. The Kinetik Health member app followed in July 2024, and the partnership now includes a marketing retainer. The identity debuted on 8th July 2026 in New York, during Kinetik’s State of NEMT (non-emergency medical transportation) 2026 webinar, and the redesigned website went live the same day."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-04.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“Healthtech brands tend to look the same: clean sans serifs, a clinical blue, and minimalist screens. Kinetik needed an identity people would remember, because its job is to convince health plans that transportation is part of care, building on the positioning we developed with Innovatemap. That argument is emotional before it’s operational,” Afternow’s Head of Brand & Website Vicente Reyes Montealegre tells us. The identity’s painterly city landscapes “started with one moment from a member’s journey: looking out of a car window on the way to an appointment, watching the city go by,” he adds. “We wanted that feeling of movement and calm, closer to an impressionist painting than a typical hospital photo.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-07.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-08_2026-10-26-112900_totd.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Deep greens, gold, salmon and lavender – taken from a city at the end of the day seen from a moving car – lead in the painterly scenes and gradients, and in the highlights that draw attention to a key line or figure. Purple replaces medical blue and is used for type, backgrounds, navigation and product interfaces, keeping contrast high for accessibility."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-11_2026-10-26-113159_mrbl.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-10_2026-10-26-113157_esxp.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Afternow generated the landscapes with AI and art-directed them heavily. Working in Midjourney, the team built the scenes in a loose, painterly style, then retouched each one to bring its light, brushstroke and colour in line with the palette. The prompts and references are documented in the guidelines so that new images stay consistent. For large formats, such as a 96-by-90-inch event backdrop, the images were extended with Adobe Firefly, and many of the scenes were animated in Midjourney, too – “kept deliberately light and slow so the movement feels like a passing view instead of an effect,” Senior Brand Designer Eliana Martínez notes."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-06.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Alongside the landscapes, Afternow curated images of the people that Kinetik serves – older members and carers among them – at home, in the city and with family, and rarely in a clinical setting. The images are sourced from Stocksy, which Afternow chose for the candid, editorial feel. “Photography shows people; the scenes show place and movement. When a piece needs to say who Kinetik serves, it leads with a person. When it needs atmosphere, the journey or a backdrop for product screens, it leads with a city scene,” Reyes Montealegre details."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/_2000xAUTO_crop_center-center_85_none/15545323/Kinetik-Afternow-13_2026-11-02-142316_nhci.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-12_2026-10-26-113056_mbbj.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The voice that Kinetik needed for its case to health plans comes from Grilli Type’s serif GT Alpina, which has some play in its shapes. Colophon Foundry’s quiet, open sans serif DM Sans is used at small sizes, across products where people spend all day reading trip details, claim statuses and appointment times, and where many members are older or have low vision. “Large type speaks for the brand; small type steps back and lets the content work,” Martínez explains. GT Alpina’s italic appears in the headlines. “The italic is reserved for the words that carry the human stake or the size of the promise. In ‘the care they deserve,’ it lands on who the work is for. In ‘end to end,’ it lands on the scope Kinetik commits to,” they add."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/_2000xAUTO_crop_center-center_85_none/15545333/Kinetik-Afternow-05_2026-11-02-142332_whrp.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Afternow refined Kinetik’s existing mark instead of redrawing it, making the ‘K’ sharper and more geometric and the wordmark more balanced. “The icon already carried the right idea: a capital ‘K’ drawn in one curved stroke, with a dot at the end like a destination marker on a map,” Reyes Montealegre reveals. “Getting someone to their appointment is what Kinetik does, so the mark already told the story.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/_2000xAUTO_crop_center-center_85_none/15545340/Kinetik-Afternow-14_2026-11-02-142348_ozfo.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/_2000xAUTO_crop_center-center_85_none/15080952/Kinetik-Afternow-15.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Afternow rebuilt the design system in 2025 while the product team kept shipping. “Before, every new screen was a small negotiation. The products in scope had grown in parallel, components overlapped and nobody could say with confidence what was live,” Jepsen recalls. The four products that the system covers serve very different people. Atlas and Compass are built for administrators and health plan providers, who need dense, fast screens with real-time visibility across thousands of trips. Kinetik Health is the mobile app for mostly elderly members, who need large touch targets, few steps and a calm pace, and for the carers who book on their behalf. Pulse automates claims for transportation providers."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-16.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The system flexes through tokens, the shared settings that every product draws on. “Spacing, sizing and density tokens let the same component sit tight in a scheduling table or open up for a member’s thumb,” Product Designer Darko Stankovic tells us. Every colour is mapped to a meaning, such as a trip that needs attention or a claim waiting for review, and the type system, status language and accessibility are fixed across all four products. The system has more than 300 components and more than 2,000 screens built on shared tokens. Pulse, which existed only in code with no interface to start from, “looked like Kinetik from its first screens,” Jepsen notes. Health plans and transportation providers have told Kinetik that the brand now matches the company that it is – “a tech-enabled services company and an operating partner, not a start-up tech vendor.”"
-        }
-      ],
-      "caseStudyText": "Kinetik is a healthcare transportation platform that gets members to their appointments, working with health plans, brokers and transportation providers. Croatian agency Afternow has worked with Kinetik for four years, leading its rebrand, redesigning its website twice and rebuilding the design system behind four of its products.\n\nKinetik first commissioned Afternow in 2022 for a three-month product engagement on its trip scheduler, now Kinetik Atlas, where trip assignment, tracking and billing were spread across separate systems and the product had outgrown its own structure. The first job was structure – a full audit of the product’s features, clear documentation and a shared picture of how each party moves through the ecosystem. “The work kept growing because it kept working,” explains Kinetik’s Chief of Staff Elizabeth Jepsen. The Kinetik Health member app followed in July 2024, and the partnership now includes a marketing retainer. The identity debuted on 8th July 2026 in New York, during Kinetik’s State of NEMT (non-emergency medical transportation) 2026 webinar, and the redesigned website went live the same day.\n\n“Healthtech brands tend to look the same: clean sans serifs, a clinical blue, and minimalist screens. Kinetik needed an identity people would remember, because its job is to convince health plans that transportation is part of care, building on the positioning we developed with Innovatemap. That argument is emotional before it’s operational,” Afternow’s Head of Brand & Website Vicente Reyes Montealegre tells us. The identity’s painterly city landscapes “started with one moment from a member’s journey: looking out of a car window on the way to an appointment, watching the city go by,” he adds. “We wanted that feeling of movement and calm, closer to an impressionist painting than a typical hospital photo.”\n\nDeep greens, gold, salmon and lavender – taken from a city at the end of the day seen from a moving car – lead in the painterly scenes and gradients, and in the highlights that draw attention to a key line or figure. Purple replaces medical blue and is used for type, backgrounds, navigation and product interfaces, keeping contrast high for accessibility.\n\nAfternow generated the landscapes with AI and art-directed them heavily. Working in Midjourney, the team built the scenes in a loose, painterly style, then retouched each one to bring its light, brushstroke and colour in line with the palette. The prompts and references are documented in the guidelines so that new images stay consistent. For large formats, such as a 96-by-90-inch event backdrop, the images were extended with Adobe Firefly, and many of the scenes were animated in Midjourney, too – “kept deliberately light and slow so the movement feels like a passing view instead of an effect,” Senior Brand Designer Eliana Martínez notes.\n\nAlongside the landscapes, Afternow curated images of the people that Kinetik serves – older members and carers among them – at home, in the city and with family, and rarely in a clinical setting. The images are sourced from Stocksy, which Afternow chose for the candid, editorial feel. “Photography shows people; the scenes show place and movement. When a piece needs to say who Kinetik serves, it leads with a person. When it needs atmosphere, the journey or a backdrop for product screens, it leads with a city scene,” Reyes Montealegre details.\n\nThe voice that Kinetik needed for its case to health plans comes from Grilli Type’s serif GT Alpina, which has some play in its shapes. Colophon Foundry’s quiet, open sans serif DM Sans is used at small sizes, across products where people spend all day reading trip details, claim statuses and appointment times, and where many members are older or have low vision. “Large type speaks for the brand; small type steps back and lets the content work,” Martínez explains. GT Alpina’s italic appears in the headlines. “The italic is reserved for the words that carry the human stake or the size of the promise. In ‘the care they deserve,’ it lands on who the work is for. In ‘end to end,’ it lands on the scope Kinetik commits to,” they add.\n\nAfternow refined Kinetik’s existing mark instead of redrawing it, making the ‘K’ sharper and more geometric and the wordmark more balanced. “The icon already carried the right idea: a capital ‘K’ drawn in one curved stroke, with a dot at the end like a destination marker on a map,” Reyes Montealegre reveals. “Getting someone to their appointment is what Kinetik does, so the mark already told the story.”\n\nAfternow rebuilt the design system in 2025 while the product team kept shipping. “Before, every new screen was a small negotiation. The products in scope had grown in parallel, components overlapped and nobody could say with confidence what was live,” Jepsen recalls. The four products that the system covers serve very different people. Atlas and Compass are built for administrators and health plan providers, who need dense, fast screens with real-time visibility across thousands of trips. Kinetik Health is the mobile app for mostly elderly members, who need large touch targets, few steps and a calm pace, and for the carers who book on their behalf. Pulse automates claims for transportation providers.\n\nThe system flexes through tokens, the shared settings that every product draws on. “Spacing, sizing and density tokens let the same component sit tight in a scheduling table or open up for a member’s thumb,” Product Designer Darko Stankovic tells us. Every colour is mapped to a meaning, such as a trip that needs attention or a claim waiting for review, and the type system, status language and accessibility are fixed across all four products. The system has more than 300 components and more than 2,000 screens built on shared tokens. Pulse, which existed only in code with no interface to start from, “looked like Kinetik from its first screens,” Jepsen notes. Health plans and transportation providers have told Kinetik that the brand now matches the company that it is – “a tech-enabled services company and an operating partner, not a start-up tech vendor.”",
-      "caseStudyMedia": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/_2000xAUTO_crop_center-center_85_none/15545356/Kinetik-Afternow-02_2026-11-02-142409_qqvi.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-01.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-04.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-07.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-08_2026-10-26-112900_totd.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-11_2026-10-26-113159_mrbl.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-10_2026-10-26-113157_esxp.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-06.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/_2000xAUTO_crop_center-center_85_none/15545323/Kinetik-Afternow-13_2026-11-02-142316_nhci.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-12_2026-10-26-113056_mbbj.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/_2000xAUTO_crop_center-center_85_none/15545333/Kinetik-Afternow-05_2026-11-02-142332_whrp.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/_2000xAUTO_crop_center-center_85_none/15545340/Kinetik-Afternow-14_2026-11-02-142348_ozfo.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/_2000xAUTO_crop_center-center_85_none/15080952/Kinetik-Afternow-15.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-afternow-put-kinetiks-identity-and-four-products-into-one-system/Kinetik-Afternow-16.mp4"
         }
       ]
     }
