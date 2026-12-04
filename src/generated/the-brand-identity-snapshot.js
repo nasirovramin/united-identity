@@ -7,6 +7,136 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch",
+      "titleOriginal": "ImaginaryFriend draws on the American West for steak brand Papi Ranch",
+      "textOriginal": "David ‘Papi’ Einhorn opened Papi Steak in Miami Beach in 2019, later bringing it to Fontainebleau Las Vegas. The steakhouse is known for its $1,000 Beefcase, a 55oz wagyu tomahawk that is served in a briefcase. With Papi Ranch , Einhorn is bringing the Papi Steak experience home as a direct-to-consumer steak brand that delivers the restaurant’s cuts to the customer’s door.\n\nMultidisciplinary creative studio ImaginaryFriend came on board as an equity partner to develop Papi Ranch’s name, identity, packaging, website and launch campaign. “We weren’t approaching this as an agency answering a brief. We were approaching it as founders building a business,” Co-founder & Co-CCO Daniel Bonder tells us.",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/Papi-Ranch-ImaginaryFriend-01.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/_2000xAUTO_crop_center-center_85_none/15591048/Papi-Ranch-ImaginaryFriend-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "David ‘Papi’ Einhorn opened Papi Steak in Miami Beach in 2019, later bringing it to Fontainebleau Las Vegas. The steakhouse is known for its $1,000 Beefcase, a 55oz wagyu tomahawk that is served in a briefcase. With Papi Ranch , Einhorn is bringing the Papi Steak experience home as a direct-to-consumer steak brand that delivers the restaurant’s cuts to the customer’s door."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/_2000xAUTO_crop_center-center_85_none/15591049/Papi-Ranch-ImaginaryFriend-02.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Multidisciplinary creative studio ImaginaryFriend came on board as an equity partner to develop Papi Ranch’s name, identity, packaging, website and launch campaign. “We weren’t approaching this as an agency answering a brief. We were approaching it as founders building a business,” Co-founder & Co-CCO Daniel Bonder tells us."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/_2000xAUTO_crop_center-center_85_none/15591051/Papi-Ranch-ImaginaryFriend-04-v2.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Papi Steak isn’t just a restaurant. It’s an experience. There’s theatre, anticipation, a little outrageousness and a lot of personality. The challenge was figuring out how to bottle that feeling and deliver it to someone’s doorstep,” Bonder explains. “From the moment you discover the brand to the moment you open the box, there needed to be that same larger-than-life sense of occasion.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/Papi-Ranch-ImaginaryFriend-11.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Papi Steak already had something most brands spend years trying to build: a name people know, a cult following and a personality all its own,” Bonder notes. ImaginaryFriend wanted “to build on that equity rather than start from scratch,” so named the brand Papi Ranch, which he calls “a natural extension of the Papi universe.” The name has “a sense of place, provenance and personality. And importantly, it gives us room to build a brand that can go well beyond beef, drawing on the mythology and cultural appeal of the American West.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/_2000xAUTO_crop_center-center_85_none/15591054/Papi-Ranch-ImaginaryFriend-07.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“We wanted to create an identity that felt like it had always belonged to Papi, but could stand confidently on its own,” Bonder details. The identity builds on Papi Steak’s calligraphic wordmark and adds a custom-drawn charging bull, which ties to “the energy and attitude of the American West.” A horseshoe seal is a secondary, more subtle signature for packaging, merchandise and digital touchpoints. The broader visual world draws on the iconography of traditional American ranching. “It needed to feel equally at home stamped onto packaging, sitting proudly on a website or appearing in the middle of Times Square,” Bonder explains."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/Papi-Ranch-ImaginaryFriend-08-v4.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The headlines are set in Pangram Pangram’s PP Watch, a bold, extended sans serif that brings “a contemporary confidence and impact,” Bonder notes. Luzi Type’s Messina Sans is used for more functional communications, with the pairing “creating a balance between personality and practicality.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/Papi-Ranch-ImaginaryFriend-08-v3.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "ImaginaryFriend reimagined the Beefcase from Papi Steak for the home, giving it a Western-inspired makeover and making it lighter and more practical. “But we weren’t about to lose any of the extravagance. The cowhide case, the gloves, the brander, even a custom lighting system,” Bonder tells us. “It’s completely outrageous in the best possible way.” Celebrities, athletes and steak lovers have photographed and shared the Papi Ranch Beefcase, which ImaginaryFriend suggests for birthdays, bachelor parties and big wins. The identity also extends beyond traditional packaging into custom merchandise, accessories and objects that people would want to keep. “Ultimately, the ambition was to make something people are as excited to show off as they are to eat.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/_2000xAUTO_crop_center-center_85_none/15591052/Papi-Ranch-ImaginaryFriend-05-v2.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/_2000xAUTO_crop_center-center_85_none/15591053/Papi-Ranch-ImaginaryFriend-06.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“We leaned into the mythology of a fictionalised American West, creating a world around Papi: of cowboys, swagger, cinematic storytelling and larger-than-life steaks,” Bonder notes of the launch campaign. The studio wanted people to feel “intrigued, entertained and certainly hungry,” and that Papi Ranch was “a world they just had to experience for themselves.” The campaign includes the Steak Slinger film and a Times Square takeover that parodied the Marlboro ads shot in the West. Einhorn even arrived for the takeover on horseback."
+        }
+      ],
+      "caseStudyText": "David ‘Papi’ Einhorn opened Papi Steak in Miami Beach in 2019, later bringing it to Fontainebleau Las Vegas. The steakhouse is known for its $1,000 Beefcase, a 55oz wagyu tomahawk that is served in a briefcase. With Papi Ranch , Einhorn is bringing the Papi Steak experience home as a direct-to-consumer steak brand that delivers the restaurant’s cuts to the customer’s door.\n\nMultidisciplinary creative studio ImaginaryFriend came on board as an equity partner to develop Papi Ranch’s name, identity, packaging, website and launch campaign. “We weren’t approaching this as an agency answering a brief. We were approaching it as founders building a business,” Co-founder & Co-CCO Daniel Bonder tells us.\n\n“Papi Steak isn’t just a restaurant. It’s an experience. There’s theatre, anticipation, a little outrageousness and a lot of personality. The challenge was figuring out how to bottle that feeling and deliver it to someone’s doorstep,” Bonder explains. “From the moment you discover the brand to the moment you open the box, there needed to be that same larger-than-life sense of occasion.”\n\n“Papi Steak already had something most brands spend years trying to build: a name people know, a cult following and a personality all its own,” Bonder notes. ImaginaryFriend wanted “to build on that equity rather than start from scratch,” so named the brand Papi Ranch, which he calls “a natural extension of the Papi universe.” The name has “a sense of place, provenance and personality. And importantly, it gives us room to build a brand that can go well beyond beef, drawing on the mythology and cultural appeal of the American West.”\n\n“We wanted to create an identity that felt like it had always belonged to Papi, but could stand confidently on its own,” Bonder details. The identity builds on Papi Steak’s calligraphic wordmark and adds a custom-drawn charging bull, which ties to “the energy and attitude of the American West.” A horseshoe seal is a secondary, more subtle signature for packaging, merchandise and digital touchpoints. The broader visual world draws on the iconography of traditional American ranching. “It needed to feel equally at home stamped onto packaging, sitting proudly on a website or appearing in the middle of Times Square,” Bonder explains.\n\nThe headlines are set in Pangram Pangram’s PP Watch, a bold, extended sans serif that brings “a contemporary confidence and impact,” Bonder notes. Luzi Type’s Messina Sans is used for more functional communications, with the pairing “creating a balance between personality and practicality.”\n\nImaginaryFriend reimagined the Beefcase from Papi Steak for the home, giving it a Western-inspired makeover and making it lighter and more practical. “But we weren’t about to lose any of the extravagance. The cowhide case, the gloves, the brander, even a custom lighting system,” Bonder tells us. “It’s completely outrageous in the best possible way.” Celebrities, athletes and steak lovers have photographed and shared the Papi Ranch Beefcase, which ImaginaryFriend suggests for birthdays, bachelor parties and big wins. The identity also extends beyond traditional packaging into custom merchandise, accessories and objects that people would want to keep. “Ultimately, the ambition was to make something people are as excited to show off as they are to eat.”\n\n“We leaned into the mythology of a fictionalised American West, creating a world around Papi: of cowboys, swagger, cinematic storytelling and larger-than-life steaks,” Bonder notes of the launch campaign. The studio wanted people to feel “intrigued, entertained and certainly hungry,” and that Papi Ranch was “a world they just had to experience for themselves.” The campaign includes the Steak Slinger film and a Times Square takeover that parodied the Marlboro ads shot in the West. Einhorn even arrived for the takeover on horseback.",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/_2000xAUTO_crop_center-center_85_none/15591048/Papi-Ranch-ImaginaryFriend-01.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/_2000xAUTO_crop_center-center_85_none/15591049/Papi-Ranch-ImaginaryFriend-02.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/_2000xAUTO_crop_center-center_85_none/15591051/Papi-Ranch-ImaginaryFriend-04-v2.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/Papi-Ranch-ImaginaryFriend-11.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/_2000xAUTO_crop_center-center_85_none/15591054/Papi-Ranch-ImaginaryFriend-07.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/Papi-Ranch-ImaginaryFriend-08-v4.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/Papi-Ranch-ImaginaryFriend-08-v3.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/_2000xAUTO_crop_center-center_85_none/15591052/Papi-Ranch-ImaginaryFriend-05-v2.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch/_2000xAUTO_crop_center-center_85_none/15591053/Papi-Ranch-ImaginaryFriend-06.webp"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/how-wedge-broke-the-rules-of-frozen-food-branding-for-ojal%C3%A1",
       "titleOriginal": "How Wedge broke the rules of frozen food branding for Ojalá",
       "textOriginal": "Ojalá is a frozen food brand of Mexican dishes that are ready in minutes, launched by the family business behind Chef Bombay. “After years of building, we wanted to explore what we could do with another cuisine,” explains Marketing Director Khadija Jiwani. “We saw a lot of opportunity in Mexican frozen food, both in terms of the variety of products available and how they were being made. We wanted to bring the same approach we take with Chef Bombay to Ojalá, making good food from scratch without taking shortcuts.” The business turned to Montreal and Los Angeles-based design studio Wedge to create the identity and packaging.\n\nThe name, a Spanish word and common expression in Latin America that translates to ‘I wish for’ or ‘I hope for,’ came from Jiwani. Wedge’s Creative Director Sarah Di Domenico remembers her words in Wedge’s introductory call: “Ojalá is a promise of magic and possibility. A promise of great-tasting food with flavours of home. I know the CPG rules, but I want you to break the rules.” Jiwani also adds that “there’s so much inspiration to draw from Mexican visual culture, and we really wanted to give the Wedge team the freedom to explore that.”",
@@ -4206,178 +4336,6 @@ const snapshot={
         {
           "type": "image",
           "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280261/Tula-Louise-Twice-Shy-Studio-12.webp"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity",
-      "titleOriginal": "A sub-45-minute 10K gave Tinloof the concept for Enroute’s identity",
-      "textOriginal": "Enroute is a running/cycling store and community based in Vancouver that had gone for years without a clearly defined identity. With plans to grow beyond Canada, new retail stores and its first mobile app ahead, Enroute commissioned design and development agency Tinloof to create its first proper brand strategy, visual and motion identity, online store and app design. Tinloof added a watch app, too. “We needed a clear identity to root ourselves in,” explains Enroute’s founder, Sebastian Salas, a former professional athlete. “This would allow us to move confidently and create one Enroute experience across physical and online stores.”\n\n“They don’t have a single product to anchor to. They carry a whole catalogue of brands. So the idea had to be a system every brand could plug into,” explains Tinloof’s Creative Director Viktor Horváth, who led the project. Tinloof landed on the line ‘Outpace Yourself.’ “It works for Salomon; it works for whoever,” he adds. “And it allows the products to remain prominent. Products first, Enroute second.” Viktor was chasing a sub-45-minute 10K while designing the identity. “When you’re chasing that, you don’t drink 10 beers the night before,” he notes. “You reshape your whole life around one thing, and you’re already pushing yourself before you’ve even laced up. That’s the principle that shaped the brand idea.”",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15206689.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-01.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "Enroute is a running/cycling store and community based in Vancouver that had gone for years without a clearly defined identity. With plans to grow beyond Canada, new retail stores and its first mobile app ahead, Enroute commissioned design and development agency Tinloof to create its first proper brand strategy, visual and motion identity, online store and app design. Tinloof added a watch app, too. “We needed a clear identity to root ourselves in,” explains Enroute’s founder, Sebastian Salas, a former professional athlete. “This would allow us to move confidently and create one Enroute experience across physical and online stores.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-15.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“They don’t have a single product to anchor to. They carry a whole catalogue of brands. So the idea had to be a system every brand could plug into,” explains Tinloof’s Creative Director Viktor Horváth, who led the project. Tinloof landed on the line ‘Outpace Yourself.’ “It works for Salomon; it works for whoever,” he adds. “And it allows the products to remain prominent. Products first, Enroute second.” Viktor was chasing a sub-45-minute 10K while designing the identity. “When you’re chasing that, you don’t drink 10 beers the night before,” he notes. “You reshape your whole life around one thing, and you’re already pushing yourself before you’ve even laced up. That’s the principle that shaped the brand idea.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15207497/Enroute-Tinloof-12.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15207499/Enroute-Tinloof-13.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "‘Outpace Yourself’ also shapes the visual language, which Tinloof built around the idea of pushing to the limit, with elements that stretch and compress under pressure. “You tighten the timeline to expand the capability,” Viktor details. “You want sub-50, then sub-45, then sub-40. Tighter, tighter, tighter. By squeezing the time, you’re literally expanding what your body can do.” That thinking also went into the wordmark, which is based on Only by Swiss Typefaces – its letterforms modified to make the logotype as wide as possible and set with extremely tight kerning."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-10.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Tinloof designed a graphic symbol of dots and bars, informed by the body’s performance metrics, such as lactate levels and VO₂ max. “The dot system represents a simple, universal concept in sport: a starting point and a finish line,” Viktor tells us. “Regardless of the discipline, there’s always a point where you begin and a goal you’re working towards.” The agency first proposed the dots as the primary logomark, but Enroute preferred a more traditional, recognisable one made from the letter ‘e.’ The symbol sits alongside it. “A symbol you don’t decode instantly is a good symbol: it generates curiosity,” he notes."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-04.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-05.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Beyond the symbol, the dots represent training data, and their number depends on the distance of a run or ride. A 5K has four dots, for example, with a fifth marking the finish line. Dots counted this way appear on community activities, session trackers and posters for group runs. “Their spacing also reflects the type of activity and the intensity of the effort,” Viktor explains. “During an easy 10K run or cycling session, where you maintain a consistent effort in Zone 2 at around 135 BPM, the dots follow a steady, rhythmic pattern with almost equal spacing. For a high-intensity session, the pattern changes. You might start with a 2K warm-up in Zone 2, followed by a series of short, intense sprints and recovery periods. These shifts in intensity break the regular rhythm, creating a more dynamic pattern that reflects the different training blocks.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-02.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Florian Karsten’s FK Grotesk is used for all typography other than the wordmark, from the online stores and app to printed materials. Tinloof picked it for its “strong geometric precision.” “When you set text flush to the edges, top, bottom, left or right, it locks into a sharp line,” Viktor notes. “There’s a sense of stability to it, especially in the bold weights, where the text forms solid blocks.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15206857/Enroute-Tinloof-03.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The palette of Wet Grey, Soft Grey and Black is muted, so imagery of footwear and apparel remains the focus. The art direction applies the blurred perception that comes with physical exertion to real-life photography of athletes in motion. “Sharp shots are about the brands, and we didn’t want to compete with them,” Viktor explains. “Blurred crops of a face mid-struggle, a smile, teeth, an eye. Those are about the activity and the community.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-14.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The motion identity, led by Charles Carlos, draws on the same performance metrics behind the dots and bars. “It’s what’s happening inside your body during effort, translated into the work,” Viktor adds. A teaser made with 3D designer Ali Raybould and sound designer Markus Sasse shows footsteps through mud and snow."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15207319/Enroute-Tinloof-11.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "A unified design system serves both online stores, enroute.run for running and enroute.cc for cycling, with only the products changing between them. On the stores, the dots track orders, and each status becomes “a checkpoint along the way, ending when the order arrives,” Viktor tells us. Enroute has also envisioned a custom report after a VO₂ max test, where the dots would show how someone performed. In the app, which lets the community discover, create and join events, the dots track personal progress, with checkpoints such as registering for a first community activity and then taking part in 10 activities. “On the personal side, you never reach the finish line,” he notes. “You can always be better. There’s no cap on becoming a better athlete, so the line just keeps stretching.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15207152/Enroute-Tinloof-08.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15207154/Enroute-Tinloof-09.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Enroute’s community met the identity “initially with surprise,” Salas tells us. “There was a mix of feelings; some loved it deeply, while others felt strongly about it. But that was expected,” he adds. “The community easily recognises us, and we feel more confident taking on more initiatives.” Since the identity went live, Enroute has opened a store in Boulder, in the US, and launched HR40, a digital companion on its site that helps athletes and sports enthusiasts pick the best gear for their goals. “Its brand is an extension of the system we created.”"
-        }
-      ],
-      "caseStudyText": "Enroute is a running/cycling store and community based in Vancouver that had gone for years without a clearly defined identity. With plans to grow beyond Canada, new retail stores and its first mobile app ahead, Enroute commissioned design and development agency Tinloof to create its first proper brand strategy, visual and motion identity, online store and app design. Tinloof added a watch app, too. “We needed a clear identity to root ourselves in,” explains Enroute’s founder, Sebastian Salas, a former professional athlete. “This would allow us to move confidently and create one Enroute experience across physical and online stores.”\n\n“They don’t have a single product to anchor to. They carry a whole catalogue of brands. So the idea had to be a system every brand could plug into,” explains Tinloof’s Creative Director Viktor Horváth, who led the project. Tinloof landed on the line ‘Outpace Yourself.’ “It works for Salomon; it works for whoever,” he adds. “And it allows the products to remain prominent. Products first, Enroute second.” Viktor was chasing a sub-45-minute 10K while designing the identity. “When you’re chasing that, you don’t drink 10 beers the night before,” he notes. “You reshape your whole life around one thing, and you’re already pushing yourself before you’ve even laced up. That’s the principle that shaped the brand idea.”\n\n‘Outpace Yourself’ also shapes the visual language, which Tinloof built around the idea of pushing to the limit, with elements that stretch and compress under pressure. “You tighten the timeline to expand the capability,” Viktor details. “You want sub-50, then sub-45, then sub-40. Tighter, tighter, tighter. By squeezing the time, you’re literally expanding what your body can do.” That thinking also went into the wordmark, which is based on Only by Swiss Typefaces – its letterforms modified to make the logotype as wide as possible and set with extremely tight kerning.\n\nTinloof designed a graphic symbol of dots and bars, informed by the body’s performance metrics, such as lactate levels and VO₂ max. “The dot system represents a simple, universal concept in sport: a starting point and a finish line,” Viktor tells us. “Regardless of the discipline, there’s always a point where you begin and a goal you’re working towards.” The agency first proposed the dots as the primary logomark, but Enroute preferred a more traditional, recognisable one made from the letter ‘e.’ The symbol sits alongside it. “A symbol you don’t decode instantly is a good symbol: it generates curiosity,” he notes.\n\nBeyond the symbol, the dots represent training data, and their number depends on the distance of a run or ride. A 5K has four dots, for example, with a fifth marking the finish line. Dots counted this way appear on community activities, session trackers and posters for group runs. “Their spacing also reflects the type of activity and the intensity of the effort,” Viktor explains. “During an easy 10K run or cycling session, where you maintain a consistent effort in Zone 2 at around 135 BPM, the dots follow a steady, rhythmic pattern with almost equal spacing. For a high-intensity session, the pattern changes. You might start with a 2K warm-up in Zone 2, followed by a series of short, intense sprints and recovery periods. These shifts in intensity break the regular rhythm, creating a more dynamic pattern that reflects the different training blocks.”\n\nFlorian Karsten’s FK Grotesk is used for all typography other than the wordmark, from the online stores and app to printed materials. Tinloof picked it for its “strong geometric precision.” “When you set text flush to the edges, top, bottom, left or right, it locks into a sharp line,” Viktor notes. “There’s a sense of stability to it, especially in the bold weights, where the text forms solid blocks.”\n\nThe palette of Wet Grey, Soft Grey and Black is muted, so imagery of footwear and apparel remains the focus. The art direction applies the blurred perception that comes with physical exertion to real-life photography of athletes in motion. “Sharp shots are about the brands, and we didn’t want to compete with them,” Viktor explains. “Blurred crops of a face mid-struggle, a smile, teeth, an eye. Those are about the activity and the community.”\n\nThe motion identity, led by Charles Carlos, draws on the same performance metrics behind the dots and bars. “It’s what’s happening inside your body during effort, translated into the work,” Viktor adds. A teaser made with 3D designer Ali Raybould and sound designer Markus Sasse shows footsteps through mud and snow.\n\nA unified design system serves both online stores, enroute.run for running and enroute.cc for cycling, with only the products changing between them. On the stores, the dots track orders, and each status becomes “a checkpoint along the way, ending when the order arrives,” Viktor tells us. Enroute has also envisioned a custom report after a VO₂ max test, where the dots would show how someone performed. In the app, which lets the community discover, create and join events, the dots track personal progress, with checkpoints such as registering for a first community activity and then taking part in 10 activities. “On the personal side, you never reach the finish line,” he notes. “You can always be better. There’s no cap on becoming a better athlete, so the line just keeps stretching.”\n\nEnroute’s community met the identity “initially with surprise,” Salas tells us. “There was a mix of feelings; some loved it deeply, while others felt strongly about it. But that was expected,” he adds. “The community easily recognises us, and we feel more confident taking on more initiatives.” Since the identity went live, Enroute has opened a store in Boulder, in the US, and launched HR40, a digital companion on its site that helps athletes and sports enthusiasts pick the best gear for their goals. “Its brand is an extension of the system we created.”",
-      "caseStudyMedia": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-01.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-15.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15207497/Enroute-Tinloof-12.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15207499/Enroute-Tinloof-13.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-10.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-04.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-05.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-02.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15206857/Enroute-Tinloof-03.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/Enroute-Tinloof-14.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15207319/Enroute-Tinloof-11.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15207152/Enroute-Tinloof-08.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/a-sub-45-minute-10k-gave-tinloof-the-concept-for-enroutes-identity/_2000xAUTO_crop_center-center_85_none/15207154/Enroute-Tinloof-09.webp"
         }
       ]
     }
