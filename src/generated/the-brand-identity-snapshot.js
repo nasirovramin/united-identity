@@ -3811,6 +3811,533 @@ const snapshot={
           "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/moving-stills-phone-wallpapers/_2000xAUTO_crop_center-center_85_none/5043238/MovingStills-Horizontal-1.webp"
         }
       ]
+    },
+    {
+      "canonicalUrl": "https://the-brandidentity.com/project/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system",
+      "titleOriginal": "Ashfall Studio extends Carnilove’s pet food identity into a system",
+      "textOriginal": "Carnilove is a premium pet-food brand that is sold in more than 80 markets, with an identity that Design Bridge and Partners created around the tension between the domestic pet and its wilder instincts. Prague-based design and technology partner Ashfall Studio came on board to take that identity further, spending 18 months developing it into a system for Carnilove’s teams to use across all of those markets.\n\n“We had just been through a big strategic and creative process with Design Bridge, and we were really happy with where the brand was heading,” Carnilove’s Art Director Adam Křena tells us. “The question was how to bring it to life everywhere Carnilove appears.” Ashfall Studio kept the True Instinct concept behind that tension, along with the logo, custom typeface, colour scheme and packaging. “It’s a bit like the difference between designing a car and building a car factory,” explains the studio’s Founder & Design Director Martin Ehrlich. “When people talk about branding, they are usually talking about the car, but much of the work is about building the factory.”",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-24.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15586741/Carnilove-Ashfall-Studio-24.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "Carnilove is a premium pet-food brand that is sold in more than 80 markets, with an identity that Design Bridge and Partners created around the tension between the domestic pet and its wilder instincts. Prague-based design and technology partner Ashfall Studio came on board to take that identity further, spending 18 months developing it into a system for Carnilove’s teams to use across all of those markets."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-16.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“We had just been through a big strategic and creative process with Design Bridge, and we were really happy with where the brand was heading,” Carnilove’s Art Director Adam Křena tells us. “The question was how to bring it to life everywhere Carnilove appears.” Ashfall Studio kept the True Instinct concept behind that tension, along with the logo, custom typeface, colour scheme and packaging. “It’s a bit like the difference between designing a car and building a car factory,” explains the studio’s Founder & Design Director Martin Ehrlich. “When people talk about branding, they are usually talking about the car, but much of the work is about building the factory.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515105/Carnilove-Ashfall-Studio-02.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Ashfall Studio turned Design Bridge and Partners’ initial strategy into a full framework that is used throughout the company and built around a Maverick archetype. “For us, the Maverick means intelligently different,” Ehrlich notes. “Not someone who challenges everything for the sake of it, but someone who goes their own way and moves on their own terms.” Carnilove wanted to reach a more upmarket, cosmopolitan audience – “people who live in cities and walk their dogs on pavements,” he details. “So the brand lives between the city and the dream of the wilderness.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515126/Carnilove-Ashfall-Studio-07.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-25.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“For the writing, that means a lot of confidence but not a lot of noise. The visuals already have so much energy that the voice does not need to shout,” Ehrlich continues. Carnilove’s copy uses short sentences, strong verbs and very little softening, as in the line ‘Feed instinct. Fuel freedom.’ Ashfall Studio developed the tone of voice closely with Carnilove’s brand director, at times word by word."
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Spark CL, the custom typeface that Ashfall Studio inherited from Design Bridge and Partners, has sharp cut-ins in its letterforms, almost like notches. “For us, they are the rawness of the animal inside the letters,” Ehrlich explains. “The whole brand is about animals going back to what they are supposed to be.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515107/Carnilove-Ashfall-Studio-04.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-17.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Around it, the studio added three typefaces. The display family TT Bluescreens is set in ExtraBold uppercase “to keep a similar DNA to Spark CL.” For the other side of Carnilove, the studio chose Maxitype’s contemporary serif Rhymes Text, drawn by type designer Jakub Samek. “The brand can be raw, but it can also be elegant and quite sophisticated, closer to lifestyle than to pet food,” Ehrlich adds. Displaay’s sans serif Matter is used for body copy and small text because “the expressive stuff needs something calm to sit next to.” Noto Sans is among the fallbacks for languages that the main typefaces do not cover. The studio expanded the three core colours – red, beige and burgundy – into a more versatile palette. It quadrupled the icon set and created a grid and composition system."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-26.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-27.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The Carnilove logo sits on a 13-degree angle, and an expressive type treatment puts Spark CL into perspective along that angle before stretching, bending or compressing it. “In a way, the logo is the expressive typography, and the expressive typography is the logo,” Ehrlich tells us. “The angle was already there when we came on board, so we didn’t invent it. But you could say we perfected it. We cut a lot away and made it really sharp, simple and easy to use.” The result is a few defined treatments, which are used most on out-of-home advertising, roll-ups and social media, where one or two words can fill the space."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-28.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Carnilove’s teams make new brand assets every single day, so they need to manage the brand themselves, without waiting for a designer and without much room to get it wrong,” Ehrlich explains. The first version of the guidelines gave them a step-by-step tutorial for setting the expressive type in Illustrator. “We worked with them almost every day for 18 months, and about halfway through it was clear nobody in the markets was going to use it,” he notes. “So we built a little tool. You type a word, choose the angle and the colour, and export an SVG, and it only lets you make the versions that work.” The typography generator sits in a living digital guide alongside Carnilove’s rules and assets. “The living guidelines have become the starting point for everyone working with the brand, whether that’s our own teams or our partner agencies,” Křena tells us. “The typography generator has been a real favourite, especially for social media. It has made our teams much more independent, and the brand looks consistent wherever it appears.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-29.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "When Ashfall Studio joined, the brand had no motion at all, so the studio built a system for it from scratch. “Carnilove is about energy and instinct, about being raw, and without motion it would be maybe half as energetic,” Ehrlich notes. The motion is built mostly on scale, position and perspective. The logo starts with its letters growing, then shifts into perspective. “The expressive type is the wildest, of course. It shifts perspective; it stretches and compresses, and then it lands, very sharp,” Ehrlich details. Headlines move more calmly, and across the system, “there is no elastic bounce anywhere.” The identity’s illustrations, which Jasper Schreurs drew for Design Bridge and Partners, stayed as they were, and Ashfall Studio animated them. Because Carnilove runs TV ads and social campaigns in many languages, the studio made templates for end cards and video layers, used by the brand’s own team and the other agencies that it works with."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-22.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Ashfall Studio designed Carnilove’s e-commerce site. “Even if people were only on the site to buy the product, we wanted them to come away with a feel for Carnilove as a brand,” Ehrlich explains. The Ambassadors page is a 3D globe that visitors can play with, and the mission and ingredients pages unfold as stories. Animation brings a little delight to most interactions."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515132/Carnilove-Ashfall-Studio-15.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-18.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Carnilove introduced the identity to more than 100 international partners at a launch event. “People could see how bold the new Carnilove is, and that there was a clear idea and a complete system behind it,” Křena recalls. The Carnilove team has also used the system’s colour, typography and composition rules to develop its own merch, with apparel and accessories for pets and their owners."
+        }
+      ],
+      "caseStudyText": "Carnilove is a premium pet-food brand that is sold in more than 80 markets, with an identity that Design Bridge and Partners created around the tension between the domestic pet and its wilder instincts. Prague-based design and technology partner Ashfall Studio came on board to take that identity further, spending 18 months developing it into a system for Carnilove’s teams to use across all of those markets.\n\n“We had just been through a big strategic and creative process with Design Bridge, and we were really happy with where the brand was heading,” Carnilove’s Art Director Adam Křena tells us. “The question was how to bring it to life everywhere Carnilove appears.” Ashfall Studio kept the True Instinct concept behind that tension, along with the logo, custom typeface, colour scheme and packaging. “It’s a bit like the difference between designing a car and building a car factory,” explains the studio’s Founder & Design Director Martin Ehrlich. “When people talk about branding, they are usually talking about the car, but much of the work is about building the factory.”\n\nAshfall Studio turned Design Bridge and Partners’ initial strategy into a full framework that is used throughout the company and built around a Maverick archetype. “For us, the Maverick means intelligently different,” Ehrlich notes. “Not someone who challenges everything for the sake of it, but someone who goes their own way and moves on their own terms.” Carnilove wanted to reach a more upmarket, cosmopolitan audience – “people who live in cities and walk their dogs on pavements,” he details. “So the brand lives between the city and the dream of the wilderness.”\n\n“For the writing, that means a lot of confidence but not a lot of noise. The visuals already have so much energy that the voice does not need to shout,” Ehrlich continues. Carnilove’s copy uses short sentences, strong verbs and very little softening, as in the line ‘Feed instinct. Fuel freedom.’ Ashfall Studio developed the tone of voice closely with Carnilove’s brand director, at times word by word.\n\nSpark CL, the custom typeface that Ashfall Studio inherited from Design Bridge and Partners, has sharp cut-ins in its letterforms, almost like notches. “For us, they are the rawness of the animal inside the letters,” Ehrlich explains. “The whole brand is about animals going back to what they are supposed to be.”\n\nAround it, the studio added three typefaces. The display family TT Bluescreens is set in ExtraBold uppercase “to keep a similar DNA to Spark CL.” For the other side of Carnilove, the studio chose Maxitype’s contemporary serif Rhymes Text, drawn by type designer Jakub Samek. “The brand can be raw, but it can also be elegant and quite sophisticated, closer to lifestyle than to pet food,” Ehrlich adds. Displaay’s sans serif Matter is used for body copy and small text because “the expressive stuff needs something calm to sit next to.” Noto Sans is among the fallbacks for languages that the main typefaces do not cover. The studio expanded the three core colours – red, beige and burgundy – into a more versatile palette. It quadrupled the icon set and created a grid and composition system.\n\nThe Carnilove logo sits on a 13-degree angle, and an expressive type treatment puts Spark CL into perspective along that angle before stretching, bending or compressing it. “In a way, the logo is the expressive typography, and the expressive typography is the logo,” Ehrlich tells us. “The angle was already there when we came on board, so we didn’t invent it. But you could say we perfected it. We cut a lot away and made it really sharp, simple and easy to use.” The result is a few defined treatments, which are used most on out-of-home advertising, roll-ups and social media, where one or two words can fill the space.\n\n“Carnilove’s teams make new brand assets every single day, so they need to manage the brand themselves, without waiting for a designer and without much room to get it wrong,” Ehrlich explains. The first version of the guidelines gave them a step-by-step tutorial for setting the expressive type in Illustrator. “We worked with them almost every day for 18 months, and about halfway through it was clear nobody in the markets was going to use it,” he notes. “So we built a little tool. You type a word, choose the angle and the colour, and export an SVG, and it only lets you make the versions that work.” The typography generator sits in a living digital guide alongside Carnilove’s rules and assets. “The living guidelines have become the starting point for everyone working with the brand, whether that’s our own teams or our partner agencies,” Křena tells us. “The typography generator has been a real favourite, especially for social media. It has made our teams much more independent, and the brand looks consistent wherever it appears.”\n\nWhen Ashfall Studio joined, the brand had no motion at all, so the studio built a system for it from scratch. “Carnilove is about energy and instinct, about being raw, and without motion it would be maybe half as energetic,” Ehrlich notes. The motion is built mostly on scale, position and perspective. The logo starts with its letters growing, then shifts into perspective. “The expressive type is the wildest, of course. It shifts perspective; it stretches and compresses, and then it lands, very sharp,” Ehrlich details. Headlines move more calmly, and across the system, “there is no elastic bounce anywhere.” The identity’s illustrations, which Jasper Schreurs drew for Design Bridge and Partners, stayed as they were, and Ashfall Studio animated them. Because Carnilove runs TV ads and social campaigns in many languages, the studio made templates for end cards and video layers, used by the brand’s own team and the other agencies that it works with.\n\nAshfall Studio designed Carnilove’s e-commerce site. “Even if people were only on the site to buy the product, we wanted them to come away with a feel for Carnilove as a brand,” Ehrlich explains. The Ambassadors page is a 3D globe that visitors can play with, and the mission and ingredients pages unfold as stories. Animation brings a little delight to most interactions.\n\nCarnilove introduced the identity to more than 100 international partners at a launch event. “People could see how bold the new Carnilove is, and that there was a clear idea and a complete system behind it,” Křena recalls. The Carnilove team has also used the system’s colour, typography and composition rules to develop its own merch, with apparel and accessories for pets and their owners.",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15586741/Carnilove-Ashfall-Studio-24.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-16.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515105/Carnilove-Ashfall-Studio-02.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515126/Carnilove-Ashfall-Studio-07.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-25.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515107/Carnilove-Ashfall-Studio-04.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-17.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-26.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-27.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-28.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-29.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-22.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515132/Carnilove-Ashfall-Studio-15.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-18.mp4"
+        }
+      ]
+    },
+    {
+      "canonicalUrl": "https://the-brandidentity.com/project/how-new-apology-branded-et-al-for-creators-without-factory-contact",
+      "titleOriginal": "How New Apology branded ET AL for creators without factory contact",
+      "textOriginal": "ET AL produces apparel for creative people, young clothing brands and small teams, taking on sourcing, sampling, production and delivery, as well as inventory and reorders after launch. Its customers have had to choose between print-on-demand, which is easy but generic, and traditional production, with its high minimums and months spent chasing factories. Provo-based design studio New Apology was brought in to create ET AL’s brand strategy, identity and website, as well as to art-direct all of its photography. “Together, we rallied around the concept of ‘pre-commerce’ and the thesis that ‘taste deserves infrastructure,’” explains New Apology’s founder Lyman Ballif. “Fashion and apparel production are notoriously gatekept industries where access usually requires decades of supply-chain networking. If ET AL is democratising that access, the brand needs to feel just as approachable to a creator in Des Moines, Iowa, as it does to an insider in New York.”\n\nET AL’s founder Carson Kofford has spent 10 years in fashion and brand, hitting “just about every wall there is trying to make ideas real,” and two years of sleeping on a pull-out couch in downtown Los Angeles taught him that “it shouldn’t be as hard as it is.” “I came to them with a pretty big vision,” he tells us of approaching New Apology, and his first ask was “help me make sense of this thing in my head.” The name for the category came later. ET AL first described itself as a ‘brand engine,’ but “it fell a little flat with the people we were talking to,” Kofford explains. “Pre-commerce just naturally explained the space we’re in. And most importantly, it clicked without us really having to explain it.” To a young brand, he puts it like this: “Everyone’s built tools for selling a product. We’re here for the part before that, when it’s still just an idea, a lot of questions and maybe a few bad samples.”",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15586894.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-01-v2.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "ET AL produces apparel for creative people, young clothing brands and small teams, taking on sourcing, sampling, production and delivery, as well as inventory and reorders after launch. Its customers have had to choose between print-on-demand, which is easy but generic, and traditional production, with its high minimums and months spent chasing factories. Provo-based design studio New Apology was brought in to create ET AL’s brand strategy, identity and website, as well as to art-direct all of its photography. “Together, we rallied around the concept of ‘pre-commerce’ and the thesis that ‘taste deserves infrastructure,’” explains New Apology’s founder Lyman Ballif. “Fashion and apparel production are notoriously gatekept industries where access usually requires decades of supply-chain networking. If ET AL is democratising that access, the brand needs to feel just as approachable to a creator in Des Moines, Iowa, as it does to an insider in New York.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15585832/Et-Al-New-Apology-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15585835/Et-Al-New-Apology-15.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "ET AL’s founder Carson Kofford has spent 10 years in fashion and brand, hitting “just about every wall there is trying to make ideas real,” and two years of sleeping on a pull-out couch in downtown Los Angeles taught him that “it shouldn’t be as hard as it is.” “I came to them with a pretty big vision,” he tells us of approaching New Apology, and his first ask was “help me make sense of this thing in my head.” The name for the category came later. ET AL first described itself as a ‘brand engine,’ but “it fell a little flat with the people we were talking to,” Kofford explains. “Pre-commerce just naturally explained the space we’re in. And most importantly, it clicked without us really having to explain it.” To a young brand, he puts it like this: “Everyone’s built tools for selling a product. We’re here for the part before that, when it’s still just an idea, a lot of questions and maybe a few bad samples.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-04-new_smaller.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Because his vision was so expansive, encompassing everything from a multi-path catalogue to a full software ecosystem like ProductOS, much of our strategic work was deciding what the brand wouldn’t be right away,” Ballif notes. “A totalising solution can easily overwhelm a user. Our job was to build a system flexible enough to house future software like ProductOS, while creating a clear, immediate front door for the customer today.” ET AL launched with Supply, its production service, starting with t-shirts and hoodies. “The t-shirt is the ultimate democratising medium. Everyone wears them; they are walking protests, walking advertisements, walking belief systems,” Ballif continues. “If we’re going to make physical goods in today’s economy and environment, they need to have meaning. You imbue meaning through quality, where something is manufactured, the weight of the material, how the print is applied and the reliability of the supply chain.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15585839/Et-Al-New-Apology-14.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-05-new_smaller.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "ET AL set out “to distil complexity out of apparel manufacturing,” Ballif details, “and our brief was to do the same thing visually and verbally.” “We always start by asking what is at stake for the end user,” he explains. “Taking the leap to manufacture a clothing line requires risking real capital, so the brand had to function as an extension of the product and instil immediate trust and confidence.” The design system works across software and soft goods alike, with New Apology’s work covering everything from fabric and colour swatches to UI components, software architecture and marketing. “We stripped away all the ego-driven extras and reduced the system down to only the elements of substance. Only the functional survives,” he adds."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586895/Et-Al-New-Apology-07-new.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "New Apology’s designer Stasia Lutova originally drew a version of ET AL’s logomark, an ‘e’ and a ‘t,’ and didn’t think it was worth pursuing. It was sitting among the designs she had rejected when Ballif saw it: “It had an elegant, impossibly simple 90s or early-2000s sensibility; it was all the things you want in a mark: iconic, memorable, familiar and a little bit risky.” The studio constantly returns to photographs and advertisements from that era, but on this project “we didn’t want to lean into nostalgia as a motif,” he explains. “The mark had that timeless quality: simple enough to feel classic.” New Apology also explored two other major directions, one of them a chunkier, extra-wide wordmark paired with ultra-thin elements and a separate symbol, and Kofford chose the ‘e’ and ‘t.’ “We didn’t think he would pick this direction at first,” Ballif reveals."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-08.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-09-new.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "In the geometric version that New Apology developed from Lutova’s drawing, the ‘t’ doubles as a plus sign, and the mark’s tension sits in the contrast between the crossbar of the ‘t’ and the crossbar of the ‘e.’ “Carson had a very expansive vision for what the company could become, and he chose the name ET AL because it means ‘with others,’” Ballif explains. “Turning the ‘t’ into a plus sign baked collaboration right into the symbol. It’s the brand plus everyone else.” The logomark was mastered – refined into its final technical form – by collaborator J. Hunor Vari. “Because that high contrast between the crossbars would disappear at smaller, more physical scales, we worked with him to engineer a variable version of the mark. As it scales down, the contrast reduces and the strokes become more uniform. If you embroider it on a garment at the smallest size, it resolves cleanly into a single, legible width,” Ballif tells us."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586901/Et-Al-New-Apology-10-new.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586915/Et-Al-New-Apology-16.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Even after New Apology had settled on the mark, Kofford resisted the colour it proposed for the identity, yellow. “We really had to push for it,” Ballif recalls. “He came around and now it’s a signature part of the system.” The primary typeface is Swiss foundry Optimo’s workhorse sans serif Rand, designed by François Rappo. “On ET AL, the logomark came first; once we locked that anchor in, Rand had the exact structural range to build the rest of the world around it,” Ballif notes. “At first glance, Rand plays like a very neutral grotesque – until it doesn’t,” he adds. “Its personality lives in how specific letterforms confront the baseline. The lowercase ‘t,’ for instance, tapers and hits the baseline with a sharp, distinct tension instead of overshooting it like a typical curved character. In lighter weights, you almost miss it, so it reveals itself over time.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-12-new.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Because the engine of the site is a functional configurator that a client might use 1,000 times, we practised real restraint,” Ballif explains. “We limit ourselves to one or two gestures per surface so the interface never gets in the way of the tool.” The site centres on soft-linking buttons, with a text descriptor and a call-to-action icon joined by a liquid-like bridge, and the two separate or join when you hover. “It’s a tactile moment of delight, but it’s grounded in accessibility: using subtle, organic motion rather than a jarring colour inversion to clearly communicate what you’re clicking on,” he adds."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-13-new.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“We’ve always believed that creative success comes from embracing constraints rather than trying to succeed in spite of them,” Ballif tells us. New Apology needed a large library of assets across several shoots on an early-stage start-up budget, so it art-directed the photography in Kyiv with local artists. “The shoot in Ukraine happened because they took the initiative and turned global,” Kofford recalls. “Working with our local production partner in Kyiv unlocked a level of modelling, art direction and editorial talent that we simply couldn’t have accessed anywhere else, especially not in LA, where a comparable production would have cost five to seven times more,” Ballif explains. “Even during incessant air raids and a limping economy, designers and makers in Kyiv have proven an extraordinary resourcefulness,” he continues, describing a way of “turning tight constraints into something expansive.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586904/Et-Al-New-Apology-14-new.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586913/Et-Al-New-Apology-06-new.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Kofford was ET AL’s sole founder and employee when the work began, and the company has since grown to a 12-person team. “Because he trusted us to solve the core problem without death-by-committee, we were able to build an engine strong enough to scale,” Ballif explains. “People assume we’re a big company because everything is so beautifully done,” Kofford concludes. “For our team, it gave us something to rally around. You could finally point at it and say, that’s us.”"
+        }
+      ],
+      "caseStudyText": "ET AL produces apparel for creative people, young clothing brands and small teams, taking on sourcing, sampling, production and delivery, as well as inventory and reorders after launch. Its customers have had to choose between print-on-demand, which is easy but generic, and traditional production, with its high minimums and months spent chasing factories. Provo-based design studio New Apology was brought in to create ET AL’s brand strategy, identity and website, as well as to art-direct all of its photography. “Together, we rallied around the concept of ‘pre-commerce’ and the thesis that ‘taste deserves infrastructure,’” explains New Apology’s founder Lyman Ballif. “Fashion and apparel production are notoriously gatekept industries where access usually requires decades of supply-chain networking. If ET AL is democratising that access, the brand needs to feel just as approachable to a creator in Des Moines, Iowa, as it does to an insider in New York.”\n\nET AL’s founder Carson Kofford has spent 10 years in fashion and brand, hitting “just about every wall there is trying to make ideas real,” and two years of sleeping on a pull-out couch in downtown Los Angeles taught him that “it shouldn’t be as hard as it is.” “I came to them with a pretty big vision,” he tells us of approaching New Apology, and his first ask was “help me make sense of this thing in my head.” The name for the category came later. ET AL first described itself as a ‘brand engine,’ but “it fell a little flat with the people we were talking to,” Kofford explains. “Pre-commerce just naturally explained the space we’re in. And most importantly, it clicked without us really having to explain it.” To a young brand, he puts it like this: “Everyone’s built tools for selling a product. We’re here for the part before that, when it’s still just an idea, a lot of questions and maybe a few bad samples.”\n\n“Because his vision was so expansive, encompassing everything from a multi-path catalogue to a full software ecosystem like ProductOS, much of our strategic work was deciding what the brand wouldn’t be right away,” Ballif notes. “A totalising solution can easily overwhelm a user. Our job was to build a system flexible enough to house future software like ProductOS, while creating a clear, immediate front door for the customer today.” ET AL launched with Supply, its production service, starting with t-shirts and hoodies. “The t-shirt is the ultimate democratising medium. Everyone wears them; they are walking protests, walking advertisements, walking belief systems,” Ballif continues. “If we’re going to make physical goods in today’s economy and environment, they need to have meaning. You imbue meaning through quality, where something is manufactured, the weight of the material, how the print is applied and the reliability of the supply chain.”\n\nET AL set out “to distil complexity out of apparel manufacturing,” Ballif details, “and our brief was to do the same thing visually and verbally.” “We always start by asking what is at stake for the end user,” he explains. “Taking the leap to manufacture a clothing line requires risking real capital, so the brand had to function as an extension of the product and instil immediate trust and confidence.” The design system works across software and soft goods alike, with New Apology’s work covering everything from fabric and colour swatches to UI components, software architecture and marketing. “We stripped away all the ego-driven extras and reduced the system down to only the elements of substance. Only the functional survives,” he adds.\n\nNew Apology’s designer Stasia Lutova originally drew a version of ET AL’s logomark, an ‘e’ and a ‘t,’ and didn’t think it was worth pursuing. It was sitting among the designs she had rejected when Ballif saw it: “It had an elegant, impossibly simple 90s or early-2000s sensibility; it was all the things you want in a mark: iconic, memorable, familiar and a little bit risky.” The studio constantly returns to photographs and advertisements from that era, but on this project “we didn’t want to lean into nostalgia as a motif,” he explains. “The mark had that timeless quality: simple enough to feel classic.” New Apology also explored two other major directions, one of them a chunkier, extra-wide wordmark paired with ultra-thin elements and a separate symbol, and Kofford chose the ‘e’ and ‘t.’ “We didn’t think he would pick this direction at first,” Ballif reveals.\n\nIn the geometric version that New Apology developed from Lutova’s drawing, the ‘t’ doubles as a plus sign, and the mark’s tension sits in the contrast between the crossbar of the ‘t’ and the crossbar of the ‘e.’ “Carson had a very expansive vision for what the company could become, and he chose the name ET AL because it means ‘with others,’” Ballif explains. “Turning the ‘t’ into a plus sign baked collaboration right into the symbol. It’s the brand plus everyone else.” The logomark was mastered – refined into its final technical form – by collaborator J. Hunor Vari. “Because that high contrast between the crossbars would disappear at smaller, more physical scales, we worked with him to engineer a variable version of the mark. As it scales down, the contrast reduces and the strokes become more uniform. If you embroider it on a garment at the smallest size, it resolves cleanly into a single, legible width,” Ballif tells us.\n\nEven after New Apology had settled on the mark, Kofford resisted the colour it proposed for the identity, yellow. “We really had to push for it,” Ballif recalls. “He came around and now it’s a signature part of the system.” The primary typeface is Swiss foundry Optimo’s workhorse sans serif Rand, designed by François Rappo. “On ET AL, the logomark came first; once we locked that anchor in, Rand had the exact structural range to build the rest of the world around it,” Ballif notes. “At first glance, Rand plays like a very neutral grotesque – until it doesn’t,” he adds. “Its personality lives in how specific letterforms confront the baseline. The lowercase ‘t,’ for instance, tapers and hits the baseline with a sharp, distinct tension instead of overshooting it like a typical curved character. In lighter weights, you almost miss it, so it reveals itself over time.”\n\n“Because the engine of the site is a functional configurator that a client might use 1,000 times, we practised real restraint,” Ballif explains. “We limit ourselves to one or two gestures per surface so the interface never gets in the way of the tool.” The site centres on soft-linking buttons, with a text descriptor and a call-to-action icon joined by a liquid-like bridge, and the two separate or join when you hover. “It’s a tactile moment of delight, but it’s grounded in accessibility: using subtle, organic motion rather than a jarring colour inversion to clearly communicate what you’re clicking on,” he adds.\n\n“We’ve always believed that creative success comes from embracing constraints rather than trying to succeed in spite of them,” Ballif tells us. New Apology needed a large library of assets across several shoots on an early-stage start-up budget, so it art-directed the photography in Kyiv with local artists. “The shoot in Ukraine happened because they took the initiative and turned global,” Kofford recalls. “Working with our local production partner in Kyiv unlocked a level of modelling, art direction and editorial talent that we simply couldn’t have accessed anywhere else, especially not in LA, where a comparable production would have cost five to seven times more,” Ballif explains. “Even during incessant air raids and a limping economy, designers and makers in Kyiv have proven an extraordinary resourcefulness,” he continues, describing a way of “turning tight constraints into something expansive.”\n\nKofford was ET AL’s sole founder and employee when the work began, and the company has since grown to a 12-person team. “Because he trusted us to solve the core problem without death-by-committee, we were able to build an engine strong enough to scale,” Ballif explains. “People assume we’re a big company because everything is so beautifully done,” Kofford concludes. “For our team, it gave us something to rally around. You could finally point at it and say, that’s us.”",
+      "caseStudyMedia": [
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-01-v2.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15585832/Et-Al-New-Apology-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15585835/Et-Al-New-Apology-15.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-04-new_smaller.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15585839/Et-Al-New-Apology-14.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-05-new_smaller.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586895/Et-Al-New-Apology-07-new.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-08.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-09-new.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586901/Et-Al-New-Apology-10-new.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586915/Et-Al-New-Apology-16.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-12-new.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-13-new.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586904/Et-Al-New-Apology-14-new.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586913/Et-Al-New-Apology-06-new.webp"
+        }
+      ]
+    },
+    {
+      "canonicalUrl": "https://the-brandidentity.com/project/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand",
+      "titleOriginal": "Twice Shy positions Tula Louise as a soap atelier through a rebrand",
+      "textOriginal": "Tula Louise is a soap brand that Jowanda Daley-Thomas started during COVID, when she began experimenting with natural pigments. Independent branding studio Twice Shy was commissioned to rework the brand as it stood, from strategy and positioning to the identity, logo, art direction and packaging design.\n\nTula Louise already had a logo and a visual world built over the years through photography and packaging. “The main issue was that the brand had started moving in many different directions and it wasn’t always clear what the strongest idea behind Tula Louise actually was,” Daley-Thomas explains. “I wanted the rebrand to give the brand more structure and confidence, creating something that felt more design-led and long-term without losing the character and creativity that was already there,” she adds. In Twice Shy’s view, the branding wasn’t communicating what made the products different, so retailers could easily mistake Tula Louise for any other soap maker.",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/Tula-Louise-Twice-Shy-Studio-01_2026-10-29-044211_iyfy.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15279958/Tula-Louise-Twice-Shy-Studio-01_2026-10-29-044211_iyfy.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "Tula Louise is a soap brand that Jowanda Daley-Thomas started during COVID, when she began experimenting with natural pigments. Independent branding studio Twice Shy was commissioned to rework the brand as it stood, from strategy and positioning to the identity, logo, art direction and packaging design."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15587199/Tula-Louise-Twice-Shy-Studio-02-new.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Tula Louise already had a logo and a visual world built over the years through photography and packaging. “The main issue was that the brand had started moving in many different directions and it wasn’t always clear what the strongest idea behind Tula Louise actually was,” Daley-Thomas explains. “I wanted the rebrand to give the brand more structure and confidence, creating something that felt more design-led and long-term without losing the character and creativity that was already there,” she adds. In Twice Shy’s view, the branding wasn’t communicating what made the products different, so retailers could easily mistake Tula Louise for any other soap maker."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280234/Tula-Louise-Twice-Shy-Studio-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280236/Tula-Louise-Twice-Shy-Studio-04.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The studio decided to position Tula Louise as a soap atelier – “a small studio working with soap as a material.” Together with Daley-Thomas, they structured the range into a Core Collection of dependable bars for retailers to reorder, alongside the limited and more experimental Studio Editions. “That split is the atelier idea in practice,” explains Twice Shy’s Co-founder, Jeroen van den Bogaert."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15587202/Tula-Louise-Twice-Shy-Studio-05-new.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280238/Tula-Louise-Twice-Shy-Studio-06.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "During its initial research, the studio looked at the traditional label and tag shapes found in old workshops, apothecaries and boutiques. “We felt these familiar forms could help establish the atmosphere we were looking for,” Van den Bogaert notes. Twice Shy removed the ornament from the labels until only their outlines were left. The resulting system has 12 outlines. Labels like these traditionally frame typography to identify or categorise objects. “Instead of using these shapes to contain information, we made the shapes themselves the information, turning a familiar functional system into a visual language,” he continues."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280255/Tula-Louise-Twice-Shy-Studio-08.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280257/Tula-Louise-Twice-Shy-Studio-09.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The shape system has one rule: angular shapes are always combined with soft ones. “We did this to avoid a sharp and aggressive look,” Van den Bogaert tells us. The shapes connect horizontally and vertically, in pairs or in chains of up to four, and are selected to fit the dimensions of the item they appear on. Different combinations give individual products their own character. One pairing, an oval linked through a rectangle, “became the logo itself, so every other combination feels related to it.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15587206/Tula-Louise-Twice-Shy-Studio-13.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The wordmark, separate from that logo, is set in Daniel Gremme’s Memoir, with custom kerning. Memoir’s letterforms have curved notches and soft inward details. “Much like our visual system, the typeface reinterprets classic forms through a contemporary lens,” Van den Bogaert notes. The body text is set in Hanken Grotesk, which draws on classic grotesque typefaces. The palette is black, white and a few stone and paper tones, leaving the colour to the soaps, which take it from clays, charcoal and botanicals such as indigo and turmeric."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280259/Tula-Louise-Twice-Shy-Studio-10.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Single bars are wrapped in translucent vellum paper with a metal closure, so the soap shows through. Daley-Thomas cuts and compiles the paper wraps by hand. Collection boxes use natural, unpigmented card. The shapes and wordmark appear together or separately, at sizes from small labels to large boxes. The wordmark is debossed into each bar, “so the brand appears every time the soap is used and gently softens as it wears away,” Van den Bogaert explains. Daley-Thomas presses the wordmark in by hand in her London studio, using a custom acrylic stamp."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280260/Tula-Louise-Twice-Shy-Studio-11.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280261/Tula-Louise-Twice-Shy-Studio-12.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“For the photography, we wanted to create something intimate and tactile, with an almost analogue quality,” Van den Bogaert details. The photographs have visible grain, natural daylight and deep colours, and their shadows keep subtle undertones rather than falling into flat blacks. The imagery was developed to explore how this photographic direction could translate to the brand’s website and social media."
+        }
+      ],
+      "caseStudyText": "Tula Louise is a soap brand that Jowanda Daley-Thomas started during COVID, when she began experimenting with natural pigments. Independent branding studio Twice Shy was commissioned to rework the brand as it stood, from strategy and positioning to the identity, logo, art direction and packaging design.\n\nTula Louise already had a logo and a visual world built over the years through photography and packaging. “The main issue was that the brand had started moving in many different directions and it wasn’t always clear what the strongest idea behind Tula Louise actually was,” Daley-Thomas explains. “I wanted the rebrand to give the brand more structure and confidence, creating something that felt more design-led and long-term without losing the character and creativity that was already there,” she adds. In Twice Shy’s view, the branding wasn’t communicating what made the products different, so retailers could easily mistake Tula Louise for any other soap maker.\n\nThe studio decided to position Tula Louise as a soap atelier – “a small studio working with soap as a material.” Together with Daley-Thomas, they structured the range into a Core Collection of dependable bars for retailers to reorder, alongside the limited and more experimental Studio Editions. “That split is the atelier idea in practice,” explains Twice Shy’s Co-founder, Jeroen van den Bogaert.\n\nDuring its initial research, the studio looked at the traditional label and tag shapes found in old workshops, apothecaries and boutiques. “We felt these familiar forms could help establish the atmosphere we were looking for,” Van den Bogaert notes. Twice Shy removed the ornament from the labels until only their outlines were left. The resulting system has 12 outlines. Labels like these traditionally frame typography to identify or categorise objects. “Instead of using these shapes to contain information, we made the shapes themselves the information, turning a familiar functional system into a visual language,” he continues.\n\nThe shape system has one rule: angular shapes are always combined with soft ones. “We did this to avoid a sharp and aggressive look,” Van den Bogaert tells us. The shapes connect horizontally and vertically, in pairs or in chains of up to four, and are selected to fit the dimensions of the item they appear on. Different combinations give individual products their own character. One pairing, an oval linked through a rectangle, “became the logo itself, so every other combination feels related to it.”\n\nThe wordmark, separate from that logo, is set in Daniel Gremme’s Memoir, with custom kerning. Memoir’s letterforms have curved notches and soft inward details. “Much like our visual system, the typeface reinterprets classic forms through a contemporary lens,” Van den Bogaert notes. The body text is set in Hanken Grotesk, which draws on classic grotesque typefaces. The palette is black, white and a few stone and paper tones, leaving the colour to the soaps, which take it from clays, charcoal and botanicals such as indigo and turmeric.\n\nSingle bars are wrapped in translucent vellum paper with a metal closure, so the soap shows through. Daley-Thomas cuts and compiles the paper wraps by hand. Collection boxes use natural, unpigmented card. The shapes and wordmark appear together or separately, at sizes from small labels to large boxes. The wordmark is debossed into each bar, “so the brand appears every time the soap is used and gently softens as it wears away,” Van den Bogaert explains. Daley-Thomas presses the wordmark in by hand in her London studio, using a custom acrylic stamp.\n\n“For the photography, we wanted to create something intimate and tactile, with an almost analogue quality,” Van den Bogaert details. The photographs have visible grain, natural daylight and deep colours, and their shadows keep subtle undertones rather than falling into flat blacks. The imagery was developed to explore how this photographic direction could translate to the brand’s website and social media.",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15279958/Tula-Louise-Twice-Shy-Studio-01_2026-10-29-044211_iyfy.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15587199/Tula-Louise-Twice-Shy-Studio-02-new.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280234/Tula-Louise-Twice-Shy-Studio-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280236/Tula-Louise-Twice-Shy-Studio-04.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15587202/Tula-Louise-Twice-Shy-Studio-05-new.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280238/Tula-Louise-Twice-Shy-Studio-06.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280255/Tula-Louise-Twice-Shy-Studio-08.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280257/Tula-Louise-Twice-Shy-Studio-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15587206/Tula-Louise-Twice-Shy-Studio-13.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280259/Tula-Louise-Twice-Shy-Studio-10.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280260/Tula-Louise-Twice-Shy-Studio-11.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280261/Tula-Louise-Twice-Shy-Studio-12.webp"
+        }
+      ]
     }
   ]
 };
