@@ -7,6 +7,315 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website",
+      "titleOriginal": "How OK DEPLOY brings MUBI Fest’s cities together on one website",
+      "textOriginal": "MUBI Fest is the cinema festival that MUBI, the curated streaming service and film distributor, holds in cities around the world. Its website launched in 2025 and was designed and developed by London-based design and technology studio OK DEPLOY , in collaboration with MUBI Lab, MUBI’s creative studio. The festival has spanned 11 cities.\n\nIn 2025, for the festival’s third year, MUBI wanted a website that could link to its ticketing partners and house photos from events as well as video, and that its design and marketing departments could easily maintain. “I had worked with OK DEPLOY previously on projects at Accept & Proceed, and knew they could come in, truly understand the brand, deliver all of the asks above and push how it came to life digitally further than we could on our own,” explains MUBI’s Senior Designer George Fairweather.",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15593914.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-01.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "MUBI Fest is the cinema festival that MUBI, the curated streaming service and film distributor, holds in cities around the world. Its website launched in 2025 and was designed and developed by London-based design and technology studio OK DEPLOY , in collaboration with MUBI Lab, MUBI’s creative studio. The festival has spanned 11 cities."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/_2000xAUTO_crop_center-center_85_none/15593916/MUBI-FEST-WEBSITE-OK-DEPLOY-02.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "In 2025, for the festival’s third year, MUBI wanted a website that could link to its ticketing partners and house photos from events as well as video, and that its design and marketing departments could easily maintain. “I had worked with OK DEPLOY previously on projects at Accept & Proceed, and knew they could come in, truly understand the brand, deliver all of the asks above and push how it came to life digitally further than we could on our own,” explains MUBI’s Senior Designer George Fairweather."
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Working with MUBI on the site’s objectives, sitemap, information architecture and functionality, OK DEPLOY explored several concepts before arriving at one of its core ideas. As Founder & Creative Director Tomasz Bartosz describes, “you choose a ticket to a particular city, and it stays with you throughout your journey as a menu element designed to look like a ticket.” “It was such a lovely gesture,” Fairweather tells us of the ticket. “It perfectly conveyed the global nature of the festivals that we felt was hard to visually translate with the elements we had to play with. It became a fundamental element of the 2025 identity, being used on our socials and in the events themselves.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-03-v2.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Around the ticket, OK DEPLOY built a reusable component system including dropdown menus, hover states, an animated bento-style gallery and event cards. Events open as overlays, so visitors can explore a screening without losing their place in the programme. Every city edition uses the same underlying system and has its own overview page. Each can run in the local language alongside an English version for international visitors, and the site detects a visitor’s browser language, defaulting to English when that language is unavailable. The site is built on Nuxt, a JavaScript framework, with Sanity as its content management system, in which MUBI’s teams around the world each manage their own city edition within one shared system. “We needed to develop quickly and remain flexible as the festival evolved,” explains OK DEPLOY’s Lead Developer Nicolas Kort. “New regions and languages were being added as we went, so the system needed to accommodate those changes.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-07-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-08-v2.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "MUBI refreshes the identity every year. For 2025, it wanted a playful system that pushed how it used film stills and dots, which are the primary identifiers of its brand. “But for 2026 we wanted to do the opposite. Our goal was to strip everything back to basics and elevate the branding to a new level of sophistication,” Fairweather details. The shift was mainly a response to how MUBI saw the identity come to life on the ground, as it wanted the venues to have “a different vibe,” which raised challenges for keeping the brand’s digital touchpoints engaging. It pared back its use of the ticket in 2026, but, as Fairweather points out, “it stays on the site where it first originated.”"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "In 2025, the site used MUBI Grid, a bespoke typeface designed by MUBI Lab, for headlines, with Lineto’s sans serif Riforma supporting it. The 2026 identity moved to Riforma throughout – a change that, for Bartosz, gives the website “a more balanced and consistent feel” and brings it closer to MUBI’s main brand. Riforma is used mainly in Medium and Light, with Regular for body copy and UI elements to improve legibility. “A change in typeface might seem like a small adjustment, but it can shift the whole character of a website, much like changing one element of an outfit means reconsidering how everything works together,” Bartosz notes. OK DEPLOY adjusted layouts, spacing and scale for the 2026 edition where needed across the city cards, programme listings and film pages."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-05-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-06-v2.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "MUBI typically leads with its deep blue, which, Fairweather notes, has become synonymous with the brand thanks to the popularity of its tote bags. For 2026, it expanded the palette to have more colours at its disposal. Having seen venues “drenched in one colour,” it also wanted spaces to feel less imposing. The 2026 palette adds a ‘celeste’ blue that behaves as an off-white. “It creates a strong contrast with our core brand colour, allowing it to shine as type,” Fairweather adds. Each host city also has its own supporting colour, used across marketing collateral and spatial design so that the cities can be told apart. OK DEPLOY carried those colours through to the city cards on the site and tested each one against MUBI blue to make sure the combinations worked on screen. On the programme pages, the city colour is limited to the ticket, with MUBI blue as the common backdrop, so that each city keeps its character within a consistent experience. The site is the only place where the full palette can be seen together."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-11-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-12-v2.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The homepage has to work whether no festivals, one festival or several have been announced, and each city can be at a different stage: a past edition, an announced festival with its programme still to come, or one with its full programme released. It also uses the visitor’s location to put the most relevant city card in the centre. An early idea, an interactive 3D globe, was dropped because it did not feel intuitive enough or accommodate every scenario the homepage needed to support. On the 2026 homepage, the city cards form a circle that mimics the circular mask around the festival trailer playing behind them, “creating a beautiful layering to the page,” as Fairweather puts it. Visitors scroll through the cards on desktop or swipe through them on mobile. For better performance and to give the MUBI team more precise control over the edit, OK DEPLOY used a pre-edited video for each device format – one for desktop and one for mobile – both uploaded through Sanity."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-09-v3.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-10-v2.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Each city’s programme has two views. Highlights is a curated selection of events, chosen and ordered by the city’s team, with cover images set in a grid and the option of a larger feature block to give certain events more prominence. The Timetable, which Bartosz calls “a little helper,” lists every event in chronological order, making it easier to see what is on when and plan a visit. A short guide shows attendees how to add it to their phone’s home screen so they can keep it close at hand during the festival. Tags such as ‘Q&A’ and ‘Live Music,’ which each city’s team can customise, show what an event includes at a glance."
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Added in 2026, Past Editions is an archive of earlier festivals going back to the first MUBI Fest in 2023. Visitors can browse galleries from each city edition there and explore its archived events. Once a city’s festival has ended, its edition can be moved into the archive. “MUBI Fest is such a special experience: the films, the directors, the unique locations, the people you meet and the new friendships you take away,” Bartosz tells us. “We wanted the archive to keep something of that experience alive, giving people who attended a place to revisit their memories and newcomers a sense of what makes the festival special.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-04-v2.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Visitors can open an event’s details from either the programme or the Timetable and follow a link to buy tickets through an external ticketing provider. A persistent ticket button in the menu keeps booking within reach. In Sanity, the MUBI team can set up different ticket options, including day passes and tickets for individual events. In 2026, OK DEPLOY expanded the site’s support for multiple ticket options and venues. Each local team works with different ticketing partners, on whose platforms MUBI has limited control over how the festival appears, so, in Fairweather’s words, the site “creates a much nicer user experience in the lead-up to ticket purchase.” Attendees also use the site’s Timetable on the ground to find their way around. “Because we print the festival programmes in advance, sometimes there are last-minute events you only know about on the website,” Fairweather adds."
+        }
+      ],
+      "caseStudyText": "MUBI Fest is the cinema festival that MUBI, the curated streaming service and film distributor, holds in cities around the world. Its website launched in 2025 and was designed and developed by London-based design and technology studio OK DEPLOY , in collaboration with MUBI Lab, MUBI’s creative studio. The festival has spanned 11 cities.\n\nIn 2025, for the festival’s third year, MUBI wanted a website that could link to its ticketing partners and house photos from events as well as video, and that its design and marketing departments could easily maintain. “I had worked with OK DEPLOY previously on projects at Accept & Proceed, and knew they could come in, truly understand the brand, deliver all of the asks above and push how it came to life digitally further than we could on our own,” explains MUBI’s Senior Designer George Fairweather.\n\nWorking with MUBI on the site’s objectives, sitemap, information architecture and functionality, OK DEPLOY explored several concepts before arriving at one of its core ideas. As Founder & Creative Director Tomasz Bartosz describes, “you choose a ticket to a particular city, and it stays with you throughout your journey as a menu element designed to look like a ticket.” “It was such a lovely gesture,” Fairweather tells us of the ticket. “It perfectly conveyed the global nature of the festivals that we felt was hard to visually translate with the elements we had to play with. It became a fundamental element of the 2025 identity, being used on our socials and in the events themselves.”\n\nAround the ticket, OK DEPLOY built a reusable component system including dropdown menus, hover states, an animated bento-style gallery and event cards. Events open as overlays, so visitors can explore a screening without losing their place in the programme. Every city edition uses the same underlying system and has its own overview page. Each can run in the local language alongside an English version for international visitors, and the site detects a visitor’s browser language, defaulting to English when that language is unavailable. The site is built on Nuxt, a JavaScript framework, with Sanity as its content management system, in which MUBI’s teams around the world each manage their own city edition within one shared system. “We needed to develop quickly and remain flexible as the festival evolved,” explains OK DEPLOY’s Lead Developer Nicolas Kort. “New regions and languages were being added as we went, so the system needed to accommodate those changes.”\n\nMUBI refreshes the identity every year. For 2025, it wanted a playful system that pushed how it used film stills and dots, which are the primary identifiers of its brand. “But for 2026 we wanted to do the opposite. Our goal was to strip everything back to basics and elevate the branding to a new level of sophistication,” Fairweather details. The shift was mainly a response to how MUBI saw the identity come to life on the ground, as it wanted the venues to have “a different vibe,” which raised challenges for keeping the brand’s digital touchpoints engaging. It pared back its use of the ticket in 2026, but, as Fairweather points out, “it stays on the site where it first originated.”\n\nIn 2025, the site used MUBI Grid, a bespoke typeface designed by MUBI Lab, for headlines, with Lineto’s sans serif Riforma supporting it. The 2026 identity moved to Riforma throughout – a change that, for Bartosz, gives the website “a more balanced and consistent feel” and brings it closer to MUBI’s main brand. Riforma is used mainly in Medium and Light, with Regular for body copy and UI elements to improve legibility. “A change in typeface might seem like a small adjustment, but it can shift the whole character of a website, much like changing one element of an outfit means reconsidering how everything works together,” Bartosz notes. OK DEPLOY adjusted layouts, spacing and scale for the 2026 edition where needed across the city cards, programme listings and film pages.\n\nMUBI typically leads with its deep blue, which, Fairweather notes, has become synonymous with the brand thanks to the popularity of its tote bags. For 2026, it expanded the palette to have more colours at its disposal. Having seen venues “drenched in one colour,” it also wanted spaces to feel less imposing. The 2026 palette adds a ‘celeste’ blue that behaves as an off-white. “It creates a strong contrast with our core brand colour, allowing it to shine as type,” Fairweather adds. Each host city also has its own supporting colour, used across marketing collateral and spatial design so that the cities can be told apart. OK DEPLOY carried those colours through to the city cards on the site and tested each one against MUBI blue to make sure the combinations worked on screen. On the programme pages, the city colour is limited to the ticket, with MUBI blue as the common backdrop, so that each city keeps its character within a consistent experience. The site is the only place where the full palette can be seen together.\n\nThe homepage has to work whether no festivals, one festival or several have been announced, and each city can be at a different stage: a past edition, an announced festival with its programme still to come, or one with its full programme released. It also uses the visitor’s location to put the most relevant city card in the centre. An early idea, an interactive 3D globe, was dropped because it did not feel intuitive enough or accommodate every scenario the homepage needed to support. On the 2026 homepage, the city cards form a circle that mimics the circular mask around the festival trailer playing behind them, “creating a beautiful layering to the page,” as Fairweather puts it. Visitors scroll through the cards on desktop or swipe through them on mobile. For better performance and to give the MUBI team more precise control over the edit, OK DEPLOY used a pre-edited video for each device format – one for desktop and one for mobile – both uploaded through Sanity.\n\nEach city’s programme has two views. Highlights is a curated selection of events, chosen and ordered by the city’s team, with cover images set in a grid and the option of a larger feature block to give certain events more prominence. The Timetable, which Bartosz calls “a little helper,” lists every event in chronological order, making it easier to see what is on when and plan a visit. A short guide shows attendees how to add it to their phone’s home screen so they can keep it close at hand during the festival. Tags such as ‘Q&A’ and ‘Live Music,’ which each city’s team can customise, show what an event includes at a glance.\n\nAdded in 2026, Past Editions is an archive of earlier festivals going back to the first MUBI Fest in 2023. Visitors can browse galleries from each city edition there and explore its archived events. Once a city’s festival has ended, its edition can be moved into the archive. “MUBI Fest is such a special experience: the films, the directors, the unique locations, the people you meet and the new friendships you take away,” Bartosz tells us. “We wanted the archive to keep something of that experience alive, giving people who attended a place to revisit their memories and newcomers a sense of what makes the festival special.”\n\nVisitors can open an event’s details from either the programme or the Timetable and follow a link to buy tickets through an external ticketing provider. A persistent ticket button in the menu keeps booking within reach. In Sanity, the MUBI team can set up different ticket options, including day passes and tickets for individual events. In 2026, OK DEPLOY expanded the site’s support for multiple ticket options and venues. Each local team works with different ticketing partners, on whose platforms MUBI has limited control over how the festival appears, so, in Fairweather’s words, the site “creates a much nicer user experience in the lead-up to ticket purchase.” Attendees also use the site’s Timetable on the ground to find their way around. “Because we print the festival programmes in advance, sometimes there are last-minute events you only know about on the website,” Fairweather adds.",
+      "caseStudyMedia": [
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-01.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/_2000xAUTO_crop_center-center_85_none/15593916/MUBI-FEST-WEBSITE-OK-DEPLOY-02.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-03-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-07-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-08-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-05-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-06-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-11-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-12-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-09-v3.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-10-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website/MUBI-FEST-WEBSITE-OK-DEPLOY-04-v2.mp4"
+        }
+      ]
+    },
+    {
+      "canonicalUrl": "https://the-brandidentity.com/project/love-money-had-four-weeks-to-brand-ai-marketing-system-different",
+      "titleOriginal": "Love + Money had four weeks to brand AI marketing system Different",
+      "textOriginal": "Different is an AI marketing system for lean B2B teams, bringing campaign creation, orchestration and optimisation across channels into one place. It is the third company from Ajeet Singh, who previously co-founded Nutanix and ThoughtSpot and now leads Different as CEO.\n\nMelbourne-based design consultancy Love + Money was commissioned to take the brand from strategy through to identity and illustration, and had four weeks to get it onto launch assets, social content and motion before Different’s debut. “I joined six weeks before launch. A brand refresh was already underway, but I wasn’t happy with the direction it was heading,” explains Founding Marketer Utkarsh Yadav, who had worked with Love + Money on the brand of his previous start-up.",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/Different-Love-and-Money-01.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/_2000xAUTO_crop_center-center_85_none/15591060/Different-Love-and-Money-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "Different is an AI marketing system for lean B2B teams, bringing campaign creation, orchestration and optimisation across channels into one place. It is the third company from Ajeet Singh, who previously co-founded Nutanix and ThoughtSpot and now leads Different as CEO."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/Different-Love-and-Money-02.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Melbourne-based design consultancy Love + Money was commissioned to take the brand from strategy through to identity and illustration, and had four weeks to get it onto launch assets, social content and motion before Different’s debut. “I joined six weeks before launch. A brand refresh was already underway, but I wasn’t happy with the direction it was heading,” explains Founding Marketer Utkarsh Yadav, who had worked with Love + Money on the brand of his previous start-up."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/_2000xAUTO_crop_center-center_85_none/15591063/Different-Love-and-Money-03.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“We had a big challenge to solve: selling marketing to marketers. Our audience judges a brand more critically than almost anyone, so it had to be exceptional,” Yadav continues. “Bringing in a new design partner that close to launch was a big bet. The ask was the full brand system from day one, not just a logo,” he adds. The name was already in place. Different’s founders spent months on it, weighing every option on how memorable and marketable it was and whether the domain and trademark were available, before announcing it to the team in May 2025. Node and Decimal were dropped for being too technical, and Different won for being playful, easy to remember and understood by everyone. “It also starts conversations: tell someone you work at Different, and they ask, ‘What’s different about you?’ Love + Money gave the name its meaning,” Yadav notes."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/_2000xAUTO_crop_center-center_85_none/15591064/Different-Love-and-Money-04.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Love + Money started from the view that marketing tools have become “factories without artists,” geared to output and leaving small teams with no time to bring a point of view of their own. The consultancy set the brand two jobs: showing that Different reliably handles the everyday work and giving marketers back the room to be visionary, building around the idea of ‘Worlds Apart.’ It appears in Different’s tagline – ‘Every marketer is building a world. Different sets them worlds apart.’"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/_2000xAUTO_crop_center-center_85_none/15591065/Different-Love-and-Money-05.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Love + Money’s team in North America spent the first week with Different in San Jose to complete the brand strategy. “We used time zones to our advantage: we summarised the insights from each day for the creative team in Australia, who could immediately start pulling together initial visual ideas for the North American team to review when they woke up,” explains Love + Money’s Lead Designer Zoe Hu. “This rapid back-and-forth collaboration meant the strategy and visual direction informed and evolved simultaneously.” The creative sprint in the second week then prioritised the brand applications needed for launch."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/Different-Love-and-Money-07.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“The mark came about after exploring some minimalist sans serif options that didn’t feel, well, different in the tech space,” Hu tells us. Love + Money turned to the not-equal symbol (≠), a synonym for different. “The symbol itself is a bit brutalist and difficult to refine but once we explored adding serifs it immediately felt more elevated and ownable. The fact that it could become an ‘F’ also felt like a typographic gift,” she adds. The serifed ≠ works as a mark on its own and stands in for an ‘F’ inside the wordmark, adding what Hu calls “the perfect amount of unexpected weirdness while still feeling timeless.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/_2000xAUTO_crop_center-center_85_none/15591066/Different-Love-and-Money-06.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Commercial Type’s balanced serif Feature Display is the hero typeface. “We were drawn to leading with a serif as it has that classic storybook feel,” Hu explains. Pangram Pangram’s hardworking sans serif PP Neue Montreal sets the supporting copy. “We thought of the palette as a series of tonal colour worlds. For example, when we’re in the red world, we only use different tones of red. This approach allows us to have a vibrant and expressive palette while still feeling considered and timeless,” Hu details. Across the rest of the system, generous white space balances the colour."
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“The idea of illustrating the Worlds came up early,” Hu notes of the ‘Worlds Apart’ concept, “and we used illustrator Chris Wormell’s work as a reference because we loved his warm, imaginative storybook style. However, we weren’t sure we could secure an illustrator at such short notice, so we also developed a backup direction that didn’t rely on illustrations. To everyone’s surprise and delight, Chris WAS available.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/_2000xAUTO_crop_center-center_85_none/15591070/Different-Love-and-Money-11.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Wormell delivered three illustrations in time for the launch assets. An English printmaker known for his illustrated children’s books, he usually works in wood engraving and linocut, but the short turnaround meant the illustrations were made digitally, keeping his printmaking style. He sketched black-and-white concepts first, so Love + Money could give feedback on the compositions before the coloured versions were made. Each of the finished scenes sits in a colour world of its own: a hot-air balloon over red mountains, a figure in a tree with a treehouse in a forest, and a figure at a café table overlooking a city. “They ground the whole brand: small teams exploring huge worlds, with no words needed,” Yadav tells us."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/Different-Love-and-Money-10.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Since launch, the identity has been used on Different’s videos, website, social posts, internal decks and sales deck, and the team has made matching profile pictures from the illustrated worlds. The identity is also guiding a visual refresh of the product. “My goal was to get marketers obsessing over our marketing, and it’s working,” Yadav notes. One prospect told Singh they were drooling over Different’s website, and on a discovery call another said their designer was “just obsessed with your brand.” Different’s recruiting agency told the team, “Candidates I’ve spoken to have all loved the website and production quality of the video.” “The brand is doing real work for us,” Yadav concludes, “opening conversations and building trust before we’ve said a word about the product.”"
+        }
+      ],
+      "caseStudyText": "Different is an AI marketing system for lean B2B teams, bringing campaign creation, orchestration and optimisation across channels into one place. It is the third company from Ajeet Singh, who previously co-founded Nutanix and ThoughtSpot and now leads Different as CEO.\n\nMelbourne-based design consultancy Love + Money was commissioned to take the brand from strategy through to identity and illustration, and had four weeks to get it onto launch assets, social content and motion before Different’s debut. “I joined six weeks before launch. A brand refresh was already underway, but I wasn’t happy with the direction it was heading,” explains Founding Marketer Utkarsh Yadav, who had worked with Love + Money on the brand of his previous start-up.\n\n“We had a big challenge to solve: selling marketing to marketers. Our audience judges a brand more critically than almost anyone, so it had to be exceptional,” Yadav continues. “Bringing in a new design partner that close to launch was a big bet. The ask was the full brand system from day one, not just a logo,” he adds. The name was already in place. Different’s founders spent months on it, weighing every option on how memorable and marketable it was and whether the domain and trademark were available, before announcing it to the team in May 2025. Node and Decimal were dropped for being too technical, and Different won for being playful, easy to remember and understood by everyone. “It also starts conversations: tell someone you work at Different, and they ask, ‘What’s different about you?’ Love + Money gave the name its meaning,” Yadav notes.\n\nLove + Money started from the view that marketing tools have become “factories without artists,” geared to output and leaving small teams with no time to bring a point of view of their own. The consultancy set the brand two jobs: showing that Different reliably handles the everyday work and giving marketers back the room to be visionary, building around the idea of ‘Worlds Apart.’ It appears in Different’s tagline – ‘Every marketer is building a world. Different sets them worlds apart.’\n\nLove + Money’s team in North America spent the first week with Different in San Jose to complete the brand strategy. “We used time zones to our advantage: we summarised the insights from each day for the creative team in Australia, who could immediately start pulling together initial visual ideas for the North American team to review when they woke up,” explains Love + Money’s Lead Designer Zoe Hu. “This rapid back-and-forth collaboration meant the strategy and visual direction informed and evolved simultaneously.” The creative sprint in the second week then prioritised the brand applications needed for launch.\n\n“The mark came about after exploring some minimalist sans serif options that didn’t feel, well, different in the tech space,” Hu tells us. Love + Money turned to the not-equal symbol (≠), a synonym for different. “The symbol itself is a bit brutalist and difficult to refine but once we explored adding serifs it immediately felt more elevated and ownable. The fact that it could become an ‘F’ also felt like a typographic gift,” she adds. The serifed ≠ works as a mark on its own and stands in for an ‘F’ inside the wordmark, adding what Hu calls “the perfect amount of unexpected weirdness while still feeling timeless.”\n\nCommercial Type’s balanced serif Feature Display is the hero typeface. “We were drawn to leading with a serif as it has that classic storybook feel,” Hu explains. Pangram Pangram’s hardworking sans serif PP Neue Montreal sets the supporting copy. “We thought of the palette as a series of tonal colour worlds. For example, when we’re in the red world, we only use different tones of red. This approach allows us to have a vibrant and expressive palette while still feeling considered and timeless,” Hu details. Across the rest of the system, generous white space balances the colour.\n\n“The idea of illustrating the Worlds came up early,” Hu notes of the ‘Worlds Apart’ concept, “and we used illustrator Chris Wormell’s work as a reference because we loved his warm, imaginative storybook style. However, we weren’t sure we could secure an illustrator at such short notice, so we also developed a backup direction that didn’t rely on illustrations. To everyone’s surprise and delight, Chris WAS available.”\n\nWormell delivered three illustrations in time for the launch assets. An English printmaker known for his illustrated children’s books, he usually works in wood engraving and linocut, but the short turnaround meant the illustrations were made digitally, keeping his printmaking style. He sketched black-and-white concepts first, so Love + Money could give feedback on the compositions before the coloured versions were made. Each of the finished scenes sits in a colour world of its own: a hot-air balloon over red mountains, a figure in a tree with a treehouse in a forest, and a figure at a café table overlooking a city. “They ground the whole brand: small teams exploring huge worlds, with no words needed,” Yadav tells us.\n\nSince launch, the identity has been used on Different’s videos, website, social posts, internal decks and sales deck, and the team has made matching profile pictures from the illustrated worlds. The identity is also guiding a visual refresh of the product. “My goal was to get marketers obsessing over our marketing, and it’s working,” Yadav notes. One prospect told Singh they were drooling over Different’s website, and on a discovery call another said their designer was “just obsessed with your brand.” Different’s recruiting agency told the team, “Candidates I’ve spoken to have all loved the website and production quality of the video.” “The brand is doing real work for us,” Yadav concludes, “opening conversations and building trust before we’ve said a word about the product.”",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/_2000xAUTO_crop_center-center_85_none/15591060/Different-Love-and-Money-01.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/Different-Love-and-Money-02.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/_2000xAUTO_crop_center-center_85_none/15591063/Different-Love-and-Money-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/_2000xAUTO_crop_center-center_85_none/15591064/Different-Love-and-Money-04.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/_2000xAUTO_crop_center-center_85_none/15591065/Different-Love-and-Money-05.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/Different-Love-and-Money-07.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/_2000xAUTO_crop_center-center_85_none/15591066/Different-Love-and-Money-06.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/_2000xAUTO_crop_center-center_85_none/15591070/Different-Love-and-Money-11.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/love-money-had-four-weeks-to-brand-ai-marketing-system-different/Different-Love-and-Money-10.mp4"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/imaginaryfriend-draws-on-the-american-west-for-steak-brand-papi-ranch",
       "titleOriginal": "ImaginaryFriend draws on the American West for steak brand Papi Ranch",
       "textOriginal": "David ‘Papi’ Einhorn opened Papi Steak in Miami Beach in 2019, later bringing it to Fontainebleau Las Vegas. The steakhouse is known for its $1,000 Beefcase, a 55oz wagyu tomahawk that is served in a briefcase. With Papi Ranch , Einhorn is bringing the Papi Steak experience home as a direct-to-consumer steak brand that delivers the restaurant’s cuts to the customer’s door.\n\nMultidisciplinary creative studio ImaginaryFriend came on board as an equity partner to develop Papi Ranch’s name, identity, packaging, website and launch campaign. “We weren’t approaching this as an agency answering a brief. We were approaching it as founders building a business,” Co-founder & Co-CCO Daniel Bonder tells us.",
@@ -4182,160 +4491,6 @@ const snapshot={
         {
           "type": "image",
           "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586913/Et-Al-New-Apology-06-new.webp"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand",
-      "titleOriginal": "Twice Shy positions Tula Louise as a soap atelier through a rebrand",
-      "textOriginal": "Tula Louise is a soap brand that Jowanda Daley-Thomas started during COVID, when she began experimenting with natural pigments. Independent branding studio Twice Shy was commissioned to rework the brand as it stood, from strategy and positioning to the identity, logo, art direction and packaging design.\n\nTula Louise already had a logo and a visual world built over the years through photography and packaging. “The main issue was that the brand had started moving in many different directions and it wasn’t always clear what the strongest idea behind Tula Louise actually was,” Daley-Thomas explains. “I wanted the rebrand to give the brand more structure and confidence, creating something that felt more design-led and long-term without losing the character and creativity that was already there,” she adds. In Twice Shy’s view, the branding wasn’t communicating what made the products different, so retailers could easily mistake Tula Louise for any other soap maker.",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/Tula-Louise-Twice-Shy-Studio-01_2026-10-29-044211_iyfy.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15279958/Tula-Louise-Twice-Shy-Studio-01_2026-10-29-044211_iyfy.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "Tula Louise is a soap brand that Jowanda Daley-Thomas started during COVID, when she began experimenting with natural pigments. Independent branding studio Twice Shy was commissioned to rework the brand as it stood, from strategy and positioning to the identity, logo, art direction and packaging design."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15587199/Tula-Louise-Twice-Shy-Studio-02-new.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Tula Louise already had a logo and a visual world built over the years through photography and packaging. “The main issue was that the brand had started moving in many different directions and it wasn’t always clear what the strongest idea behind Tula Louise actually was,” Daley-Thomas explains. “I wanted the rebrand to give the brand more structure and confidence, creating something that felt more design-led and long-term without losing the character and creativity that was already there,” she adds. In Twice Shy’s view, the branding wasn’t communicating what made the products different, so retailers could easily mistake Tula Louise for any other soap maker."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280234/Tula-Louise-Twice-Shy-Studio-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280236/Tula-Louise-Twice-Shy-Studio-04.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The studio decided to position Tula Louise as a soap atelier – “a small studio working with soap as a material.” Together with Daley-Thomas, they structured the range into a Core Collection of dependable bars for retailers to reorder, alongside the limited and more experimental Studio Editions. “That split is the atelier idea in practice,” explains Twice Shy’s Co-founder, Jeroen van den Bogaert."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15587202/Tula-Louise-Twice-Shy-Studio-05-new.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280238/Tula-Louise-Twice-Shy-Studio-06.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "During its initial research, the studio looked at the traditional label and tag shapes found in old workshops, apothecaries and boutiques. “We felt these familiar forms could help establish the atmosphere we were looking for,” Van den Bogaert notes. Twice Shy removed the ornament from the labels until only their outlines were left. The resulting system has 12 outlines. Labels like these traditionally frame typography to identify or categorise objects. “Instead of using these shapes to contain information, we made the shapes themselves the information, turning a familiar functional system into a visual language,” he continues."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280255/Tula-Louise-Twice-Shy-Studio-08.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280257/Tula-Louise-Twice-Shy-Studio-09.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The shape system has one rule: angular shapes are always combined with soft ones. “We did this to avoid a sharp and aggressive look,” Van den Bogaert tells us. The shapes connect horizontally and vertically, in pairs or in chains of up to four, and are selected to fit the dimensions of the item they appear on. Different combinations give individual products their own character. One pairing, an oval linked through a rectangle, “became the logo itself, so every other combination feels related to it.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15587206/Tula-Louise-Twice-Shy-Studio-13.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The wordmark, separate from that logo, is set in Daniel Gremme’s Memoir, with custom kerning. Memoir’s letterforms have curved notches and soft inward details. “Much like our visual system, the typeface reinterprets classic forms through a contemporary lens,” Van den Bogaert notes. The body text is set in Hanken Grotesk, which draws on classic grotesque typefaces. The palette is black, white and a few stone and paper tones, leaving the colour to the soaps, which take it from clays, charcoal and botanicals such as indigo and turmeric."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280259/Tula-Louise-Twice-Shy-Studio-10.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Single bars are wrapped in translucent vellum paper with a metal closure, so the soap shows through. Daley-Thomas cuts and compiles the paper wraps by hand. Collection boxes use natural, unpigmented card. The shapes and wordmark appear together or separately, at sizes from small labels to large boxes. The wordmark is debossed into each bar, “so the brand appears every time the soap is used and gently softens as it wears away,” Van den Bogaert explains. Daley-Thomas presses the wordmark in by hand in her London studio, using a custom acrylic stamp."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280260/Tula-Louise-Twice-Shy-Studio-11.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280261/Tula-Louise-Twice-Shy-Studio-12.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“For the photography, we wanted to create something intimate and tactile, with an almost analogue quality,” Van den Bogaert details. The photographs have visible grain, natural daylight and deep colours, and their shadows keep subtle undertones rather than falling into flat blacks. The imagery was developed to explore how this photographic direction could translate to the brand’s website and social media."
-        }
-      ],
-      "caseStudyText": "Tula Louise is a soap brand that Jowanda Daley-Thomas started during COVID, when she began experimenting with natural pigments. Independent branding studio Twice Shy was commissioned to rework the brand as it stood, from strategy and positioning to the identity, logo, art direction and packaging design.\n\nTula Louise already had a logo and a visual world built over the years through photography and packaging. “The main issue was that the brand had started moving in many different directions and it wasn’t always clear what the strongest idea behind Tula Louise actually was,” Daley-Thomas explains. “I wanted the rebrand to give the brand more structure and confidence, creating something that felt more design-led and long-term without losing the character and creativity that was already there,” she adds. In Twice Shy’s view, the branding wasn’t communicating what made the products different, so retailers could easily mistake Tula Louise for any other soap maker.\n\nThe studio decided to position Tula Louise as a soap atelier – “a small studio working with soap as a material.” Together with Daley-Thomas, they structured the range into a Core Collection of dependable bars for retailers to reorder, alongside the limited and more experimental Studio Editions. “That split is the atelier idea in practice,” explains Twice Shy’s Co-founder, Jeroen van den Bogaert.\n\nDuring its initial research, the studio looked at the traditional label and tag shapes found in old workshops, apothecaries and boutiques. “We felt these familiar forms could help establish the atmosphere we were looking for,” Van den Bogaert notes. Twice Shy removed the ornament from the labels until only their outlines were left. The resulting system has 12 outlines. Labels like these traditionally frame typography to identify or categorise objects. “Instead of using these shapes to contain information, we made the shapes themselves the information, turning a familiar functional system into a visual language,” he continues.\n\nThe shape system has one rule: angular shapes are always combined with soft ones. “We did this to avoid a sharp and aggressive look,” Van den Bogaert tells us. The shapes connect horizontally and vertically, in pairs or in chains of up to four, and are selected to fit the dimensions of the item they appear on. Different combinations give individual products their own character. One pairing, an oval linked through a rectangle, “became the logo itself, so every other combination feels related to it.”\n\nThe wordmark, separate from that logo, is set in Daniel Gremme’s Memoir, with custom kerning. Memoir’s letterforms have curved notches and soft inward details. “Much like our visual system, the typeface reinterprets classic forms through a contemporary lens,” Van den Bogaert notes. The body text is set in Hanken Grotesk, which draws on classic grotesque typefaces. The palette is black, white and a few stone and paper tones, leaving the colour to the soaps, which take it from clays, charcoal and botanicals such as indigo and turmeric.\n\nSingle bars are wrapped in translucent vellum paper with a metal closure, so the soap shows through. Daley-Thomas cuts and compiles the paper wraps by hand. Collection boxes use natural, unpigmented card. The shapes and wordmark appear together or separately, at sizes from small labels to large boxes. The wordmark is debossed into each bar, “so the brand appears every time the soap is used and gently softens as it wears away,” Van den Bogaert explains. Daley-Thomas presses the wordmark in by hand in her London studio, using a custom acrylic stamp.\n\n“For the photography, we wanted to create something intimate and tactile, with an almost analogue quality,” Van den Bogaert details. The photographs have visible grain, natural daylight and deep colours, and their shadows keep subtle undertones rather than falling into flat blacks. The imagery was developed to explore how this photographic direction could translate to the brand’s website and social media.",
-      "caseStudyMedia": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15279958/Tula-Louise-Twice-Shy-Studio-01_2026-10-29-044211_iyfy.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15587199/Tula-Louise-Twice-Shy-Studio-02-new.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280234/Tula-Louise-Twice-Shy-Studio-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280236/Tula-Louise-Twice-Shy-Studio-04.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15587202/Tula-Louise-Twice-Shy-Studio-05-new.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280238/Tula-Louise-Twice-Shy-Studio-06.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280255/Tula-Louise-Twice-Shy-Studio-08.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280257/Tula-Louise-Twice-Shy-Studio-09.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15587206/Tula-Louise-Twice-Shy-Studio-13.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280259/Tula-Louise-Twice-Shy-Studio-10.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280260/Tula-Louise-Twice-Shy-Studio-11.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/twice-shy-positions-tula-louise-as-a-soap-atelier-through-a-rebrand/_2000xAUTO_crop_center-center_85_none/15280261/Tula-Louise-Twice-Shy-Studio-12.webp"
         }
       ]
     }
