@@ -7,6 +7,386 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity",
+      "titleOriginal": "Why Spotify looked to topographic maps for the Wrapped 2026 identity",
+      "textOriginal": "The identity for Spotify Wrapped 2026 is the result of a close creative collaboration. Spotify’s Brand Design team developed the visual identity, and Vucko , Spotify’s long-standing motion design partner on Wrapped, brought it to life through motion. The story behind it is as much about the process as the finished work – the unexpected discoveries along the way and the people who made them.\n\n“One of the things that makes Wrapped such an interesting creative challenge is that people have an emotional relationship with it before they’ve even seen it,” Spotify’s Global Head of Brand Design Rasmus Wängelin tells us. “Every year, we challenge ourselves to create an entirely new expression.” For him, consistency “doesn’t necessarily mean looking or moving the same,” but maintaining a creative spirit. “I’ve been working on Wrapped for a decade, and there’s still something incredibly exciting about starting with a blank canvas every year,” he adds. “I love that we’ve created a space within Spotify where we can be creatively adventurous, follow our curiosity and surprise not only our audience, but ourselves.”",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15595866.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-cover.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "The identity for Spotify Wrapped 2026 is the result of a close creative collaboration. Spotify’s Brand Design team developed the visual identity, and Vucko , Spotify’s long-standing motion design partner on Wrapped, brought it to life through motion. The story behind it is as much about the process as the finished work – the unexpected discoveries along the way and the people who made them."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-01.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“One of the things that makes Wrapped such an interesting creative challenge is that people have an emotional relationship with it before they’ve even seen it,” Spotify’s Global Head of Brand Design Rasmus Wängelin tells us. “Every year, we challenge ourselves to create an entirely new expression.” For him, consistency “doesn’t necessarily mean looking or moving the same,” but maintaining a creative spirit. “I’ve been working on Wrapped for a decade, and there’s still something incredibly exciting about starting with a blank canvas every year,” he adds. “I love that we’ve created a space within Spotify where we can be creatively adventurous, follow our curiosity and surprise not only our audience, but ourselves.”"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "For 2026, Spotify’s Brand Design team explored the relationship between how people listen as individuals and how the world listens together, looking for a visual language that could express both. The team found inspiration in topographic maps, where flowing, organic shapes combine into a larger whole. They saw Wrapped the same way, with millions of personal listening journeys together telling the story of how the world listened. To the team, the artists people love, the songs they return to and the emotions they evoke connect the world in ways that transcend geography and borders. With the creative direction established, Spotify’s Brand Design team partnered with Vucko to explore and develop the identity’s motion language."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/_2000xAUTO_crop_center-center_85_none/15595855/spotify-wrapped-2026-02.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The maps also set the team thinking about how individual forms might move together. As the work developed, the forms began to take on a quality that reminded the team of sound itself – for Wängelin, “part of the beauty of the creative process is allowing yourself to discover things you weren’t necessarily looking for. We loved the idea of giving something invisible a visual expression, almost as if we could see sound taking shape. There was something fitting about discovering that shape in motion.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-03.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“As we explored the relationship between shape and colour, we became increasingly drawn to the more organic expressions,” Spotify’s Brand Design Director Ellen Pai explains. “There was something interesting about forms that didn’t feel entirely defined, almost as if they were caught in a moment of transformation. That ambiguity gave us a lot of creative freedom and felt particularly appropriate for something as abstract as sound.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-04.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Some of the most interesting moments in the process came when we allowed our original references to evolve naturally,” Senior Art Director Steven Conaway notes. “Topographic maps gave us a beautiful starting point, but it was through experimentation with colour, composition and form that the work developed a personality of its own.” The final colour combinations, shown with the Wrapped 2026 lockup, are iridescent greens, blues, pinks and lilac on black, with grain."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-05c-motion.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-05e-motion.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Throughout the project, Vucko and the Brand Design team treated design and motion as two ways of exploring the same idea. They shared work while it was still unresolved, which for Vucko’s Co-founder & Creative Director Andrew Vucko meant not being precious about their ideas. “We wanted to create a space where ideas could evolve naturally between the teams, without being too prescriptive about where they might lead,” he explains."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-06.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Working together closely meant a discovery in one discipline could still influence a decision in the other,” Vucko continues. “A motion study could reopen a question about the form, and a graphic treatment could suggest a behaviour we hadn’t considered.” That back-and-forth gave the two teams a way to decide together what felt closest to the experience of listening, while the design and the motion were both still in progress. “That’s where so much of the human creativity lives,” he adds. “In the ideas we pick up from one another, the unexpected discoveries and the individual judgement and taste that shape every iteration.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-07.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "That exchange between Spotify’s Brand Design team and Vucko helped define the motion behaviours that could evoke what listening feels like. To find them, they began with a question – what would you see if you closed your eyes and just listened? They pictured the image that might come to mind when someone is lost in a piece of music, and imagining how that image might behave gave them a starting point for the motion. Their way into the question was chromaesthesia, a form of synaesthesia in which hearing a sound can bring about an experience of colour. If music could bring a colour to mind, they asked, what movement might it suggest? They also asked what reverb might look like in motion, how a form’s behaviour might change with treble and whether it would feel momentary or seem to linger after the sound that suggested it."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-09.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/_2000xAUTO_crop_center-center_85_none/15595871/spotify-wrapped-2026-08c.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The behaviours that came out of those questions feel organic and ever-changing, and the forms are ethereal – alive without feeling tactile. A still frame of the forms can suggest that quality, but it takes their movement to keep them from feeling frozen in time. In developing the motion language, a depiction of sound that went too representational would feel obvious and expected, and one that went too abstract would become visual noise. They found the balance between the representational and the abstract through iteration. “If the process reaffirmed one thing, it was the value of working as one team,” Vucko reflects. “Having a clear, shared objective gave us something to come back to during the inevitable pivots. We could build on each other’s ideas and push them a little further, knowing we were all looking for the best version of the work.”"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "As the identity and its motion language evolved, a key challenge was to develop a system that could scale globally without losing its sense of craft. While Spotify’s Brand Design team and Vucko collaborated on developing the motion language, Spotify’s Product Design and internal Rive animation teams designed and built the motion for the personalised Wrapped experience."
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Every year, Wrapped challenges us to push what’s possible in the product, both creatively and technically,” explains Spotify’s Senior Design Manager Conor McGlauflin. “This year, we let music drive the motion, designing and building a personalized system that moves differently to each listener’s audio, at global scale.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-10-motion.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Each moving asset was carefully crafted to preserve the character of the work, moving away from the more clinical or stereotypical ways sound has traditionally been visualised. The result is a visual language with its own recognisable way of moving – able to adapt, change scale and take on different expressions. The same language works on a phone screen and across streets, cities and physical spaces around the world. “We were inspired by maps of the physical world, but what we’re really celebrating is a world connected through music,” Wängelin concludes."
+        }
+      ],
+      "caseStudyText": "The identity for Spotify Wrapped 2026 is the result of a close creative collaboration. Spotify’s Brand Design team developed the visual identity, and Vucko , Spotify’s long-standing motion design partner on Wrapped, brought it to life through motion. The story behind it is as much about the process as the finished work – the unexpected discoveries along the way and the people who made them.\n\n“One of the things that makes Wrapped such an interesting creative challenge is that people have an emotional relationship with it before they’ve even seen it,” Spotify’s Global Head of Brand Design Rasmus Wängelin tells us. “Every year, we challenge ourselves to create an entirely new expression.” For him, consistency “doesn’t necessarily mean looking or moving the same,” but maintaining a creative spirit. “I’ve been working on Wrapped for a decade, and there’s still something incredibly exciting about starting with a blank canvas every year,” he adds. “I love that we’ve created a space within Spotify where we can be creatively adventurous, follow our curiosity and surprise not only our audience, but ourselves.”\n\nFor 2026, Spotify’s Brand Design team explored the relationship between how people listen as individuals and how the world listens together, looking for a visual language that could express both. The team found inspiration in topographic maps, where flowing, organic shapes combine into a larger whole. They saw Wrapped the same way, with millions of personal listening journeys together telling the story of how the world listened. To the team, the artists people love, the songs they return to and the emotions they evoke connect the world in ways that transcend geography and borders. With the creative direction established, Spotify’s Brand Design team partnered with Vucko to explore and develop the identity’s motion language.\n\nThe maps also set the team thinking about how individual forms might move together. As the work developed, the forms began to take on a quality that reminded the team of sound itself – for Wängelin, “part of the beauty of the creative process is allowing yourself to discover things you weren’t necessarily looking for. We loved the idea of giving something invisible a visual expression, almost as if we could see sound taking shape. There was something fitting about discovering that shape in motion.”\n\n“As we explored the relationship between shape and colour, we became increasingly drawn to the more organic expressions,” Spotify’s Brand Design Director Ellen Pai explains. “There was something interesting about forms that didn’t feel entirely defined, almost as if they were caught in a moment of transformation. That ambiguity gave us a lot of creative freedom and felt particularly appropriate for something as abstract as sound.”\n\n“Some of the most interesting moments in the process came when we allowed our original references to evolve naturally,” Senior Art Director Steven Conaway notes. “Topographic maps gave us a beautiful starting point, but it was through experimentation with colour, composition and form that the work developed a personality of its own.” The final colour combinations, shown with the Wrapped 2026 lockup, are iridescent greens, blues, pinks and lilac on black, with grain.\n\nThroughout the project, Vucko and the Brand Design team treated design and motion as two ways of exploring the same idea. They shared work while it was still unresolved, which for Vucko’s Co-founder & Creative Director Andrew Vucko meant not being precious about their ideas. “We wanted to create a space where ideas could evolve naturally between the teams, without being too prescriptive about where they might lead,” he explains.\n\n“Working together closely meant a discovery in one discipline could still influence a decision in the other,” Vucko continues. “A motion study could reopen a question about the form, and a graphic treatment could suggest a behaviour we hadn’t considered.” That back-and-forth gave the two teams a way to decide together what felt closest to the experience of listening, while the design and the motion were both still in progress. “That’s where so much of the human creativity lives,” he adds. “In the ideas we pick up from one another, the unexpected discoveries and the individual judgement and taste that shape every iteration.”\n\nThat exchange between Spotify’s Brand Design team and Vucko helped define the motion behaviours that could evoke what listening feels like. To find them, they began with a question – what would you see if you closed your eyes and just listened? They pictured the image that might come to mind when someone is lost in a piece of music, and imagining how that image might behave gave them a starting point for the motion. Their way into the question was chromaesthesia, a form of synaesthesia in which hearing a sound can bring about an experience of colour. If music could bring a colour to mind, they asked, what movement might it suggest? They also asked what reverb might look like in motion, how a form’s behaviour might change with treble and whether it would feel momentary or seem to linger after the sound that suggested it.\n\nThe behaviours that came out of those questions feel organic and ever-changing, and the forms are ethereal – alive without feeling tactile. A still frame of the forms can suggest that quality, but it takes their movement to keep them from feeling frozen in time. In developing the motion language, a depiction of sound that went too representational would feel obvious and expected, and one that went too abstract would become visual noise. They found the balance between the representational and the abstract through iteration. “If the process reaffirmed one thing, it was the value of working as one team,” Vucko reflects. “Having a clear, shared objective gave us something to come back to during the inevitable pivots. We could build on each other’s ideas and push them a little further, knowing we were all looking for the best version of the work.”\n\nAs the identity and its motion language evolved, a key challenge was to develop a system that could scale globally without losing its sense of craft. While Spotify’s Brand Design team and Vucko collaborated on developing the motion language, Spotify’s Product Design and internal Rive animation teams designed and built the motion for the personalised Wrapped experience.\n\n“Every year, Wrapped challenges us to push what’s possible in the product, both creatively and technically,” explains Spotify’s Senior Design Manager Conor McGlauflin. “This year, we let music drive the motion, designing and building a personalized system that moves differently to each listener’s audio, at global scale.”\n\nEach moving asset was carefully crafted to preserve the character of the work, moving away from the more clinical or stereotypical ways sound has traditionally been visualised. The result is a visual language with its own recognisable way of moving – able to adapt, change scale and take on different expressions. The same language works on a phone screen and across streets, cities and physical spaces around the world. “We were inspired by maps of the physical world, but what we’re really celebrating is a world connected through music,” Wängelin concludes.",
+      "caseStudyMedia": [
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-cover.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-01.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/_2000xAUTO_crop_center-center_85_none/15595855/spotify-wrapped-2026-02.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-03.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-04.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-05c-motion.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-05e-motion.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-06.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-07.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-09.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/_2000xAUTO_crop_center-center_85_none/15595871/spotify-wrapped-2026-08c.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity/spotify-wrapped-2026-10-motion.mp4"
+        }
+      ]
+    },
+    {
+      "canonicalUrl": "https://the-brandidentity.com/project/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal",
+      "titleOriginal": "TEACHER designs and builds the digital archive of The Surfer’s Journal",
+      "textOriginal": "The Archives is the digital archive of The Surfer’s Journal , a surf publication that describes itself as “more book than magazine” and has been published continuously since 1992. Portland-based creative studio TEACHER designed and built the site, giving members unlimited access to the TSJ’s back catalogue.\n\n“What we needed was a better way to connect the dots,” explains TSJ’s Publisher Shaun Pezman. The magazine has always been as much about the people, places, art and culture around surfing as about surfing itself, and it wanted a platform that could “reveal those connections and encourage readers to follow their curiosity.” “The objective wasn’t to reinvent The Journal or create a digital replica of the magazine,” he adds. “It was to build something that felt like a natural extension of the publication while allowing the material to be explored in an entirely different way. We wanted readers to arrive looking for one thing and leave having discovered 10 others.”",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-Thumbnail.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591147/The-Surfers-Journal-TEACHER-Thumbnail.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "The Archives is the digital archive of The Surfer’s Journal , a surf publication that describes itself as “more book than magazine” and has been published continuously since 1992. Portland-based creative studio TEACHER designed and built the site, giving members unlimited access to the TSJ’s back catalogue."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-02.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“What we needed was a better way to connect the dots,” explains TSJ’s Publisher Shaun Pezman. The magazine has always been as much about the people, places, art and culture around surfing as about surfing itself, and it wanted a platform that could “reveal those connections and encourage readers to follow their curiosity.” “The objective wasn’t to reinvent The Journal or create a digital replica of the magazine,” he adds. “It was to build something that felt like a natural extension of the publication while allowing the material to be explored in an entirely different way. We wanted readers to arrive looking for one thing and leave having discovered 10 others.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-03.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591154/The-Surfers-Journal-TEACHER-04.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“One of the fortunate things about publishing The Surfer’s Journal is that much of the work doesn’t have an expiration date,” Pezman notes. “A conversation with a shaper from 1996, a photographic portfolio from 2004 or an account of a remote surf expedition can be just as compelling today as when it first appeared.” He contrasts that with the internet, where “so much of what we encounter online is designed for immediate consumption, only to disappear beneath the next thing. The Journal has always operated with a different sense of time. We wanted the digital experience to reflect that.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-05.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Digitising the magazine’s back issues started with organising and tagging everything, so TEACHER could measure how much content there was. That meant first combining the various indexes that the magazine’s team had kept over the years. With TSJ’s editorial team, the studio also set a cut-off for what would not be digitised, leaving out the ‘Back of the Book’ pages at the end of each issue, which often hold short riffs, scene reports and bite-sized stories. Their complex layouts changed from volume to volume, so they would have been nearly impossible to migrate consistently."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591155/The-Surfers-Journal-TEACHER-06.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-07.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The materials ranged from high-resolution PDFs built from InDesign files to flat scans of the original print issues, so TEACHER built a custom app that used Claude, ChatGPT and Python libraries to extract their text, images and smaller pieces of copy, then clean and rewrite the content into a form the site could display. Photo captions and credits proved hard even for the most advanced image models, so editors checked them by hand. For the longer or more difficult scans, an editor moved the pieces across by hand. Together, the tooling and the human checks let TEACHER migrate what Partner Mark Lavoritano calls “a massive amount of content in a relatively short period of time.” With almost 2,000 features and tens of thousands of images in The Archives, “a project this size, touching this much material, doesn’t arrive perfect,” Lavoritano explains, adding that digital, unlike print, can be refined over time. Errors can be fixed in seconds in Craft, the content management system behind the site."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-08.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Our goal was to design a reading experience that felt as close to the print artefact as possible, so the look, feel and visual rhythm was harmonious from physical to screen,” Partner Jordan Sowers tells us. The magazine has gone through several graphic eras, and TEACHER aligned The Archives with its most contemporary expression. The type, spacing and grid come straight from the print design, with everything set in Optimo’s typefaces Practice and Plain, which the magazine has used for more than 10 years. “The result feels inviting, modest and expressive,” he adds."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-09.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591157/The-Surfers-Journal-TEACHER-10.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“We started with an assessment of how people store their print collections, which is always stacked,” Lavoritano notes. “The visual story of the spine colours is something that every TSJ member comes to love, and we built the browsing experience around that same language.” Issues appear in a visual scroll, and readers move through them one by one. A second view shows every cover at once, showing the depth of the archive and its different eras of graphic design, back to Volumes 1 to 8, when the magazine was published quarterly. Issue pages are kept simple so readers can scan them like a table of contents, with a title, short description and byline for each article. Opening an article then reveals its hero, the opening layout, which TEACHER’s team chose for each piece from seven options, ranging from full-bleed visuals to simpler editorial designs. “This moment of anticipation is our version of a page-turn, a digital reinterpretation of not knowing what will come next,” he explains."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-11.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Of the print details carried onto the screen, photography was the first that TEACHER tackled. Beyond the feature image in each article’s hero, the galleries use a grid that lets the editorial team sequence images to match the pacing of print. An image view lets readers flip through every photo in a piece – an idea that “came directly from anecdotes about how people read The Journal, which is to do a first pass through the pages on a visual level before digging in and reading,” Sowers details. Smaller touches include related suggestions and a link at the end of every article back to the issue it came from. The Archives is easy to read on a phone, has a dark mode and follows modern conventions, with minimal navigation, simple type styles and subtle motion. “The result is something that feels at once distinctly digital and also analogue in its presentation,” he notes."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-12.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591159/The-Surfers-Journal-TEACHER-13.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Before The Archives, every feature was “necessarily tied to the issue it originally appeared in,” TEACHER Partner Joris Rigerl tells us. There was no way, for example, to find everything that writer Dave Parmenter wrote over the years. Once every article sat in the same format on the same platform, the idea of Collections came quickly. The site groups stories into collections such as TSJ Pillars, Storytellers, Surfcraft and Interviews. Collections can also come from editorial filters, gathering stories on filmmakers or shapers, or by era, location and theme, and TSJ’s editorial team will add new ones over time. “We don’t see The Archives as a finished project or a static repository,” Pezman notes. “It’s something that can continue to evolve alongside the publication. And with six new issues every year, the collection will never stop growing.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591160/The-Surfers-Journal-TEACHER-14.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591161/The-Surfers-Journal-TEACHER-15.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Search is built on an understanding of what each article is about, and it covers the full archive for the first time, for research as well as discovery. “It’s a feature that’s as valuable for readers as it is for staff, some of whom weren’t born when TSJ launched in 1992,” Rigerl points out. “If Collections are informed by the shape of the content and the eye of an editor, the Library is your personal collection,” he continues. The Library holds whatever a reader wants to keep, such as stories to read later, references for an upcoming trip or favourite photography."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-16.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Print remains the heart of The Surfer’s Journal,” Pezman tells us. “The scale of the photography, the sequencing, the paper and the simple pleasure of turning a page are all fundamental to the experience.” Where the printed magazine is a journey assembled every eight weeks, The Archives lets members “chart their own course,” he explains. In his example, a story about a particular surfer might lead to a photographer, a place, an obscure board design or a different era. “The two experiences are complementary,” he concludes. “One is about the pleasure of encountering something new. The other is about discovering what was there all along.”"
+        }
+      ],
+      "caseStudyText": "The Archives is the digital archive of The Surfer’s Journal , a surf publication that describes itself as “more book than magazine” and has been published continuously since 1992. Portland-based creative studio TEACHER designed and built the site, giving members unlimited access to the TSJ’s back catalogue.\n\n“What we needed was a better way to connect the dots,” explains TSJ’s Publisher Shaun Pezman. The magazine has always been as much about the people, places, art and culture around surfing as about surfing itself, and it wanted a platform that could “reveal those connections and encourage readers to follow their curiosity.” “The objective wasn’t to reinvent The Journal or create a digital replica of the magazine,” he adds. “It was to build something that felt like a natural extension of the publication while allowing the material to be explored in an entirely different way. We wanted readers to arrive looking for one thing and leave having discovered 10 others.”\n\n“One of the fortunate things about publishing The Surfer’s Journal is that much of the work doesn’t have an expiration date,” Pezman notes. “A conversation with a shaper from 1996, a photographic portfolio from 2004 or an account of a remote surf expedition can be just as compelling today as when it first appeared.” He contrasts that with the internet, where “so much of what we encounter online is designed for immediate consumption, only to disappear beneath the next thing. The Journal has always operated with a different sense of time. We wanted the digital experience to reflect that.”\n\nDigitising the magazine’s back issues started with organising and tagging everything, so TEACHER could measure how much content there was. That meant first combining the various indexes that the magazine’s team had kept over the years. With TSJ’s editorial team, the studio also set a cut-off for what would not be digitised, leaving out the ‘Back of the Book’ pages at the end of each issue, which often hold short riffs, scene reports and bite-sized stories. Their complex layouts changed from volume to volume, so they would have been nearly impossible to migrate consistently.\n\nThe materials ranged from high-resolution PDFs built from InDesign files to flat scans of the original print issues, so TEACHER built a custom app that used Claude, ChatGPT and Python libraries to extract their text, images and smaller pieces of copy, then clean and rewrite the content into a form the site could display. Photo captions and credits proved hard even for the most advanced image models, so editors checked them by hand. For the longer or more difficult scans, an editor moved the pieces across by hand. Together, the tooling and the human checks let TEACHER migrate what Partner Mark Lavoritano calls “a massive amount of content in a relatively short period of time.” With almost 2,000 features and tens of thousands of images in The Archives, “a project this size, touching this much material, doesn’t arrive perfect,” Lavoritano explains, adding that digital, unlike print, can be refined over time. Errors can be fixed in seconds in Craft, the content management system behind the site.\n\n“Our goal was to design a reading experience that felt as close to the print artefact as possible, so the look, feel and visual rhythm was harmonious from physical to screen,” Partner Jordan Sowers tells us. The magazine has gone through several graphic eras, and TEACHER aligned The Archives with its most contemporary expression. The type, spacing and grid come straight from the print design, with everything set in Optimo’s typefaces Practice and Plain, which the magazine has used for more than 10 years. “The result feels inviting, modest and expressive,” he adds.\n\n“We started with an assessment of how people store their print collections, which is always stacked,” Lavoritano notes. “The visual story of the spine colours is something that every TSJ member comes to love, and we built the browsing experience around that same language.” Issues appear in a visual scroll, and readers move through them one by one. A second view shows every cover at once, showing the depth of the archive and its different eras of graphic design, back to Volumes 1 to 8, when the magazine was published quarterly. Issue pages are kept simple so readers can scan them like a table of contents, with a title, short description and byline for each article. Opening an article then reveals its hero, the opening layout, which TEACHER’s team chose for each piece from seven options, ranging from full-bleed visuals to simpler editorial designs. “This moment of anticipation is our version of a page-turn, a digital reinterpretation of not knowing what will come next,” he explains.\n\nOf the print details carried onto the screen, photography was the first that TEACHER tackled. Beyond the feature image in each article’s hero, the galleries use a grid that lets the editorial team sequence images to match the pacing of print. An image view lets readers flip through every photo in a piece – an idea that “came directly from anecdotes about how people read The Journal, which is to do a first pass through the pages on a visual level before digging in and reading,” Sowers details. Smaller touches include related suggestions and a link at the end of every article back to the issue it came from. The Archives is easy to read on a phone, has a dark mode and follows modern conventions, with minimal navigation, simple type styles and subtle motion. “The result is something that feels at once distinctly digital and also analogue in its presentation,” he notes.\n\nBefore The Archives, every feature was “necessarily tied to the issue it originally appeared in,” TEACHER Partner Joris Rigerl tells us. There was no way, for example, to find everything that writer Dave Parmenter wrote over the years. Once every article sat in the same format on the same platform, the idea of Collections came quickly. The site groups stories into collections such as TSJ Pillars, Storytellers, Surfcraft and Interviews. Collections can also come from editorial filters, gathering stories on filmmakers or shapers, or by era, location and theme, and TSJ’s editorial team will add new ones over time. “We don’t see The Archives as a finished project or a static repository,” Pezman notes. “It’s something that can continue to evolve alongside the publication. And with six new issues every year, the collection will never stop growing.”\n\nSearch is built on an understanding of what each article is about, and it covers the full archive for the first time, for research as well as discovery. “It’s a feature that’s as valuable for readers as it is for staff, some of whom weren’t born when TSJ launched in 1992,” Rigerl points out. “If Collections are informed by the shape of the content and the eye of an editor, the Library is your personal collection,” he continues. The Library holds whatever a reader wants to keep, such as stories to read later, references for an upcoming trip or favourite photography.\n\n“Print remains the heart of The Surfer’s Journal,” Pezman tells us. “The scale of the photography, the sequencing, the paper and the simple pleasure of turning a page are all fundamental to the experience.” Where the printed magazine is a journey assembled every eight weeks, The Archives lets members “chart their own course,” he explains. In his example, a story about a particular surfer might lead to a photographer, a place, an obscure board design or a different era. “The two experiences are complementary,” he concludes. “One is about the pleasure of encountering something new. The other is about discovering what was there all along.”",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591147/The-Surfers-Journal-TEACHER-Thumbnail.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-02.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-03.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591154/The-Surfers-Journal-TEACHER-04.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-05.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591155/The-Surfers-Journal-TEACHER-06.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-07.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-08.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-09.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591157/The-Surfers-Journal-TEACHER-10.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-11.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-12.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591159/The-Surfers-Journal-TEACHER-13.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591160/The-Surfers-Journal-TEACHER-14.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/_2000xAUTO_crop_center-center_85_none/15591161/The-Surfers-Journal-TEACHER-15.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/teacher-designs-and-builds-the-digital-archive-of-the-surfers-journal/The-Surfers-Journal-TEACHER-16.mp4"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/how-ok-deploy-brings-mubi-fests-cities-together-on-one-website",
       "titleOriginal": "How OK DEPLOY brings MUBI Fest’s cities together on one website",
       "textOriginal": "MUBI Fest is the cinema festival that MUBI, the curated streaming service and film distributor, holds in cities around the world. Its website launched in 2025 and was designed and developed by London-based design and technology studio OK DEPLOY , in collaboration with MUBI Lab, MUBI’s creative studio. The festival has spanned 11 cities.\n\nIn 2025, for the festival’s third year, MUBI wanted a website that could link to its ticketing partners and house photos from events as well as video, and that its design and marketing departments could easily maintain. “I had worked with OK DEPLOY previously on projects at Accept & Proceed, and knew they could come in, truly understand the brand, deliver all of the asks above and push how it came to life digitally further than we could on our own,” explains MUBI’s Senior Designer George Fairweather.",
@@ -4118,379 +4498,6 @@ const snapshot={
         {
           "type": "image",
           "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/moving-stills-phone-wallpapers/_2000xAUTO_crop_center-center_85_none/5043238/MovingStills-Horizontal-1.webp"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system",
-      "titleOriginal": "Ashfall Studio extends Carnilove’s pet food identity into a system",
-      "textOriginal": "Carnilove is a premium pet-food brand that is sold in more than 80 markets, with an identity that Design Bridge and Partners created around the tension between the domestic pet and its wilder instincts. Prague-based design and technology partner Ashfall Studio came on board to take that identity further, spending 18 months developing it into a system for Carnilove’s teams to use across all of those markets.\n\n“We had just been through a big strategic and creative process with Design Bridge, and we were really happy with where the brand was heading,” Carnilove’s Art Director Adam Křena tells us. “The question was how to bring it to life everywhere Carnilove appears.” Ashfall Studio kept the True Instinct concept behind that tension, along with the logo, custom typeface, colour scheme and packaging. “It’s a bit like the difference between designing a car and building a car factory,” explains the studio’s Founder & Design Director Martin Ehrlich. “When people talk about branding, they are usually talking about the car, but much of the work is about building the factory.”",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-24.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15586741/Carnilove-Ashfall-Studio-24.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "Carnilove is a premium pet-food brand that is sold in more than 80 markets, with an identity that Design Bridge and Partners created around the tension between the domestic pet and its wilder instincts. Prague-based design and technology partner Ashfall Studio came on board to take that identity further, spending 18 months developing it into a system for Carnilove’s teams to use across all of those markets."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-16.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“We had just been through a big strategic and creative process with Design Bridge, and we were really happy with where the brand was heading,” Carnilove’s Art Director Adam Křena tells us. “The question was how to bring it to life everywhere Carnilove appears.” Ashfall Studio kept the True Instinct concept behind that tension, along with the logo, custom typeface, colour scheme and packaging. “It’s a bit like the difference between designing a car and building a car factory,” explains the studio’s Founder & Design Director Martin Ehrlich. “When people talk about branding, they are usually talking about the car, but much of the work is about building the factory.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515105/Carnilove-Ashfall-Studio-02.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Ashfall Studio turned Design Bridge and Partners’ initial strategy into a full framework that is used throughout the company and built around a Maverick archetype. “For us, the Maverick means intelligently different,” Ehrlich notes. “Not someone who challenges everything for the sake of it, but someone who goes their own way and moves on their own terms.” Carnilove wanted to reach a more upmarket, cosmopolitan audience – “people who live in cities and walk their dogs on pavements,” he details. “So the brand lives between the city and the dream of the wilderness.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515126/Carnilove-Ashfall-Studio-07.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-25.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“For the writing, that means a lot of confidence but not a lot of noise. The visuals already have so much energy that the voice does not need to shout,” Ehrlich continues. Carnilove’s copy uses short sentences, strong verbs and very little softening, as in the line ‘Feed instinct. Fuel freedom.’ Ashfall Studio developed the tone of voice closely with Carnilove’s brand director, at times word by word."
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Spark CL, the custom typeface that Ashfall Studio inherited from Design Bridge and Partners, has sharp cut-ins in its letterforms, almost like notches. “For us, they are the rawness of the animal inside the letters,” Ehrlich explains. “The whole brand is about animals going back to what they are supposed to be.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515107/Carnilove-Ashfall-Studio-04.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-17.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Around it, the studio added three typefaces. The display family TT Bluescreens is set in ExtraBold uppercase “to keep a similar DNA to Spark CL.” For the other side of Carnilove, the studio chose Maxitype’s contemporary serif Rhymes Text, drawn by type designer Jakub Samek. “The brand can be raw, but it can also be elegant and quite sophisticated, closer to lifestyle than to pet food,” Ehrlich adds. Displaay’s sans serif Matter is used for body copy and small text because “the expressive stuff needs something calm to sit next to.” Noto Sans is among the fallbacks for languages that the main typefaces do not cover. The studio expanded the three core colours – red, beige and burgundy – into a more versatile palette. It quadrupled the icon set and created a grid and composition system."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-26.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-27.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The Carnilove logo sits on a 13-degree angle, and an expressive type treatment puts Spark CL into perspective along that angle before stretching, bending or compressing it. “In a way, the logo is the expressive typography, and the expressive typography is the logo,” Ehrlich tells us. “The angle was already there when we came on board, so we didn’t invent it. But you could say we perfected it. We cut a lot away and made it really sharp, simple and easy to use.” The result is a few defined treatments, which are used most on out-of-home advertising, roll-ups and social media, where one or two words can fill the space."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-28.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“Carnilove’s teams make new brand assets every single day, so they need to manage the brand themselves, without waiting for a designer and without much room to get it wrong,” Ehrlich explains. The first version of the guidelines gave them a step-by-step tutorial for setting the expressive type in Illustrator. “We worked with them almost every day for 18 months, and about halfway through it was clear nobody in the markets was going to use it,” he notes. “So we built a little tool. You type a word, choose the angle and the colour, and export an SVG, and it only lets you make the versions that work.” The typography generator sits in a living digital guide alongside Carnilove’s rules and assets. “The living guidelines have become the starting point for everyone working with the brand, whether that’s our own teams or our partner agencies,” Křena tells us. “The typography generator has been a real favourite, especially for social media. It has made our teams much more independent, and the brand looks consistent wherever it appears.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-29.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "When Ashfall Studio joined, the brand had no motion at all, so the studio built a system for it from scratch. “Carnilove is about energy and instinct, about being raw, and without motion it would be maybe half as energetic,” Ehrlich notes. The motion is built mostly on scale, position and perspective. The logo starts with its letters growing, then shifts into perspective. “The expressive type is the wildest, of course. It shifts perspective; it stretches and compresses, and then it lands, very sharp,” Ehrlich details. Headlines move more calmly, and across the system, “there is no elastic bounce anywhere.” The identity’s illustrations, which Jasper Schreurs drew for Design Bridge and Partners, stayed as they were, and Ashfall Studio animated them. Because Carnilove runs TV ads and social campaigns in many languages, the studio made templates for end cards and video layers, used by the brand’s own team and the other agencies that it works with."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-22.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Ashfall Studio designed Carnilove’s e-commerce site. “Even if people were only on the site to buy the product, we wanted them to come away with a feel for Carnilove as a brand,” Ehrlich explains. The Ambassadors page is a 3D globe that visitors can play with, and the mission and ingredients pages unfold as stories. Animation brings a little delight to most interactions."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515132/Carnilove-Ashfall-Studio-15.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-18.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Carnilove introduced the identity to more than 100 international partners at a launch event. “People could see how bold the new Carnilove is, and that there was a clear idea and a complete system behind it,” Křena recalls. The Carnilove team has also used the system’s colour, typography and composition rules to develop its own merch, with apparel and accessories for pets and their owners."
-        }
-      ],
-      "caseStudyText": "Carnilove is a premium pet-food brand that is sold in more than 80 markets, with an identity that Design Bridge and Partners created around the tension between the domestic pet and its wilder instincts. Prague-based design and technology partner Ashfall Studio came on board to take that identity further, spending 18 months developing it into a system for Carnilove’s teams to use across all of those markets.\n\n“We had just been through a big strategic and creative process with Design Bridge, and we were really happy with where the brand was heading,” Carnilove’s Art Director Adam Křena tells us. “The question was how to bring it to life everywhere Carnilove appears.” Ashfall Studio kept the True Instinct concept behind that tension, along with the logo, custom typeface, colour scheme and packaging. “It’s a bit like the difference between designing a car and building a car factory,” explains the studio’s Founder & Design Director Martin Ehrlich. “When people talk about branding, they are usually talking about the car, but much of the work is about building the factory.”\n\nAshfall Studio turned Design Bridge and Partners’ initial strategy into a full framework that is used throughout the company and built around a Maverick archetype. “For us, the Maverick means intelligently different,” Ehrlich notes. “Not someone who challenges everything for the sake of it, but someone who goes their own way and moves on their own terms.” Carnilove wanted to reach a more upmarket, cosmopolitan audience – “people who live in cities and walk their dogs on pavements,” he details. “So the brand lives between the city and the dream of the wilderness.”\n\n“For the writing, that means a lot of confidence but not a lot of noise. The visuals already have so much energy that the voice does not need to shout,” Ehrlich continues. Carnilove’s copy uses short sentences, strong verbs and very little softening, as in the line ‘Feed instinct. Fuel freedom.’ Ashfall Studio developed the tone of voice closely with Carnilove’s brand director, at times word by word.\n\nSpark CL, the custom typeface that Ashfall Studio inherited from Design Bridge and Partners, has sharp cut-ins in its letterforms, almost like notches. “For us, they are the rawness of the animal inside the letters,” Ehrlich explains. “The whole brand is about animals going back to what they are supposed to be.”\n\nAround it, the studio added three typefaces. The display family TT Bluescreens is set in ExtraBold uppercase “to keep a similar DNA to Spark CL.” For the other side of Carnilove, the studio chose Maxitype’s contemporary serif Rhymes Text, drawn by type designer Jakub Samek. “The brand can be raw, but it can also be elegant and quite sophisticated, closer to lifestyle than to pet food,” Ehrlich adds. Displaay’s sans serif Matter is used for body copy and small text because “the expressive stuff needs something calm to sit next to.” Noto Sans is among the fallbacks for languages that the main typefaces do not cover. The studio expanded the three core colours – red, beige and burgundy – into a more versatile palette. It quadrupled the icon set and created a grid and composition system.\n\nThe Carnilove logo sits on a 13-degree angle, and an expressive type treatment puts Spark CL into perspective along that angle before stretching, bending or compressing it. “In a way, the logo is the expressive typography, and the expressive typography is the logo,” Ehrlich tells us. “The angle was already there when we came on board, so we didn’t invent it. But you could say we perfected it. We cut a lot away and made it really sharp, simple and easy to use.” The result is a few defined treatments, which are used most on out-of-home advertising, roll-ups and social media, where one or two words can fill the space.\n\n“Carnilove’s teams make new brand assets every single day, so they need to manage the brand themselves, without waiting for a designer and without much room to get it wrong,” Ehrlich explains. The first version of the guidelines gave them a step-by-step tutorial for setting the expressive type in Illustrator. “We worked with them almost every day for 18 months, and about halfway through it was clear nobody in the markets was going to use it,” he notes. “So we built a little tool. You type a word, choose the angle and the colour, and export an SVG, and it only lets you make the versions that work.” The typography generator sits in a living digital guide alongside Carnilove’s rules and assets. “The living guidelines have become the starting point for everyone working with the brand, whether that’s our own teams or our partner agencies,” Křena tells us. “The typography generator has been a real favourite, especially for social media. It has made our teams much more independent, and the brand looks consistent wherever it appears.”\n\nWhen Ashfall Studio joined, the brand had no motion at all, so the studio built a system for it from scratch. “Carnilove is about energy and instinct, about being raw, and without motion it would be maybe half as energetic,” Ehrlich notes. The motion is built mostly on scale, position and perspective. The logo starts with its letters growing, then shifts into perspective. “The expressive type is the wildest, of course. It shifts perspective; it stretches and compresses, and then it lands, very sharp,” Ehrlich details. Headlines move more calmly, and across the system, “there is no elastic bounce anywhere.” The identity’s illustrations, which Jasper Schreurs drew for Design Bridge and Partners, stayed as they were, and Ashfall Studio animated them. Because Carnilove runs TV ads and social campaigns in many languages, the studio made templates for end cards and video layers, used by the brand’s own team and the other agencies that it works with.\n\nAshfall Studio designed Carnilove’s e-commerce site. “Even if people were only on the site to buy the product, we wanted them to come away with a feel for Carnilove as a brand,” Ehrlich explains. The Ambassadors page is a 3D globe that visitors can play with, and the mission and ingredients pages unfold as stories. Animation brings a little delight to most interactions.\n\nCarnilove introduced the identity to more than 100 international partners at a launch event. “People could see how bold the new Carnilove is, and that there was a clear idea and a complete system behind it,” Křena recalls. The Carnilove team has also used the system’s colour, typography and composition rules to develop its own merch, with apparel and accessories for pets and their owners.",
-      "caseStudyMedia": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15586741/Carnilove-Ashfall-Studio-24.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-16.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515105/Carnilove-Ashfall-Studio-02.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515126/Carnilove-Ashfall-Studio-07.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-25.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515107/Carnilove-Ashfall-Studio-04.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-17.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-26.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-27.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-28.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-29.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-22.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/_2000xAUTO_crop_center-center_85_none/15515132/Carnilove-Ashfall-Studio-15.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/ashfall-studio-extends-carniloves-pet-food-identity-into-a-system/Carnilove-Ashfall-Studio-18.mp4"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/how-new-apology-branded-et-al-for-creators-without-factory-contact",
-      "titleOriginal": "How New Apology branded ET AL for creators without factory contact",
-      "textOriginal": "ET AL produces apparel for creative people, young clothing brands and small teams, taking on sourcing, sampling, production and delivery, as well as inventory and reorders after launch. Its customers have had to choose between print-on-demand, which is easy but generic, and traditional production, with its high minimums and months spent chasing factories. Provo-based design studio New Apology was brought in to create ET AL’s brand strategy, identity and website, as well as to art-direct all of its photography. “Together, we rallied around the concept of ‘pre-commerce’ and the thesis that ‘taste deserves infrastructure,’” explains New Apology’s founder Lyman Ballif. “Fashion and apparel production are notoriously gatekept industries where access usually requires decades of supply-chain networking. If ET AL is democratising that access, the brand needs to feel just as approachable to a creator in Des Moines, Iowa, as it does to an insider in New York.”\n\nET AL’s founder Carson Kofford has spent 10 years in fashion and brand, hitting “just about every wall there is trying to make ideas real,” and two years of sleeping on a pull-out couch in downtown Los Angeles taught him that “it shouldn’t be as hard as it is.” “I came to them with a pretty big vision,” he tells us of approaching New Apology, and his first ask was “help me make sense of this thing in my head.” The name for the category came later. ET AL first described itself as a ‘brand engine,’ but “it fell a little flat with the people we were talking to,” Kofford explains. “Pre-commerce just naturally explained the space we’re in. And most importantly, it clicked without us really having to explain it.” To a young brand, he puts it like this: “Everyone’s built tools for selling a product. We’re here for the part before that, when it’s still just an idea, a lot of questions and maybe a few bad samples.”",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15586894.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-01-v2.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "ET AL produces apparel for creative people, young clothing brands and small teams, taking on sourcing, sampling, production and delivery, as well as inventory and reorders after launch. Its customers have had to choose between print-on-demand, which is easy but generic, and traditional production, with its high minimums and months spent chasing factories. Provo-based design studio New Apology was brought in to create ET AL’s brand strategy, identity and website, as well as to art-direct all of its photography. “Together, we rallied around the concept of ‘pre-commerce’ and the thesis that ‘taste deserves infrastructure,’” explains New Apology’s founder Lyman Ballif. “Fashion and apparel production are notoriously gatekept industries where access usually requires decades of supply-chain networking. If ET AL is democratising that access, the brand needs to feel just as approachable to a creator in Des Moines, Iowa, as it does to an insider in New York.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15585832/Et-Al-New-Apology-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15585835/Et-Al-New-Apology-15.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "ET AL’s founder Carson Kofford has spent 10 years in fashion and brand, hitting “just about every wall there is trying to make ideas real,” and two years of sleeping on a pull-out couch in downtown Los Angeles taught him that “it shouldn’t be as hard as it is.” “I came to them with a pretty big vision,” he tells us of approaching New Apology, and his first ask was “help me make sense of this thing in my head.” The name for the category came later. ET AL first described itself as a ‘brand engine,’ but “it fell a little flat with the people we were talking to,” Kofford explains. “Pre-commerce just naturally explained the space we’re in. And most importantly, it clicked without us really having to explain it.” To a young brand, he puts it like this: “Everyone’s built tools for selling a product. We’re here for the part before that, when it’s still just an idea, a lot of questions and maybe a few bad samples.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-04-new_smaller.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“Because his vision was so expansive, encompassing everything from a multi-path catalogue to a full software ecosystem like ProductOS, much of our strategic work was deciding what the brand wouldn’t be right away,” Ballif notes. “A totalising solution can easily overwhelm a user. Our job was to build a system flexible enough to house future software like ProductOS, while creating a clear, immediate front door for the customer today.” ET AL launched with Supply, its production service, starting with t-shirts and hoodies. “The t-shirt is the ultimate democratising medium. Everyone wears them; they are walking protests, walking advertisements, walking belief systems,” Ballif continues. “If we’re going to make physical goods in today’s economy and environment, they need to have meaning. You imbue meaning through quality, where something is manufactured, the weight of the material, how the print is applied and the reliability of the supply chain.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15585839/Et-Al-New-Apology-14.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-05-new_smaller.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "ET AL set out “to distil complexity out of apparel manufacturing,” Ballif details, “and our brief was to do the same thing visually and verbally.” “We always start by asking what is at stake for the end user,” he explains. “Taking the leap to manufacture a clothing line requires risking real capital, so the brand had to function as an extension of the product and instil immediate trust and confidence.” The design system works across software and soft goods alike, with New Apology’s work covering everything from fabric and colour swatches to UI components, software architecture and marketing. “We stripped away all the ego-driven extras and reduced the system down to only the elements of substance. Only the functional survives,” he adds."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586895/Et-Al-New-Apology-07-new.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "New Apology’s designer Stasia Lutova originally drew a version of ET AL’s logomark, an ‘e’ and a ‘t,’ and didn’t think it was worth pursuing. It was sitting among the designs she had rejected when Ballif saw it: “It had an elegant, impossibly simple 90s or early-2000s sensibility; it was all the things you want in a mark: iconic, memorable, familiar and a little bit risky.” The studio constantly returns to photographs and advertisements from that era, but on this project “we didn’t want to lean into nostalgia as a motif,” he explains. “The mark had that timeless quality: simple enough to feel classic.” New Apology also explored two other major directions, one of them a chunkier, extra-wide wordmark paired with ultra-thin elements and a separate symbol, and Kofford chose the ‘e’ and ‘t.’ “We didn’t think he would pick this direction at first,” Ballif reveals."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-08.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-09-new.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "In the geometric version that New Apology developed from Lutova’s drawing, the ‘t’ doubles as a plus sign, and the mark’s tension sits in the contrast between the crossbar of the ‘t’ and the crossbar of the ‘e.’ “Carson had a very expansive vision for what the company could become, and he chose the name ET AL because it means ‘with others,’” Ballif explains. “Turning the ‘t’ into a plus sign baked collaboration right into the symbol. It’s the brand plus everyone else.” The logomark was mastered – refined into its final technical form – by collaborator J. Hunor Vari. “Because that high contrast between the crossbars would disappear at smaller, more physical scales, we worked with him to engineer a variable version of the mark. As it scales down, the contrast reduces and the strokes become more uniform. If you embroider it on a garment at the smallest size, it resolves cleanly into a single, legible width,” Ballif tells us."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586901/Et-Al-New-Apology-10-new.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586915/Et-Al-New-Apology-16.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Even after New Apology had settled on the mark, Kofford resisted the colour it proposed for the identity, yellow. “We really had to push for it,” Ballif recalls. “He came around and now it’s a signature part of the system.” The primary typeface is Swiss foundry Optimo’s workhorse sans serif Rand, designed by François Rappo. “On ET AL, the logomark came first; once we locked that anchor in, Rand had the exact structural range to build the rest of the world around it,” Ballif notes. “At first glance, Rand plays like a very neutral grotesque – until it doesn’t,” he adds. “Its personality lives in how specific letterforms confront the baseline. The lowercase ‘t,’ for instance, tapers and hits the baseline with a sharp, distinct tension instead of overshooting it like a typical curved character. In lighter weights, you almost miss it, so it reveals itself over time.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-12-new.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“Because the engine of the site is a functional configurator that a client might use 1,000 times, we practised real restraint,” Ballif explains. “We limit ourselves to one or two gestures per surface so the interface never gets in the way of the tool.” The site centres on soft-linking buttons, with a text descriptor and a call-to-action icon joined by a liquid-like bridge, and the two separate or join when you hover. “It’s a tactile moment of delight, but it’s grounded in accessibility: using subtle, organic motion rather than a jarring colour inversion to clearly communicate what you’re clicking on,” he adds."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-13-new.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“We’ve always believed that creative success comes from embracing constraints rather than trying to succeed in spite of them,” Ballif tells us. New Apology needed a large library of assets across several shoots on an early-stage start-up budget, so it art-directed the photography in Kyiv with local artists. “The shoot in Ukraine happened because they took the initiative and turned global,” Kofford recalls. “Working with our local production partner in Kyiv unlocked a level of modelling, art direction and editorial talent that we simply couldn’t have accessed anywhere else, especially not in LA, where a comparable production would have cost five to seven times more,” Ballif explains. “Even during incessant air raids and a limping economy, designers and makers in Kyiv have proven an extraordinary resourcefulness,” he continues, describing a way of “turning tight constraints into something expansive.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586904/Et-Al-New-Apology-14-new.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586913/Et-Al-New-Apology-06-new.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Kofford was ET AL’s sole founder and employee when the work began, and the company has since grown to a 12-person team. “Because he trusted us to solve the core problem without death-by-committee, we were able to build an engine strong enough to scale,” Ballif explains. “People assume we’re a big company because everything is so beautifully done,” Kofford concludes. “For our team, it gave us something to rally around. You could finally point at it and say, that’s us.”"
-        }
-      ],
-      "caseStudyText": "ET AL produces apparel for creative people, young clothing brands and small teams, taking on sourcing, sampling, production and delivery, as well as inventory and reorders after launch. Its customers have had to choose between print-on-demand, which is easy but generic, and traditional production, with its high minimums and months spent chasing factories. Provo-based design studio New Apology was brought in to create ET AL’s brand strategy, identity and website, as well as to art-direct all of its photography. “Together, we rallied around the concept of ‘pre-commerce’ and the thesis that ‘taste deserves infrastructure,’” explains New Apology’s founder Lyman Ballif. “Fashion and apparel production are notoriously gatekept industries where access usually requires decades of supply-chain networking. If ET AL is democratising that access, the brand needs to feel just as approachable to a creator in Des Moines, Iowa, as it does to an insider in New York.”\n\nET AL’s founder Carson Kofford has spent 10 years in fashion and brand, hitting “just about every wall there is trying to make ideas real,” and two years of sleeping on a pull-out couch in downtown Los Angeles taught him that “it shouldn’t be as hard as it is.” “I came to them with a pretty big vision,” he tells us of approaching New Apology, and his first ask was “help me make sense of this thing in my head.” The name for the category came later. ET AL first described itself as a ‘brand engine,’ but “it fell a little flat with the people we were talking to,” Kofford explains. “Pre-commerce just naturally explained the space we’re in. And most importantly, it clicked without us really having to explain it.” To a young brand, he puts it like this: “Everyone’s built tools for selling a product. We’re here for the part before that, when it’s still just an idea, a lot of questions and maybe a few bad samples.”\n\n“Because his vision was so expansive, encompassing everything from a multi-path catalogue to a full software ecosystem like ProductOS, much of our strategic work was deciding what the brand wouldn’t be right away,” Ballif notes. “A totalising solution can easily overwhelm a user. Our job was to build a system flexible enough to house future software like ProductOS, while creating a clear, immediate front door for the customer today.” ET AL launched with Supply, its production service, starting with t-shirts and hoodies. “The t-shirt is the ultimate democratising medium. Everyone wears them; they are walking protests, walking advertisements, walking belief systems,” Ballif continues. “If we’re going to make physical goods in today’s economy and environment, they need to have meaning. You imbue meaning through quality, where something is manufactured, the weight of the material, how the print is applied and the reliability of the supply chain.”\n\nET AL set out “to distil complexity out of apparel manufacturing,” Ballif details, “and our brief was to do the same thing visually and verbally.” “We always start by asking what is at stake for the end user,” he explains. “Taking the leap to manufacture a clothing line requires risking real capital, so the brand had to function as an extension of the product and instil immediate trust and confidence.” The design system works across software and soft goods alike, with New Apology’s work covering everything from fabric and colour swatches to UI components, software architecture and marketing. “We stripped away all the ego-driven extras and reduced the system down to only the elements of substance. Only the functional survives,” he adds.\n\nNew Apology’s designer Stasia Lutova originally drew a version of ET AL’s logomark, an ‘e’ and a ‘t,’ and didn’t think it was worth pursuing. It was sitting among the designs she had rejected when Ballif saw it: “It had an elegant, impossibly simple 90s or early-2000s sensibility; it was all the things you want in a mark: iconic, memorable, familiar and a little bit risky.” The studio constantly returns to photographs and advertisements from that era, but on this project “we didn’t want to lean into nostalgia as a motif,” he explains. “The mark had that timeless quality: simple enough to feel classic.” New Apology also explored two other major directions, one of them a chunkier, extra-wide wordmark paired with ultra-thin elements and a separate symbol, and Kofford chose the ‘e’ and ‘t.’ “We didn’t think he would pick this direction at first,” Ballif reveals.\n\nIn the geometric version that New Apology developed from Lutova’s drawing, the ‘t’ doubles as a plus sign, and the mark’s tension sits in the contrast between the crossbar of the ‘t’ and the crossbar of the ‘e.’ “Carson had a very expansive vision for what the company could become, and he chose the name ET AL because it means ‘with others,’” Ballif explains. “Turning the ‘t’ into a plus sign baked collaboration right into the symbol. It’s the brand plus everyone else.” The logomark was mastered – refined into its final technical form – by collaborator J. Hunor Vari. “Because that high contrast between the crossbars would disappear at smaller, more physical scales, we worked with him to engineer a variable version of the mark. As it scales down, the contrast reduces and the strokes become more uniform. If you embroider it on a garment at the smallest size, it resolves cleanly into a single, legible width,” Ballif tells us.\n\nEven after New Apology had settled on the mark, Kofford resisted the colour it proposed for the identity, yellow. “We really had to push for it,” Ballif recalls. “He came around and now it’s a signature part of the system.” The primary typeface is Swiss foundry Optimo’s workhorse sans serif Rand, designed by François Rappo. “On ET AL, the logomark came first; once we locked that anchor in, Rand had the exact structural range to build the rest of the world around it,” Ballif notes. “At first glance, Rand plays like a very neutral grotesque – until it doesn’t,” he adds. “Its personality lives in how specific letterforms confront the baseline. The lowercase ‘t,’ for instance, tapers and hits the baseline with a sharp, distinct tension instead of overshooting it like a typical curved character. In lighter weights, you almost miss it, so it reveals itself over time.”\n\n“Because the engine of the site is a functional configurator that a client might use 1,000 times, we practised real restraint,” Ballif explains. “We limit ourselves to one or two gestures per surface so the interface never gets in the way of the tool.” The site centres on soft-linking buttons, with a text descriptor and a call-to-action icon joined by a liquid-like bridge, and the two separate or join when you hover. “It’s a tactile moment of delight, but it’s grounded in accessibility: using subtle, organic motion rather than a jarring colour inversion to clearly communicate what you’re clicking on,” he adds.\n\n“We’ve always believed that creative success comes from embracing constraints rather than trying to succeed in spite of them,” Ballif tells us. New Apology needed a large library of assets across several shoots on an early-stage start-up budget, so it art-directed the photography in Kyiv with local artists. “The shoot in Ukraine happened because they took the initiative and turned global,” Kofford recalls. “Working with our local production partner in Kyiv unlocked a level of modelling, art direction and editorial talent that we simply couldn’t have accessed anywhere else, especially not in LA, where a comparable production would have cost five to seven times more,” Ballif explains. “Even during incessant air raids and a limping economy, designers and makers in Kyiv have proven an extraordinary resourcefulness,” he continues, describing a way of “turning tight constraints into something expansive.”\n\nKofford was ET AL’s sole founder and employee when the work began, and the company has since grown to a 12-person team. “Because he trusted us to solve the core problem without death-by-committee, we were able to build an engine strong enough to scale,” Ballif explains. “People assume we’re a big company because everything is so beautifully done,” Kofford concludes. “For our team, it gave us something to rally around. You could finally point at it and say, that’s us.”",
-      "caseStudyMedia": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-01-v2.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15585832/Et-Al-New-Apology-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15585835/Et-Al-New-Apology-15.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-04-new_smaller.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15585839/Et-Al-New-Apology-14.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-05-new_smaller.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586895/Et-Al-New-Apology-07-new.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-08.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-09-new.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586901/Et-Al-New-Apology-10-new.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586915/Et-Al-New-Apology-16.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-12-new.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/Et-Al-New-Apology-13-new.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586904/Et-Al-New-Apology-14-new.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-new-apology-branded-et-al-for-creators-without-factory-contact/_2000xAUTO_crop_center-center_85_none/15586913/Et-Al-New-Apology-06-new.webp"
         }
       ]
     }
