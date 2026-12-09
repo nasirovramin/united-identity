@@ -7,6 +7,453 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet",
+      "titleOriginal": "Why U.I.WD. based an archive’s identity on an analogue technical sheet",
+      "textOriginal": "IACAI – the Instituto Arthur Casas de Arquitetura e Inovação – is an open research archive for Brazilian architecture, founded by architect Arthur Casas. His work spans São Paulo, Tokyo, Paris, New York and London. The institute’s website holds a database of construction solutions for architects, engineers and students. São Paulo-based creative studio U.I.WD. was commissioned to create the brand strategy and identity, and led the project end to end – from the creative and art direction to the website, a book, six films, motion, social content and merchandise.\n\n“When Arthur called us to work on the Institute, it was a very personal project,” U.I.WD. Founder & Creative Director Mariana Torres tells us. “We had just designed his studio’s identity. He told us what bothered him: Brazilian construction had become massified, and modern architecture everywhere was starting to look the same. But Brazil has history. The modernism of the 1950s, for example, shaped by post-war immigration, left solutions that people still admire and almost nobody reproduces, in architecture or in civil engineering. IACAI exists to change that. It gives those solutions, for free, to the new generation of Brazilian architects.”",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-01.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596660/IACAI-UIWD-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "IACAI – the Instituto Arthur Casas de Arquitetura e Inovação – is an open research archive for Brazilian architecture, founded by architect Arthur Casas. His work spans São Paulo, Tokyo, Paris, New York and London. The institute’s website holds a database of construction solutions for architects, engineers and students. São Paulo-based creative studio U.I.WD. was commissioned to create the brand strategy and identity, and led the project end to end – from the creative and art direction to the website, a book, six films, motion, social content and merchandise."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596661/IACAI-UIWD-02.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“When Arthur called us to work on the Institute, it was a very personal project,” U.I.WD. Founder & Creative Director Mariana Torres tells us. “We had just designed his studio’s identity. He told us what bothered him: Brazilian construction had become massified, and modern architecture everywhere was starting to look the same. But Brazil has history. The modernism of the 1950s, for example, shaped by post-war immigration, left solutions that people still admire and almost nobody reproduces, in architecture or in civil engineering. IACAI exists to change that. It gives those solutions, for free, to the new generation of Brazilian architects.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596662/IACAI-UIWD-03.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Casas asked U.I.WD. to give the institute an identity of its own. “One of our priorities was to reach a younger audience, especially students and people just starting out in architecture and engineering,” he explains. “We wanted them to see the institute as a place they could turn to when working through a question in class or in practice. Like a design tool.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596663/IACAI-UIWD-04.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“What could architects working today learn from the ways earlier generations in Brazil had approached construction? That question gave the identity work a starting point,” he adds. “The identity needed to work equally well for someone opening one of our books and for a student looking closely at a construction detail online.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596664/IACAI-UIWD-05.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596665/IACAI-UIWD-06.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Arthur wanted the website first. We asked to start with the identity, so the Institute would have its own behaviour and not be an extension of the studio’s,” U.I.WD.’s other Founder & Creative Director, Bruno Tatsumi, tells us. “The idea behind the identity is the analogue technical sheet: tracing paper, architectural plans, rubber stamps,” explains Lead Graphic Designer Júlia Gontier. “The new generation is drawn to this older, manual media.” U.I.WD. turned the technical sheet, or ficha técnica, into a design asset, setting the information on many pieces in one order – author, work, detail, date and the institute’s name."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-07.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596689/IACAI-UIWD-08.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The acronym joins IAC, from Instituto Arthur Casas, to AI, from Arquitetura e Inovação. “The Institute’s full name was too long,” Torres recalls. “During the identity work, we cut it down to IAC. When we presented the identity, Arthur suggested the last two letters: IACAI. The team adopted it on the spot. The full name always sits next to it, staggered so the first letter of each line spells the acronym. The long name is serious and could keep students at a distance. The acronym is short and easy to remember.” The lockup has three versions – the full logo, a secondary logo and an abbreviated wordmark – so it works from a website header to a pencil or a tote bag."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-09.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-10.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "KMR Waldenburg is the institutional typeface of the identity that U.I.WD. designed for Studio Arthur Casas. “When Arthur asked us to do the Institute’s, it had to connect to the studio’s,” Tatsumi details. “So KMR became the bridge. Then, we pushed it in the opposite direction. The studio is quiet: minimal and discreet. The Institute needed a bolder presence to reach younger people. So it got heavier weights and bigger sizes. One typeface, two personalities.” There is no secondary typeface, as the family is large enough to cover the system with its own variations."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596695/IACAI-UIWD-11.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The technical sheet also gave the identity its visible grid. “The grid is the skeleton of that sheet. We kept it visible, in its purest form, because the Institute is about modularity: construction systems made of parts that fit. So the identity works in a modular way, too,” Gontier notes. The palette is warm greys and sand, taken from concrete and paper, with green alongside them, and archive photographs are the system’s imagery. “This is a bureaucratic subject: historic documents and technical drawings,” Gontier tells us. “To keep it from feeling dull, we gave the whole communication an analogue filter. In the studio, we printed and scanned the pieces again and again, to build a texture that feels real.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-12.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596699/IACAI-UIWD-13.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "With the identity approved, U.I.WD. turned to the website and asked people at Studio Arthur Casas where they search for architectural solutions. Most named Divisare, an online atlas of contemporary architecture. “So the tool had to work like that: not look like it, but be as functional and as simple to use,” Tatsumi explains. “That’s why the website is quite clean, serious and a little different from the communication in general.” U.I.WD. took the analogue look out of the website, so it became more technological, though the technical sheet’s order is still a key part of the communication there. The studio designed an interface clear enough for a student to put a construction system into practice."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-14.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-15.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "U.I.WD. then had to work out how to store the historic documents and manage them like a library. After looking at several platforms, the studio found its answer at the Bienal de São Paulo, the international art exhibition held in the city since 1951. The Bienal has its own large historical archive, and the team went in person to understand its digital process, meeting the developers at Páramo, who are credited with the project’s development. Each solution is documented in layers, with files to download, and all of it draws on more than a year of research into archives that include those of the Brazilian architects João Filgueiras Lima (Lelé), Paulo Mendes da Rocha, Rino Levi and Pedro Paulo de Melo Saraiva. “On each solution, the photograph, the drawings and the 3D model sit side by side,” Gontier details. “The photo shows the result. The drawings and the model show how it was built.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-16.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596722/IACAI-UIWD-17.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "An architect or engineer interested in prefabrication can study Casa Gerassi, a house in the database, through its 3D model and technical drawings. “As an architect, I’ll often look at a building and wonder how two pieces were joined or why a window was set back as far as it was,” Casas tells us. “I liked the way U.I.WD. gave the drawings room to breathe. You can take in the whole project, look closely at a detail, then come back to the building and see it differently. That’s the kind of discovery I’d like a young architect to make through the institute.” The website had around 64,000 visitors in less than six months, and the institute aims to grow from 40 documented solutions to more than 200. It plans to keep researching Brazilian architecture, add contemporary projects and extend that work to other Latin American countries."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596907/IACAI-UIWD-22.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-23.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "IACAI has just launched its first book, Ex Futuro: tecnologia aplicada à arquitetura, which brings together 30 projects from the research behind the database in around 200 pages. “The hardest part was not the layout,” Torres reveals. “It was managing the project as a whole, because we ended up doing much more than graphic design.” U.I.WD. led the creative direction, art direction, graphic design, editing and coordination, and the publisher, Editora Monolito, handled editorial coordination. The book uses the same typeface, palette and grid as the rest of the identity, setting drawings, texts and photographs on one modular structure. It follows the technical sheet’s order, too. Captions sit in a section at the end, and the drawings include graphic scales and human-scale references so that projects can be compared. In 2027, the institute plans to present the book at public universities and architecture practices across Brazil."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-20.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596730/IACAI-UIWD-21.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Casas also asked for films that explain the project as a whole, so U.I.WD. made six for the website and social media, each about one of the institute’s main functions, with filmmaker Alexandre Ribeiro of Aestoic working under the studio’s creative direction. “We directed them to make the message as simple as possible, so anyone understands why IACAI exists,” Torres details. The films are interviews, in which a collaborator or supporter talks about what the construction field still lacks, with an art direction built on drawing instruments such as rulers and compasses. U.I.WD. also designed the merchandise – jacket, cap, tote bag, pencil, ID badges and postcards."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-U.I.WD.-24.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Gonçalo Salgado made the motion graphics and the case video. “In the motion pieces, the parts of the identity became the content. The name breaks into its modules and recomposes. The grid appears. Technical drawings come with an IACAI title block, and layers of tracing paper slide over the archive photographs,” Torres notes."
+        }
+      ],
+      "caseStudyText": "IACAI – the Instituto Arthur Casas de Arquitetura e Inovação – is an open research archive for Brazilian architecture, founded by architect Arthur Casas. His work spans São Paulo, Tokyo, Paris, New York and London. The institute’s website holds a database of construction solutions for architects, engineers and students. São Paulo-based creative studio U.I.WD. was commissioned to create the brand strategy and identity, and led the project end to end – from the creative and art direction to the website, a book, six films, motion, social content and merchandise.\n\n“When Arthur called us to work on the Institute, it was a very personal project,” U.I.WD. Founder & Creative Director Mariana Torres tells us. “We had just designed his studio’s identity. He told us what bothered him: Brazilian construction had become massified, and modern architecture everywhere was starting to look the same. But Brazil has history. The modernism of the 1950s, for example, shaped by post-war immigration, left solutions that people still admire and almost nobody reproduces, in architecture or in civil engineering. IACAI exists to change that. It gives those solutions, for free, to the new generation of Brazilian architects.”\n\nCasas asked U.I.WD. to give the institute an identity of its own. “One of our priorities was to reach a younger audience, especially students and people just starting out in architecture and engineering,” he explains. “We wanted them to see the institute as a place they could turn to when working through a question in class or in practice. Like a design tool.”\n\n“What could architects working today learn from the ways earlier generations in Brazil had approached construction? That question gave the identity work a starting point,” he adds. “The identity needed to work equally well for someone opening one of our books and for a student looking closely at a construction detail online.”\n\n“Arthur wanted the website first. We asked to start with the identity, so the Institute would have its own behaviour and not be an extension of the studio’s,” U.I.WD.’s other Founder & Creative Director, Bruno Tatsumi, tells us. “The idea behind the identity is the analogue technical sheet: tracing paper, architectural plans, rubber stamps,” explains Lead Graphic Designer Júlia Gontier. “The new generation is drawn to this older, manual media.” U.I.WD. turned the technical sheet, or ficha técnica, into a design asset, setting the information on many pieces in one order – author, work, detail, date and the institute’s name.\n\nThe acronym joins IAC, from Instituto Arthur Casas, to AI, from Arquitetura e Inovação. “The Institute’s full name was too long,” Torres recalls. “During the identity work, we cut it down to IAC. When we presented the identity, Arthur suggested the last two letters: IACAI. The team adopted it on the spot. The full name always sits next to it, staggered so the first letter of each line spells the acronym. The long name is serious and could keep students at a distance. The acronym is short and easy to remember.” The lockup has three versions – the full logo, a secondary logo and an abbreviated wordmark – so it works from a website header to a pencil or a tote bag.\n\nKMR Waldenburg is the institutional typeface of the identity that U.I.WD. designed for Studio Arthur Casas. “When Arthur asked us to do the Institute’s, it had to connect to the studio’s,” Tatsumi details. “So KMR became the bridge. Then, we pushed it in the opposite direction. The studio is quiet: minimal and discreet. The Institute needed a bolder presence to reach younger people. So it got heavier weights and bigger sizes. One typeface, two personalities.” There is no secondary typeface, as the family is large enough to cover the system with its own variations.\n\nThe technical sheet also gave the identity its visible grid. “The grid is the skeleton of that sheet. We kept it visible, in its purest form, because the Institute is about modularity: construction systems made of parts that fit. So the identity works in a modular way, too,” Gontier notes. The palette is warm greys and sand, taken from concrete and paper, with green alongside them, and archive photographs are the system’s imagery. “This is a bureaucratic subject: historic documents and technical drawings,” Gontier tells us. “To keep it from feeling dull, we gave the whole communication an analogue filter. In the studio, we printed and scanned the pieces again and again, to build a texture that feels real.”\n\nWith the identity approved, U.I.WD. turned to the website and asked people at Studio Arthur Casas where they search for architectural solutions. Most named Divisare, an online atlas of contemporary architecture. “So the tool had to work like that: not look like it, but be as functional and as simple to use,” Tatsumi explains. “That’s why the website is quite clean, serious and a little different from the communication in general.” U.I.WD. took the analogue look out of the website, so it became more technological, though the technical sheet’s order is still a key part of the communication there. The studio designed an interface clear enough for a student to put a construction system into practice.\n\nU.I.WD. then had to work out how to store the historic documents and manage them like a library. After looking at several platforms, the studio found its answer at the Bienal de São Paulo, the international art exhibition held in the city since 1951. The Bienal has its own large historical archive, and the team went in person to understand its digital process, meeting the developers at Páramo, who are credited with the project’s development. Each solution is documented in layers, with files to download, and all of it draws on more than a year of research into archives that include those of the Brazilian architects João Filgueiras Lima (Lelé), Paulo Mendes da Rocha, Rino Levi and Pedro Paulo de Melo Saraiva. “On each solution, the photograph, the drawings and the 3D model sit side by side,” Gontier details. “The photo shows the result. The drawings and the model show how it was built.”\n\nAn architect or engineer interested in prefabrication can study Casa Gerassi, a house in the database, through its 3D model and technical drawings. “As an architect, I’ll often look at a building and wonder how two pieces were joined or why a window was set back as far as it was,” Casas tells us. “I liked the way U.I.WD. gave the drawings room to breathe. You can take in the whole project, look closely at a detail, then come back to the building and see it differently. That’s the kind of discovery I’d like a young architect to make through the institute.” The website had around 64,000 visitors in less than six months, and the institute aims to grow from 40 documented solutions to more than 200. It plans to keep researching Brazilian architecture, add contemporary projects and extend that work to other Latin American countries.\n\nIACAI has just launched its first book, Ex Futuro: tecnologia aplicada à arquitetura, which brings together 30 projects from the research behind the database in around 200 pages. “The hardest part was not the layout,” Torres reveals. “It was managing the project as a whole, because we ended up doing much more than graphic design.” U.I.WD. led the creative direction, art direction, graphic design, editing and coordination, and the publisher, Editora Monolito, handled editorial coordination. The book uses the same typeface, palette and grid as the rest of the identity, setting drawings, texts and photographs on one modular structure. It follows the technical sheet’s order, too. Captions sit in a section at the end, and the drawings include graphic scales and human-scale references so that projects can be compared. In 2027, the institute plans to present the book at public universities and architecture practices across Brazil.\n\nCasas also asked for films that explain the project as a whole, so U.I.WD. made six for the website and social media, each about one of the institute’s main functions, with filmmaker Alexandre Ribeiro of Aestoic working under the studio’s creative direction. “We directed them to make the message as simple as possible, so anyone understands why IACAI exists,” Torres details. The films are interviews, in which a collaborator or supporter talks about what the construction field still lacks, with an art direction built on drawing instruments such as rulers and compasses. U.I.WD. also designed the merchandise – jacket, cap, tote bag, pencil, ID badges and postcards.\n\nGonçalo Salgado made the motion graphics and the case video. “In the motion pieces, the parts of the identity became the content. The name breaks into its modules and recomposes. The grid appears. Technical drawings come with an IACAI title block, and layers of tracing paper slide over the archive photographs,” Torres notes.",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596660/IACAI-UIWD-01.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596661/IACAI-UIWD-02.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596662/IACAI-UIWD-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596663/IACAI-UIWD-04.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596664/IACAI-UIWD-05.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596665/IACAI-UIWD-06.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-07.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596689/IACAI-UIWD-08.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-09.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-10.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596695/IACAI-UIWD-11.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-12.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596699/IACAI-UIWD-13.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-14.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-15.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-16.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596722/IACAI-UIWD-17.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596907/IACAI-UIWD-22.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-23.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-UIWD-20.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/_2000xAUTO_crop_center-center_85_none/15596730/IACAI-UIWD-21.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet/IACAI-U.I.WD.-24.mp4"
+        }
+      ]
+    },
+    {
+      "canonicalUrl": "https://the-brandidentity.com/project/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios",
+      "titleOriginal": "How BonTemps branded Exe, a support team for other architecture studios",
+      "textOriginal": "For Exe , architecture is a collaborative endeavour. The Madrid-based practice works alongside architecture offices, engineering firms and multidisciplinary practices, contributing to their projects as a support team. Creative agency BonTemps© developed its identity, including motion and website design, to bring Exe’s varied work together and give its role a clearer presence.\n\n“Curiosity drives us. When something interests us, we dive straight in,” explains Exe’s Co-founder & Partner Silvia Muñoz Torija. “Over time, we’d accumulated this whole cloud of things: editorial content, projects, symposiums, ongoing research, NDAs preventing us from showing our work – a lot of material, very little structure. So we didn’t give BonTemps a brief in the conventional sense. We asked them to find a way to organise all of this without forcing us into something we really didn’t want.”",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15593611.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-02.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "For Exe , architecture is a collaborative endeavour. The Madrid-based practice works alongside architecture offices, engineering firms and multidisciplinary practices, contributing to their projects as a support team. Creative agency BonTemps© developed its identity, including motion and website design, to bring Exe’s varied work together and give its role a clearer presence."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593609/Exe-BonTemps-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Curiosity drives us. When something interests us, we dive straight in,” explains Exe’s Co-founder & Partner Silvia Muñoz Torija. “Over time, we’d accumulated this whole cloud of things: editorial content, projects, symposiums, ongoing research, NDAs preventing us from showing our work – a lot of material, very little structure. So we didn’t give BonTemps a brief in the conventional sense. We asked them to find a way to organise all of this without forcing us into something we really didn’t want.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593614/Exe-BonTemps-05.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593613/Exe-BonTemps-04.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Much of Exe’s work happens within other architecture studios’ projects. We wanted people to understand the thinking and expertise they contribute to those collaborations,” notes BonTemps’ Co-founder & Strategy Director John Vallance. “They enjoy being that specialist partner. We felt that needed to be understood immediately when somebody encountered them.” The agency’s positioning work produced the line ‘Architectural Project Enhancer,’ which appears prominently in the identity, particularly on the website. “We tried different combinations of words, and this one had the clarity, confidence and rhythm we were looking for,” he explains. “It could accommodate the range of what they contribute, from storytelling and design to technical expertise.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593612/Exe-BonTemps-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593615/Exe-BonTemps-06.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“One of the things that interested us most about Exe was their understanding of architecture as a collective process,” BonTemps’ Co-founder & Design Director Albert Mestres tells us. “Their work begins long before a building takes shape, through research, observation, technical studies and the exchange of knowledge between different disciplines.” Instead of the visual language usually associated with architecture studios, BonTemps started from individual dots, each one a fragment of information. “Each dot could represent a discipline, a piece of research, an observation or a contribution from someone involved in the process. On their own, these elements might seem unrelated, but when connected, they begin to form something more meaningful,” he details. From there, the dots became a constellation. “We liked the thought of a visual system built around relationships rather than isolated elements, where the connections become as important as the points themselves,” he adds. “By arranging these dots into the shape of an ‘X,’ we were able to bring that concept back to the studio’s name in a very simple way.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593616/Exe-BonTemps-07.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593617/Exe-BonTemps-08.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Through motion, the visual identity becomes a choreography of points, lines and connections. Mestres finds something interesting in “a mark that can be understood not only through its final form, but through the process of becoming that form.” BonTemps developed the sequences from its favourite still design explorations through detailed storyboards, treating each frame as its own composition. “‘Connecting the dots’ became the guiding principle for the motion,” Vallance explains. “The new website brings together research, inspiration, design and technical knowledge, and we wanted the animation to create an ‘aha’ moment as the relationships between those elements became clear.” In the logo animation, the dots emerge from the mark as drawn lines reveal the overall structure. In a radial animation, they expand from the centre into a network, with project names glitching into view. That animation echoes the way dots connect content on the website. The lines drawing into place, the grids and the precision of the movement refer to architectural plans and technical drawings, and shades of grey give the motion a subtlety, particularly in the finer lines. “There is a suggestion of the paper an architect might work on, even though the animation itself is digital,” Vallance details."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-09.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-10.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“From the beginning, we were interested in approaching Exe’s identity almost as an architectural publication,” Mestres notes. BonTemps looked at architectural journals, academic papers, essays and technical documents, and at how they use typography to establish hierarchy, relationships and different levels of reading. The studio approached the website’s layouts as a series of editorial compositions. “We wanted the website to feel closer to an editorial environment than a conventional architecture portfolio, somewhere you could explore projects, but also spend time reading and understanding the ideas behind them,” he explains."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-11.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-12.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Titles and statements are set in Maxitype’s serif Rhymes, which brought “the more literary and academic character we were looking for.” Selecta, also from Maxitype, has a clarity and precision at smaller sizes, and BonTemps uses it for annotations, references and smaller fragments of information, again taking its cue from the notations in architectural drawings and technical studies. “One of the combinations we particularly enjoyed was introducing small pieces of Selecta within larger compositions set in Rhymes,” Mestres details. “These interruptions create different levels of information within the same sentence, almost like annotations within a text. I think the combination works because it reflects two sides of Exe’s practice that are equally important: the intellectual and the technical.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-13.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Exe’s existing body of academic writing and published articles became the foundation for the website’s Editorial section. “The word we kept coming back to was ‘seamless,’” Vallance notes. “We didn’t want the website to impose a hierarchy of value on its content. Projects, articles and references could sit alongside one another, each offering a different way to understand the practice. Visitors could move between something the team had designed, something they had written and something that had inspired them, following the connections between their interests and their work.” Storytelling was common ground between the two teams, and Exe wanted BonTemps to bring that interest to the way the practice presented itself. The agency developed Exe’s tone of voice and wrote the practice’s bio and core English copy for the website, drawing on the English and Spanish-speaking perspectives within BonTemps. Exe handled the creative direction for its team photography, bringing its own ideas, including 3D portraits, to a portrait grid already built into the website design. “For a practice so centred on collaboration, it felt important to give the people a strong presence,” Vallance tells us."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-14.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593624/Exe-BonTemps-15.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Being on the other side felt strange. We’re usually the ones asking the questions. This time, we wanted to trust them and let go,” Muñoz Torija recalls. “BonTemps gave us room to move. Not an identity frozen in time, but a vector we can keep exploring from.” Beyond the website, Exe uses the identity across its social media, portfolio and all its internal and external documents. It is marking its fifth anniversary and working on its first printed publication, an atlas of its work. “Our first physical archive, a backup of our digital one,” she notes. “We can shift the focus depending on who we’re talking to, whether it’s editorial work, projects or research, without losing sight of the bigger picture,” she adds. “Each part can stand on its own, but they all belong to the same thing.”"
+        }
+      ],
+      "caseStudyText": "For Exe , architecture is a collaborative endeavour. The Madrid-based practice works alongside architecture offices, engineering firms and multidisciplinary practices, contributing to their projects as a support team. Creative agency BonTemps© developed its identity, including motion and website design, to bring Exe’s varied work together and give its role a clearer presence.\n\n“Curiosity drives us. When something interests us, we dive straight in,” explains Exe’s Co-founder & Partner Silvia Muñoz Torija. “Over time, we’d accumulated this whole cloud of things: editorial content, projects, symposiums, ongoing research, NDAs preventing us from showing our work – a lot of material, very little structure. So we didn’t give BonTemps a brief in the conventional sense. We asked them to find a way to organise all of this without forcing us into something we really didn’t want.”\n\n“Much of Exe’s work happens within other architecture studios’ projects. We wanted people to understand the thinking and expertise they contribute to those collaborations,” notes BonTemps’ Co-founder & Strategy Director John Vallance. “They enjoy being that specialist partner. We felt that needed to be understood immediately when somebody encountered them.” The agency’s positioning work produced the line ‘Architectural Project Enhancer,’ which appears prominently in the identity, particularly on the website. “We tried different combinations of words, and this one had the clarity, confidence and rhythm we were looking for,” he explains. “It could accommodate the range of what they contribute, from storytelling and design to technical expertise.”\n\n“One of the things that interested us most about Exe was their understanding of architecture as a collective process,” BonTemps’ Co-founder & Design Director Albert Mestres tells us. “Their work begins long before a building takes shape, through research, observation, technical studies and the exchange of knowledge between different disciplines.” Instead of the visual language usually associated with architecture studios, BonTemps started from individual dots, each one a fragment of information. “Each dot could represent a discipline, a piece of research, an observation or a contribution from someone involved in the process. On their own, these elements might seem unrelated, but when connected, they begin to form something more meaningful,” he details. From there, the dots became a constellation. “We liked the thought of a visual system built around relationships rather than isolated elements, where the connections become as important as the points themselves,” he adds. “By arranging these dots into the shape of an ‘X,’ we were able to bring that concept back to the studio’s name in a very simple way.”\n\nThrough motion, the visual identity becomes a choreography of points, lines and connections. Mestres finds something interesting in “a mark that can be understood not only through its final form, but through the process of becoming that form.” BonTemps developed the sequences from its favourite still design explorations through detailed storyboards, treating each frame as its own composition. “‘Connecting the dots’ became the guiding principle for the motion,” Vallance explains. “The new website brings together research, inspiration, design and technical knowledge, and we wanted the animation to create an ‘aha’ moment as the relationships between those elements became clear.” In the logo animation, the dots emerge from the mark as drawn lines reveal the overall structure. In a radial animation, they expand from the centre into a network, with project names glitching into view. That animation echoes the way dots connect content on the website. The lines drawing into place, the grids and the precision of the movement refer to architectural plans and technical drawings, and shades of grey give the motion a subtlety, particularly in the finer lines. “There is a suggestion of the paper an architect might work on, even though the animation itself is digital,” Vallance details.\n\n“From the beginning, we were interested in approaching Exe’s identity almost as an architectural publication,” Mestres notes. BonTemps looked at architectural journals, academic papers, essays and technical documents, and at how they use typography to establish hierarchy, relationships and different levels of reading. The studio approached the website’s layouts as a series of editorial compositions. “We wanted the website to feel closer to an editorial environment than a conventional architecture portfolio, somewhere you could explore projects, but also spend time reading and understanding the ideas behind them,” he explains.\n\nTitles and statements are set in Maxitype’s serif Rhymes, which brought “the more literary and academic character we were looking for.” Selecta, also from Maxitype, has a clarity and precision at smaller sizes, and BonTemps uses it for annotations, references and smaller fragments of information, again taking its cue from the notations in architectural drawings and technical studies. “One of the combinations we particularly enjoyed was introducing small pieces of Selecta within larger compositions set in Rhymes,” Mestres details. “These interruptions create different levels of information within the same sentence, almost like annotations within a text. I think the combination works because it reflects two sides of Exe’s practice that are equally important: the intellectual and the technical.”\n\nExe’s existing body of academic writing and published articles became the foundation for the website’s Editorial section. “The word we kept coming back to was ‘seamless,’” Vallance notes. “We didn’t want the website to impose a hierarchy of value on its content. Projects, articles and references could sit alongside one another, each offering a different way to understand the practice. Visitors could move between something the team had designed, something they had written and something that had inspired them, following the connections between their interests and their work.” Storytelling was common ground between the two teams, and Exe wanted BonTemps to bring that interest to the way the practice presented itself. The agency developed Exe’s tone of voice and wrote the practice’s bio and core English copy for the website, drawing on the English and Spanish-speaking perspectives within BonTemps. Exe handled the creative direction for its team photography, bringing its own ideas, including 3D portraits, to a portrait grid already built into the website design. “For a practice so centred on collaboration, it felt important to give the people a strong presence,” Vallance tells us.\n\n“Being on the other side felt strange. We’re usually the ones asking the questions. This time, we wanted to trust them and let go,” Muñoz Torija recalls. “BonTemps gave us room to move. Not an identity frozen in time, but a vector we can keep exploring from.” Beyond the website, Exe uses the identity across its social media, portfolio and all its internal and external documents. It is marking its fifth anniversary and working on its first printed publication, an atlas of its work. “Our first physical archive, a backup of our digital one,” she notes. “We can shift the focus depending on who we’re talking to, whether it’s editorial work, projects or research, without losing sight of the bigger picture,” she adds. “Each part can stand on its own, but they all belong to the same thing.”",
+      "caseStudyMedia": [
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-02.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593609/Exe-BonTemps-01.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593614/Exe-BonTemps-05.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593613/Exe-BonTemps-04.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593612/Exe-BonTemps-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593615/Exe-BonTemps-06.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593616/Exe-BonTemps-07.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593617/Exe-BonTemps-08.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-09.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-10.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-11.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-12.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-13.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/Exe-BonTemps-14.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-bontemps-branded-exe-a-support-team-for-other-architecture-studios/_2000xAUTO_crop_center-center_85_none/15593624/Exe-BonTemps-15.webp"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/why-spotify-looked-to-topographic-maps-for-the-wrapped-2026-identity",
       "titleOriginal": "Why Spotify looked to topographic maps for the Wrapped 2026 identity",
       "textOriginal": "The identity for Spotify Wrapped 2026 is the result of a close creative collaboration. Spotify’s Brand Design team developed the visual identity, and Vucko , Spotify’s long-standing motion design partner on Wrapped, brought it to life through motion. The story behind it is as much about the process as the finished work – the unexpected discoveries along the way and the people who made them.\n\n“One of the things that makes Wrapped such an interesting creative challenge is that people have an emotional relationship with it before they’ve even seen it,” Spotify’s Global Head of Brand Design Rasmus Wängelin tells us. “Every year, we challenge ourselves to create an entirely new expression.” For him, consistency “doesn’t necessarily mean looking or moving the same,” but maintaining a creative spirit. “I’ve been working on Wrapped for a decade, and there’s still something incredibly exciting about starting with a blank canvas every year,” he adds. “I love that we’ve created a space within Spotify where we can be creatively adventurous, follow our curiosity and surprise not only our audience, but ourselves.”",
@@ -4241,263 +4688,6 @@ const snapshot={
         {
           "type": "image",
           "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586192/HelloAsso-Bruno-11.webp"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/how-studio-bright-green-rebranded-heritage-architecture-to-levrant",
-      "titleOriginal": "Studio Bright Green’s quietly confident identity for Levrant",
-      "textOriginal": "London-based Studio Bright Green has created the identity for Levrant , a UK practice that works on historic buildings across architecture, heritage consultancy and townscape. Research with the practice’s team and its clients led to a name change and a visual language built around quiet confidence. That confidence runs through everything, from the typography and colour to the photography and the materials the team works with every day.\n\nThe practice grew largely through reputation, word of mouth and long-standing relationships. Over time, it built a broad range of expertise, but many clients knew it for only a narrow part of its work. “I’ve never been particularly good at telling people what we’ve achieved,” admits Principal Architect Stephen Levrant. Susanna, his wife and the practice’s Financial Director, engaged Studio Bright Green and steered the process. “I did need some convincing at the beginning,” Stephen notes, but he realised that change was necessary if the practice was to win larger projects, attract the right people and earn greater recognition for the team’s work. “I want the practice to continue well beyond me and Susanna, so the rebranding brief evolved to encompass all these points.”",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/Levrant-Studio-Bright-Green-01.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514471/Levrant-Studio-Bright-Green-01.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "London-based Studio Bright Green has created the identity for Levrant , a UK practice that works on historic buildings across architecture, heritage consultancy and townscape. Research with the practice’s team and its clients led to a name change and a visual language built around quiet confidence. That confidence runs through everything, from the typography and colour to the photography and the materials the team works with every day."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514534/Levrant-Studio-Bright-Green-02.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The practice grew largely through reputation, word of mouth and long-standing relationships. Over time, it built a broad range of expertise, but many clients knew it for only a narrow part of its work. “I’ve never been particularly good at telling people what we’ve achieved,” admits Principal Architect Stephen Levrant. Susanna, his wife and the practice’s Financial Director, engaged Studio Bright Green and steered the process. “I did need some convincing at the beginning,” Stephen notes, but he realised that change was necessary if the practice was to win larger projects, attract the right people and earn greater recognition for the team’s work. “I want the practice to continue well beyond me and Susanna, so the rebranding brief evolved to encompass all these points.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514538/Levrant-Studio-Bright-Green-04.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514536/Levrant-Studio-Bright-Green-03.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Studio Bright Green began with an interactive workshop that explored the practice from the inside with its whole team, while client interviews and surveys brought an outside perspective. “We wanted the team to feel heard and involved in shaping the new identity, so they would understand it, take ownership of it and become advocates for the brand,” explains Creative Director Deborah Green. “It was almost therapeutic at times,” Stephen remembers. “People felt they had genuinely contributed rather than simply being presented with a new identity at the end.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/Levrant-Studio-Bright-Green-15-v2.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Formerly known as Stephen Levrant Heritage Architecture and later Heritage Architecture, the practice had long been called Levrant colloquially. “The research confirmed that the existing name no longer reflected the breadth of the practice’s work,” Deborah notes. “‘Heritage Architecture’ described only part of what the practice does.” Changing the name was “probably one of the decisions we were most nervous about,” Stephen reveals. There was concern, among some of the team too, that people might no longer recognise the practice or immediately understand what it does. Studio Bright Green challenged the practice on it, and the studio’s view, he recalls, was that “Levrant was the distinctive part of our name, and we should have the confidence to let it stand on its own.” “It took a little getting used to, but I think simplifying the name to Levrant was the right decision,” he adds. “Rather than the name having to explain what we do, our work and reputation can give it meaning.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/Levrant-Studio-Bright-Green-07-v2.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“We recognised the familiar visual language of heritage, but we didn’t want to define the identity by following those conventions or by deliberately rejecting them,” Deborah tells us. “Being different for the sake of being different would have been just as superficial. Our research, workshops, surveys and client conversations gave us a far more specific starting point: Levrant itself. We came to understand the practice, its values, its approach to its work and its ambitions. That meant the visual decisions could come from the practice, rather than from an idea of what a heritage architecture practice should or shouldn’t look like.”"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“Levrant’s approach to historic buildings isn’t about preserving everything unchanged,” Deborah continues. “Its work calls for judgement: understanding what has value, what can change and how the two can coexist. The new identity is built on the same principle: informed by heritage and expressed with a modern sensibility.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514545/Levrant-Studio-Bright-Green-10.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The logotype is a bespoke version of an existing typeface, its proportions and rhythm set by a geometric system that extends and subtly amplifies the character already present in that typeface. The studio then made small adjustments by eye until the mark felt composed and deliberate. The typography around the logotype is set in Klim Type Foundry’s Söhne. “Its clear, legible forms work comfortably across different applications without competing with the content, while subtle details add warmth and a touch of humanist personality,” Deborah notes. “Quiet confidence is at the heart of the Levrant identity. The typeface is assured without being loud, and distinctive without needing to announce itself. Its roots lie in the early Swiss and German grotesques, so it carries a sense of history without looking nostalgic.”"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The palette draws on the materials Levrant works with: brick, terracotta and stone. Its two colours are Stone, the principal background colour, and Venetian Red, used sparingly to highlight key details. “This considered balance gives the palette its quiet confidence, with neither colour competing for attention,” Deborah says. Stone is “a neutral setting that lets the work and content take precedence,” while Venetian Red extends across larger areas where greater impact and immediate recognition are needed, as on the website’s About page, business cards and tote bags, bringing “richness and depth to the composition.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514546/Levrant-Studio-Bright-Green-11.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“Photography was a significant part of the art direction,” Deborah explains. “We wanted to move away from simply documenting buildings and instead adopt a quieter, more observant way of looking at architecture, revealing the character of each building through form, proportion, material, light and the traces of time.” Compositions are framed by architectural lines and negative space, while natural light, shadow and small details bring out material, craft and age. “The consistency comes from a way of looking,” she adds, “seeing what is already there and allowing the individual character of each building to come through.”"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Studio Bright Green also developed a flexible design system that keeps Levrant recognisable across every application while allowing the brand to evolve. It defines how brand elements such as the logo, colour and typography relate to each other across different layouts, with art direction guiding how they are applied. On the website, thumbnails in the Journal are tinted in Stone until colour appears on hover, and in the sections for the three service areas – Architecture and Surveying, Heritage Consultancy and Townscape Consultancy – large, lightweight numerals contrast with smaller typography. “The design system and art direction give these treatments a shared character,” Deborah notes, “allowing different types of content to sit comfortably together.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/Levrant-Studio-Bright-Green-16-v2.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“Everything we produce is our shop window,” Stephen tells us. The identity is used on almost all of the practice’s communications, from the website to reports, proposals and presentations. Studio Bright Green designed simple, flexible templates, with the typography, styles and structure already in place, and trained the whole team to use them, so that someone who isn’t a designer can produce a report or presentation that still feels recognisably Levrant. “The identity isn’t something that sits with an outside designer and only appears on special occasions. It has become part of our everyday working practice,” he adds."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514548/Levrant-Studio-Bright-Green-14.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Stephen describes the response from the team and clients as extremely positive. “For me, the part that stood out most is that the practice is beginning to receive the greater recognition I felt it deserved,” he reflects. He wanted the name to be associated with the practice as an entity, and not only with him. Since the rebrand, the practice has secured several substantial commissions, including one of the most significant in its history, and has taken on new staff. “I couldn’t attribute this success solely to the new identity – ultimately that comes down to the quality and experience of the practice – but I do think we now present that quality much more clearly, and the new identity has undoubtedly proved its worth already.”"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“The identity honours where Levrant comes from while revealing the practice it is today: a team committed to helping historic buildings evolve through informed, considered intervention,” Deborah concludes."
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Studio Bright Green"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Studio Bright Green"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Söhne by Klim Type Foundry"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/city-sunscapes/_2000xAUTO_crop_center-center_85_none/9483480/City-Sunscapes-1.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/city-sunscapes/_2000xAUTO_crop_center-center_85_none/9483482/City-Sunscapes-3.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h3",
-          "text": "City Sunscapes"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/spray-paint-textures-collection/_2000xAUTO_crop_center-center_85_none/5039367/Spray-Paint-Textures-Collection-1.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/spray-paint-textures-collection/_2000xAUTO_crop_center-center_85_none/5039368/Spray-Paint-Textures-Collection-2.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h3",
-          "text": "Spray Paint Textures Collection"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/people-places-no-1/_2000xAUTO_crop_center-center_85_none/5275048/People-Places-No.-1-1.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/people-places-no-1/_2000xAUTO_crop_center-center_85_none/5275051/People-Places-No.-1-2.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h3",
-          "text": "People & Places No. 1"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/moving-stills-phone-wallpapers/_2000xAUTO_crop_center-center_85_none/5043237/MovingStills-Cover.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/moving-stills-phone-wallpapers/_2000xAUTO_crop_center-center_85_none/5043238/MovingStills-Horizontal-1.webp"
-        }
-      ],
-      "caseStudyText": "London-based Studio Bright Green has created the identity for Levrant , a UK practice that works on historic buildings across architecture, heritage consultancy and townscape. Research with the practice’s team and its clients led to a name change and a visual language built around quiet confidence. That confidence runs through everything, from the typography and colour to the photography and the materials the team works with every day.\n\nThe practice grew largely through reputation, word of mouth and long-standing relationships. Over time, it built a broad range of expertise, but many clients knew it for only a narrow part of its work. “I’ve never been particularly good at telling people what we’ve achieved,” admits Principal Architect Stephen Levrant. Susanna, his wife and the practice’s Financial Director, engaged Studio Bright Green and steered the process. “I did need some convincing at the beginning,” Stephen notes, but he realised that change was necessary if the practice was to win larger projects, attract the right people and earn greater recognition for the team’s work. “I want the practice to continue well beyond me and Susanna, so the rebranding brief evolved to encompass all these points.”\n\nStudio Bright Green began with an interactive workshop that explored the practice from the inside with its whole team, while client interviews and surveys brought an outside perspective. “We wanted the team to feel heard and involved in shaping the new identity, so they would understand it, take ownership of it and become advocates for the brand,” explains Creative Director Deborah Green. “It was almost therapeutic at times,” Stephen remembers. “People felt they had genuinely contributed rather than simply being presented with a new identity at the end.”\n\nFormerly known as Stephen Levrant Heritage Architecture and later Heritage Architecture, the practice had long been called Levrant colloquially. “The research confirmed that the existing name no longer reflected the breadth of the practice’s work,” Deborah notes. “‘Heritage Architecture’ described only part of what the practice does.” Changing the name was “probably one of the decisions we were most nervous about,” Stephen reveals. There was concern, among some of the team too, that people might no longer recognise the practice or immediately understand what it does. Studio Bright Green challenged the practice on it, and the studio’s view, he recalls, was that “Levrant was the distinctive part of our name, and we should have the confidence to let it stand on its own.” “It took a little getting used to, but I think simplifying the name to Levrant was the right decision,” he adds. “Rather than the name having to explain what we do, our work and reputation can give it meaning.”\n\n“We recognised the familiar visual language of heritage, but we didn’t want to define the identity by following those conventions or by deliberately rejecting them,” Deborah tells us. “Being different for the sake of being different would have been just as superficial. Our research, workshops, surveys and client conversations gave us a far more specific starting point: Levrant itself. We came to understand the practice, its values, its approach to its work and its ambitions. That meant the visual decisions could come from the practice, rather than from an idea of what a heritage architecture practice should or shouldn’t look like.”\n\n“Levrant’s approach to historic buildings isn’t about preserving everything unchanged,” Deborah continues. “Its work calls for judgement: understanding what has value, what can change and how the two can coexist. The new identity is built on the same principle: informed by heritage and expressed with a modern sensibility.”\n\nThe logotype is a bespoke version of an existing typeface, its proportions and rhythm set by a geometric system that extends and subtly amplifies the character already present in that typeface. The studio then made small adjustments by eye until the mark felt composed and deliberate. The typography around the logotype is set in Klim Type Foundry’s Söhne. “Its clear, legible forms work comfortably across different applications without competing with the content, while subtle details add warmth and a touch of humanist personality,” Deborah notes. “Quiet confidence is at the heart of the Levrant identity. The typeface is assured without being loud, and distinctive without needing to announce itself. Its roots lie in the early Swiss and German grotesques, so it carries a sense of history without looking nostalgic.”\n\nThe palette draws on the materials Levrant works with: brick, terracotta and stone. Its two colours are Stone, the principal background colour, and Venetian Red, used sparingly to highlight key details. “This considered balance gives the palette its quiet confidence, with neither colour competing for attention,” Deborah says. Stone is “a neutral setting that lets the work and content take precedence,” while Venetian Red extends across larger areas where greater impact and immediate recognition are needed, as on the website’s About page, business cards and tote bags, bringing “richness and depth to the composition.”\n\n“Photography was a significant part of the art direction,” Deborah explains. “We wanted to move away from simply documenting buildings and instead adopt a quieter, more observant way of looking at architecture, revealing the character of each building through form, proportion, material, light and the traces of time.” Compositions are framed by architectural lines and negative space, while natural light, shadow and small details bring out material, craft and age. “The consistency comes from a way of looking,” she adds, “seeing what is already there and allowing the individual character of each building to come through.”\n\nStudio Bright Green also developed a flexible design system that keeps Levrant recognisable across every application while allowing the brand to evolve. It defines how brand elements such as the logo, colour and typography relate to each other across different layouts, with art direction guiding how they are applied. On the website, thumbnails in the Journal are tinted in Stone until colour appears on hover, and in the sections for the three service areas – Architecture and Surveying, Heritage Consultancy and Townscape Consultancy – large, lightweight numerals contrast with smaller typography. “The design system and art direction give these treatments a shared character,” Deborah notes, “allowing different types of content to sit comfortably together.”\n\n“Everything we produce is our shop window,” Stephen tells us. The identity is used on almost all of the practice’s communications, from the website to reports, proposals and presentations. Studio Bright Green designed simple, flexible templates, with the typography, styles and structure already in place, and trained the whole team to use them, so that someone who isn’t a designer can produce a report or presentation that still feels recognisably Levrant. “The identity isn’t something that sits with an outside designer and only appears on special occasions. It has become part of our everyday working practice,” he adds.\n\nStephen describes the response from the team and clients as extremely positive. “For me, the part that stood out most is that the practice is beginning to receive the greater recognition I felt it deserved,” he reflects. He wanted the name to be associated with the practice as an entity, and not only with him. Since the rebrand, the practice has secured several substantial commissions, including one of the most significant in its history, and has taken on new staff. “I couldn’t attribute this success solely to the new identity – ultimately that comes down to the quality and experience of the practice – but I do think we now present that quality much more clearly, and the new identity has undoubtedly proved its worth already.”\n\n“The identity honours where Levrant comes from while revealing the practice it is today: a team committed to helping historic buildings evolve through informed, considered intervention,” Deborah concludes.\n\nStudio Bright Green\n\nStudio Bright Green\n\nSöhne by Klim Type Foundry\n\nCity Sunscapes\n\nSpray Paint Textures Collection\n\nPeople & Places No. 1",
-      "caseStudyMedia": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514471/Levrant-Studio-Bright-Green-01.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514534/Levrant-Studio-Bright-Green-02.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514538/Levrant-Studio-Bright-Green-04.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514536/Levrant-Studio-Bright-Green-03.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/Levrant-Studio-Bright-Green-15-v2.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/Levrant-Studio-Bright-Green-07-v2.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514545/Levrant-Studio-Bright-Green-10.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514546/Levrant-Studio-Bright-Green-11.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/Levrant-Studio-Bright-Green-16-v2.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-studio-bright-green-rebranded-heritage-architecture-to-levrant/_2000xAUTO_crop_center-center_85_none/15514548/Levrant-Studio-Bright-Green-14.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/city-sunscapes/_2000xAUTO_crop_center-center_85_none/9483480/City-Sunscapes-1.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/city-sunscapes/_2000xAUTO_crop_center-center_85_none/9483482/City-Sunscapes-3.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/spray-paint-textures-collection/_2000xAUTO_crop_center-center_85_none/5039367/Spray-Paint-Textures-Collection-1.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/spray-paint-textures-collection/_2000xAUTO_crop_center-center_85_none/5039368/Spray-Paint-Textures-Collection-2.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/people-places-no-1/_2000xAUTO_crop_center-center_85_none/5275048/People-Places-No.-1-1.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/people-places-no-1/_2000xAUTO_crop_center-center_85_none/5275051/People-Places-No.-1-2.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/moving-stills-phone-wallpapers/_2000xAUTO_crop_center-center_85_none/5043237/MovingStills-Cover.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/products/moving-stills-phone-wallpapers/_2000xAUTO_crop_center-center_85_none/5043238/MovingStills-Horizontal-1.webp"
         }
       ]
     }
