@@ -7,6 +7,212 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/baillat-studios-beachy-modular-identity-for-a-summer-music-festival",
+      "titleOriginal": "Baillat Studio’s beachy, modular identity for a summer music festival",
+      "textOriginal": "Founded in 1968, the Festival d’été de Québec (FEQ) is an 11-day summer music festival in Quebec City, Canada, and the first event to kick off the city’s seasonal cultural programming. Montreal-based Baillat Studio was commissioned to create the identity and campaign for the 58th edition. FEQ’s permanent brand foundation, known as ‘marque zéro,’ carries over from year to year, covering the festival’s logo, typography, core colours and the system that identifies its sites. “For each edition, we build a new creative platform on top of that foundation to tell that year’s story,” explains Pierre-Antoine Lavoie, Senior Director at BLEUFEU – the organiser behind the festival.\n\n“We asked Baillat Studio to capture what summer feels like and turn it into something people would remember,” he tells us. “We wanted you to look at it and almost feel the heat of the sun.” The campaign ran under the tagline ‘Bain de foule.’ Translating literally as ‘crowd bath,’ the phrase evokes a beachy, summery theme, and Baillat Studio also glosses it as crowd immersion. “While every edition of the FEQ is numbered to underscore its long and rich history, the 58th edition also offered an opportunity to build on that legacy and set the stage for the milestone 60th edition,” explains Designer & Artistic Director Véronique Meloche, who worked on the design with designer Léon Lo and Creative Director Jean-Sébastien Baillat. “Rather than making the number itself the focal point, we saw it as a stepping stone towards an even bigger celebration in the years to come.”",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-01-v2.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15595069/FEQ-BaillatStudio-01-v2.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "Founded in 1968, the Festival d’été de Québec (FEQ) is an 11-day summer music festival in Quebec City, Canada, and the first event to kick off the city’s seasonal cultural programming. Montreal-based Baillat Studio was commissioned to create the identity and campaign for the 58th edition. FEQ’s permanent brand foundation, known as ‘marque zéro,’ carries over from year to year, covering the festival’s logo, typography, core colours and the system that identifies its sites. “For each edition, we build a new creative platform on top of that foundation to tell that year’s story,” explains Pierre-Antoine Lavoie, Senior Director at BLEUFEU – the organiser behind the festival."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-02-v2.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15595071/FEQ-BaillatStudio-03.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“We asked Baillat Studio to capture what summer feels like and turn it into something people would remember,” he tells us. “We wanted you to look at it and almost feel the heat of the sun.” The campaign ran under the tagline ‘Bain de foule.’ Translating literally as ‘crowd bath,’ the phrase evokes a beachy, summery theme, and Baillat Studio also glosses it as crowd immersion. “While every edition of the FEQ is numbered to underscore its long and rich history, the 58th edition also offered an opportunity to build on that legacy and set the stage for the milestone 60th edition,” explains Designer & Artistic Director Véronique Meloche, who worked on the design with designer Léon Lo and Creative Director Jean-Sébastien Baillat. “Rather than making the number itself the focal point, we saw it as a stepping stone towards an even bigger celebration in the years to come.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-04-v2.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15595073/FEQ-BaillatStudio-05.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Following the summer brief, the studio developed a graphic language “created to evoke the feeling of hot sand underfoot and the wafting smell of salty water,” Meloche details. Within it, a beach ball serves as a sort of mascot. “Colourful and lively, it squishes, stretches and duplicates itself to take up more or less space depending on the application,” she adds. The ball’s stripes are a wink to the edition’s number, with five stripes on top and eight on the bottom. A broad palette matches the warm tones of the sun – yellow, orange, pink and red – with colours of sand, grass, water and sky, and it is split into warm and cool-dominant sub-palettes to bring variety across the festival’s many applications. Subtle gradients hint at slight sunburns, and op-art patterns evoke beach towels, lapping waves and sound vibrations."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-06.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15595075/FEQ-BaillatStudio-07.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Titles are set in Pangram Pangram’s PP Neue Corp Compact, in its Ultrabold weight and with very wide letter spacing. “It was chosen to evoke the moveable plastic letters of old theatre marquees and other vernacular typography one might encounter during a barefoot stroll on a boardwalk by the water,” Meloche notes. Body copy is set in Dinamo’s ABC Monument Grotesk, part of FEQ’s overarching brand. The Nº 58 lockup puts each glyph in its own differently coloured square, with the ‘Nº’ in the largest and the ‘5’ and ‘8’ stacked vertically in squares half its size. Repeated horizontally or vertically, the lockup runs like a colourful ribbon, adding to the patterning across the campaign."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15597592/FEQ-BaillatStudio-16.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Baillat Studio’s campaign system is modular, leaving plenty of room for whoever produces each application. Every communication uses the same header – blocks holding the FEQ logo, the festival dates and a ribbon of the Nº 58 lockup – and every layout ends at the bottom with a thick coloured rule. “Everything in between is modulated in myriad ways, pulling from photographs, patterns, beach balls and text,” Meloche explains. With a dozen example applications and a brief walkthrough on a video call, the studio handed the system over to the client and to Daas Studio, which made the graphic adaptations."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15597593/FEQ-BaillatStudio-17.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Having such dynamic devices as the beach ball and op-art patterns, the campaign’s identity seems to hint at movement even in its static executions,” Meloche details. “Vincent Perreault’s motion design work, created in After Effects, pushed this to its logical conclusion, everything cycling and moving without pause, each looping module a part of a larger cycling tapestry, like a multidimensional merry-go-round.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-12.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-13.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15597594/FEQ-BaillatStudio-18.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The identity’s modular nature suited the physical pieces, where graphic elements could be stretched, duplicated and stacked to fit any size or orientation. Vertical street banners showed the campaign’s main artwork with its elements stacked, and on-site flags, often in clusters, broke the layouts down into separate elements. At a transit hub, the elements were fixed in different combinations to walls, fencing and even the floor. Beach-ball graphics in varying degrees of expansion and contraction appeared across the wide archways at the stage entrances, and animated patterns paraded across the giant onstage screens. More beach balls and patterns decorated the mailer that held the advance pass bracelet. “The campaign gave people a first taste of the edition, and the sites let them step into it,” Lavoie explains."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-14-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-15-v2.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15597595/FEQ-BaillatStudio-19.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Lavoie reported a positive response from festivalgoers across Quebec City. “We also heard positive feedback from communications and design professionals, who singled out how distinct the visual language felt in the festival world,” he notes. “Summer is familiar territory for a music festival, and people appreciated how Baillat Studio made it feel fresh while keeping everything we love about it instantly recognisable.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15597596/FEQ-BaillatStudio-20.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Baillat Studio"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Festival d’été de Québec"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Baillat Studio"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "PP Neue Corp Compact by Pangram Pangram Foundry and ABC Monument Grotesk by Dinamo"
+        }
+      ],
+      "caseStudyText": "Founded in 1968, the Festival d’été de Québec (FEQ) is an 11-day summer music festival in Quebec City, Canada, and the first event to kick off the city’s seasonal cultural programming. Montreal-based Baillat Studio was commissioned to create the identity and campaign for the 58th edition. FEQ’s permanent brand foundation, known as ‘marque zéro,’ carries over from year to year, covering the festival’s logo, typography, core colours and the system that identifies its sites. “For each edition, we build a new creative platform on top of that foundation to tell that year’s story,” explains Pierre-Antoine Lavoie, Senior Director at BLEUFEU – the organiser behind the festival.\n\n“We asked Baillat Studio to capture what summer feels like and turn it into something people would remember,” he tells us. “We wanted you to look at it and almost feel the heat of the sun.” The campaign ran under the tagline ‘Bain de foule.’ Translating literally as ‘crowd bath,’ the phrase evokes a beachy, summery theme, and Baillat Studio also glosses it as crowd immersion. “While every edition of the FEQ is numbered to underscore its long and rich history, the 58th edition also offered an opportunity to build on that legacy and set the stage for the milestone 60th edition,” explains Designer & Artistic Director Véronique Meloche, who worked on the design with designer Léon Lo and Creative Director Jean-Sébastien Baillat. “Rather than making the number itself the focal point, we saw it as a stepping stone towards an even bigger celebration in the years to come.”\n\nFollowing the summer brief, the studio developed a graphic language “created to evoke the feeling of hot sand underfoot and the wafting smell of salty water,” Meloche details. Within it, a beach ball serves as a sort of mascot. “Colourful and lively, it squishes, stretches and duplicates itself to take up more or less space depending on the application,” she adds. The ball’s stripes are a wink to the edition’s number, with five stripes on top and eight on the bottom. A broad palette matches the warm tones of the sun – yellow, orange, pink and red – with colours of sand, grass, water and sky, and it is split into warm and cool-dominant sub-palettes to bring variety across the festival’s many applications. Subtle gradients hint at slight sunburns, and op-art patterns evoke beach towels, lapping waves and sound vibrations.\n\nTitles are set in Pangram Pangram’s PP Neue Corp Compact, in its Ultrabold weight and with very wide letter spacing. “It was chosen to evoke the moveable plastic letters of old theatre marquees and other vernacular typography one might encounter during a barefoot stroll on a boardwalk by the water,” Meloche notes. Body copy is set in Dinamo’s ABC Monument Grotesk, part of FEQ’s overarching brand. The Nº 58 lockup puts each glyph in its own differently coloured square, with the ‘Nº’ in the largest and the ‘5’ and ‘8’ stacked vertically in squares half its size. Repeated horizontally or vertically, the lockup runs like a colourful ribbon, adding to the patterning across the campaign.\n\nBaillat Studio’s campaign system is modular, leaving plenty of room for whoever produces each application. Every communication uses the same header – blocks holding the FEQ logo, the festival dates and a ribbon of the Nº 58 lockup – and every layout ends at the bottom with a thick coloured rule. “Everything in between is modulated in myriad ways, pulling from photographs, patterns, beach balls and text,” Meloche explains. With a dozen example applications and a brief walkthrough on a video call, the studio handed the system over to the client and to Daas Studio, which made the graphic adaptations.\n\n“Having such dynamic devices as the beach ball and op-art patterns, the campaign’s identity seems to hint at movement even in its static executions,” Meloche details. “Vincent Perreault’s motion design work, created in After Effects, pushed this to its logical conclusion, everything cycling and moving without pause, each looping module a part of a larger cycling tapestry, like a multidimensional merry-go-round.”\n\nThe identity’s modular nature suited the physical pieces, where graphic elements could be stretched, duplicated and stacked to fit any size or orientation. Vertical street banners showed the campaign’s main artwork with its elements stacked, and on-site flags, often in clusters, broke the layouts down into separate elements. At a transit hub, the elements were fixed in different combinations to walls, fencing and even the floor. Beach-ball graphics in varying degrees of expansion and contraction appeared across the wide archways at the stage entrances, and animated patterns paraded across the giant onstage screens. More beach balls and patterns decorated the mailer that held the advance pass bracelet. “The campaign gave people a first taste of the edition, and the sites let them step into it,” Lavoie explains.\n\nLavoie reported a positive response from festivalgoers across Quebec City. “We also heard positive feedback from communications and design professionals, who singled out how distinct the visual language felt in the festival world,” he notes. “Summer is familiar territory for a music festival, and people appreciated how Baillat Studio made it feel fresh while keeping everything we love about it instantly recognisable.”\n\nBaillat Studio\n\nFestival d’été de Québec\n\nBaillat Studio\n\nPP Neue Corp Compact by Pangram Pangram Foundry and ABC Monument Grotesk by Dinamo",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15595069/FEQ-BaillatStudio-01-v2.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-02-v2.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15595071/FEQ-BaillatStudio-03.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-04-v2.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15595073/FEQ-BaillatStudio-05.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-06.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15595075/FEQ-BaillatStudio-07.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15597592/FEQ-BaillatStudio-16.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15597593/FEQ-BaillatStudio-17.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-12.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-13.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15597594/FEQ-BaillatStudio-18.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-14-v2.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/FEQ-BaillatStudio-15-v2.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15597595/FEQ-BaillatStudio-19.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/baillat-studios-beachy-modular-identity-for-a-summer-music-festival/_2000xAUTO_crop_center-center_85_none/15597596/FEQ-BaillatStudio-20.webp"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/why-uiwd-based-an-archives-identity-on-an-analogue-technical-sheet",
       "titleOriginal": "Why U.I.WD. based an archive’s identity on an analogue technical sheet",
       "textOriginal": "IACAI – the Instituto Arthur Casas de Arquitetura e Inovação – is an open research archive for Brazilian architecture, founded by architect Arthur Casas. His work spans São Paulo, Tokyo, Paris, New York and London. The institute’s website holds a database of construction solutions for architects, engineers and students. São Paulo-based creative studio U.I.WD. was commissioned to create the brand strategy and identity, and led the project end to end – from the creative and art direction to the website, a book, six films, motion, social content and merchandise.\n\n“When Arthur called us to work on the Institute, it was a very personal project,” U.I.WD. Founder & Creative Director Mariana Torres tells us. “We had just designed his studio’s identity. He told us what bothered him: Brazilian construction had become massified, and modern architecture everywhere was starting to look the same. But Brazil has history. The modernism of the 1950s, for example, shaped by post-war immigration, left solutions that people still admire and almost nobody reproduces, in architecture or in civil engineering. IACAI exists to change that. It gives those solutions, for free, to the new generation of Brazilian architects.”",
@@ -4388,306 +4594,6 @@ const snapshot={
         {
           "type": "image",
           "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15588111/Cooking-Notes-Vol.-II-BonTemps-17.webp"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem",
-      "titleOriginal": "Matey’s rebrand makes Highlands feel purposely hidden, like a rare gem",
-      "textOriginal": "Highlands is a mountain town founded in 1875 on a plateau 4,118 feet up in North Carolina’s Blue Ridge Mountains, hours from the nearest major airport – only reachable by winding mountain roads. The Highlands Chamber of Commerce commissioned Alabama-based branding studio Matey to reposition the town and rebrand Visit Highlands , its visitor brand, so that Highlands could reclaim its own narrative. Matey was responsible for the strategy, messaging and visual identity.\n\nIn the past, the town’s tourism department relied heavily on brands such as Old Edwards Inn and Spa and Highlander Mountain House, as well as generational word of mouth, to draw attention to Highlands. The brief asked Matey for a brand that reflects the town as a whole and gives it a foundation for what comes next. “We quickly recognised that this needed to be more than a new logo,” explains the Chamber’s Executive Director Johanna Fein. “We wanted to move beyond traditional tourism marketing and connect with travellers who value meaningful experiences, authenticity and quality over quantity.”",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/Visit-Highlands-Matey-11.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586313/Visit-Highlands-Matey-11.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "Highlands is a mountain town founded in 1875 on a plateau 4,118 feet up in North Carolina’s Blue Ridge Mountains, hours from the nearest major airport – only reachable by winding mountain roads. The Highlands Chamber of Commerce commissioned Alabama-based branding studio Matey to reposition the town and rebrand Visit Highlands , its visitor brand, so that Highlands could reclaim its own narrative. Matey was responsible for the strategy, messaging and visual identity."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586204/Visit-Highlands-Matey-01.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "In the past, the town’s tourism department relied heavily on brands such as Old Edwards Inn and Spa and Highlander Mountain House, as well as generational word of mouth, to draw attention to Highlands. The brief asked Matey for a brand that reflects the town as a whole and gives it a foundation for what comes next. “We quickly recognised that this needed to be more than a new logo,” explains the Chamber’s Executive Director Johanna Fein. “We wanted to move beyond traditional tourism marketing and connect with travellers who value meaningful experiences, authenticity and quality over quantity.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586205/Visit-Highlands-Matey-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586211/Visit-Highlands-Matey-04.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“During the brand strategy phase, we talked about Highlands as a place that feels purposely hidden, almost like a rare gem waiting to be discovered,” Matey’s Creative Director Josh Carnley tells us. In the same phase, the studio based the brand’s tone of voice on a knowledgeable mountain guide, and lines in that voice include the tagline ‘A Stunning World Away’ and ‘Hewn from the Wild in 1875.’ “We wanted the messaging to blend truth and myth, drawing people into the history, natural beauty and mystique of Highlands.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15587426/Visit-Highlands-Matey-14.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15587427/Visit-Highlands-Matey-15.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The custom-lettered logotype is inspired by a photograph from the Highlands archive that shows the 1948 girls’ basketball team in front of a hand-painted ‘Tournament Highlands’ sign. “The previous Chamber of Commerce logo was set in all caps, but this sign featured a mix of uppercase and lowercase letterforms that gave ‘Highlands’ so much character. The double-storey ‘g’ in particular brought movement and personality to the word,” Carnley explains."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586323/Visit-Highlands-Matey-12.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586208/Visit-Highlands-Matey-06.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Nothing in the logotype falls below the baseline, so the tall letters draw the gaze upwards, echoing the ascent to the plateau. Originally, the ‘H’ had a flat crossbar that, for Carnley, “felt disconnected from the movement throughout the rest of the lettering.” Looking through old photographs of Highlands one night, he settled on the silhouette of Whiteside Mountain, the town’s best-known landmark. It forms the crossbar of the ‘H’ and was the last addition to the logotype."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586209/Visit-Highlands-Matey-07.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "A second photograph from the archive comes from a collection by George Masa, a Japanese immigrant photographer responsible for many historic images of the mountains of Western North Carolina. It features Masa’s handwriting, with what Carnley calls wonderful, swashy movement. “I wanted to capture some of that whimsy in the brand’s typography and messaging,” he details. That led to Newlyn’s expressive New Kansas ExtraSwash for accents, set beside Dinamo’s ABC Whyte for headlines and Boulevard LAB’s Office Times Rounded for body copy. “The swashy accents intentionally emphasise words that evoke emotion, discovery or wonder.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586206/Visit-Highlands-Matey-10.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Drawing on the natural beauty and wildlife of the Blue Ridge Mountains, five hand-drawn icons come together in an oval badge: a salamander, Whiteside Mountain, a rhododendron, a bird and sunshine. “We wanted it to feel handcrafted and primitive, reflecting the creative spirit of Highlands,” Carnley explains, pointing to the independent boutiques, the visual arts centre The Bascom, the Highlands Performing Arts Center and the live music scene in town."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586207/Visit-Highlands-Matey-08.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586325/Visit-Highlands-Matey-13.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“Rich jewel tones convey the refinement and sophistication of Highlands, while grounded natural hues connect the identity to the surrounding Blue Ridge Mountains,” Carnley tells us. “Luxury resorts, spas and golf courses coexist with rugged hiking trails, waterfalls and untouched wilderness. That contrast became central to the identity.”"
-        }
-      ],
-      "caseStudyText": "Highlands is a mountain town founded in 1875 on a plateau 4,118 feet up in North Carolina’s Blue Ridge Mountains, hours from the nearest major airport – only reachable by winding mountain roads. The Highlands Chamber of Commerce commissioned Alabama-based branding studio Matey to reposition the town and rebrand Visit Highlands , its visitor brand, so that Highlands could reclaim its own narrative. Matey was responsible for the strategy, messaging and visual identity.\n\nIn the past, the town’s tourism department relied heavily on brands such as Old Edwards Inn and Spa and Highlander Mountain House, as well as generational word of mouth, to draw attention to Highlands. The brief asked Matey for a brand that reflects the town as a whole and gives it a foundation for what comes next. “We quickly recognised that this needed to be more than a new logo,” explains the Chamber’s Executive Director Johanna Fein. “We wanted to move beyond traditional tourism marketing and connect with travellers who value meaningful experiences, authenticity and quality over quantity.”\n\n“During the brand strategy phase, we talked about Highlands as a place that feels purposely hidden, almost like a rare gem waiting to be discovered,” Matey’s Creative Director Josh Carnley tells us. In the same phase, the studio based the brand’s tone of voice on a knowledgeable mountain guide, and lines in that voice include the tagline ‘A Stunning World Away’ and ‘Hewn from the Wild in 1875.’ “We wanted the messaging to blend truth and myth, drawing people into the history, natural beauty and mystique of Highlands.”\n\nThe custom-lettered logotype is inspired by a photograph from the Highlands archive that shows the 1948 girls’ basketball team in front of a hand-painted ‘Tournament Highlands’ sign. “The previous Chamber of Commerce logo was set in all caps, but this sign featured a mix of uppercase and lowercase letterforms that gave ‘Highlands’ so much character. The double-storey ‘g’ in particular brought movement and personality to the word,” Carnley explains.\n\nNothing in the logotype falls below the baseline, so the tall letters draw the gaze upwards, echoing the ascent to the plateau. Originally, the ‘H’ had a flat crossbar that, for Carnley, “felt disconnected from the movement throughout the rest of the lettering.” Looking through old photographs of Highlands one night, he settled on the silhouette of Whiteside Mountain, the town’s best-known landmark. It forms the crossbar of the ‘H’ and was the last addition to the logotype.\n\nA second photograph from the archive comes from a collection by George Masa, a Japanese immigrant photographer responsible for many historic images of the mountains of Western North Carolina. It features Masa’s handwriting, with what Carnley calls wonderful, swashy movement. “I wanted to capture some of that whimsy in the brand’s typography and messaging,” he details. That led to Newlyn’s expressive New Kansas ExtraSwash for accents, set beside Dinamo’s ABC Whyte for headlines and Boulevard LAB’s Office Times Rounded for body copy. “The swashy accents intentionally emphasise words that evoke emotion, discovery or wonder.”\n\nDrawing on the natural beauty and wildlife of the Blue Ridge Mountains, five hand-drawn icons come together in an oval badge: a salamander, Whiteside Mountain, a rhododendron, a bird and sunshine. “We wanted it to feel handcrafted and primitive, reflecting the creative spirit of Highlands,” Carnley explains, pointing to the independent boutiques, the visual arts centre The Bascom, the Highlands Performing Arts Center and the live music scene in town.\n\n“Rich jewel tones convey the refinement and sophistication of Highlands, while grounded natural hues connect the identity to the surrounding Blue Ridge Mountains,” Carnley tells us. “Luxury resorts, spas and golf courses coexist with rugged hiking trails, waterfalls and untouched wilderness. That contrast became central to the identity.”",
-      "caseStudyMedia": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586313/Visit-Highlands-Matey-11.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586204/Visit-Highlands-Matey-01.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586205/Visit-Highlands-Matey-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586211/Visit-Highlands-Matey-04.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15587426/Visit-Highlands-Matey-14.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15587427/Visit-Highlands-Matey-15.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586323/Visit-Highlands-Matey-12.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586208/Visit-Highlands-Matey-06.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586209/Visit-Highlands-Matey-07.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586206/Visit-Highlands-Matey-10.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586207/Visit-Highlands-Matey-08.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/mateys-rebrand-makes-highlands-feel-purposely-hidden-like-a-rare-gem/_2000xAUTO_crop_center-center_85_none/15586325/Visit-Highlands-Matey-13.webp"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/brunos-helloasso-identity-follows-frances-love-of-brands-with-values",
-      "titleOriginal": "Bruno’s HelloAsso identity follows France’s love of brands with values",
-      "textOriginal": "Since 2009, HelloAsso has made life easier for non-profits across France. It is a free management platform that they use to organise events, donation drives and memberships. By acquiring tools from across the sector, it has expanded from one service into a range of solutions big enough for the largest organisations. To keep organisations as they grow, HelloAsso needed a rethink of its brand architecture – a parent brand, three offers called HelloAsso Sport, HelloAsso Generosity and HelloAsso Culture, and the HelloAsso Fund for Engagement. Global branding agency Bruno was commissioned to create HelloAsso’s strategic, verbal and visual identity, along with the web design, development, motion design, illustration and an online brand book.\n\nHelloAsso came to Bruno with a positioning that no longer matched what it had become: still seen as a tool for small organisations, with an identity that felt corporate and relied on generic stock imagery. Chief Brand Officer Charlie Tronche asked for a visual identity that “expresses our purpose, shows real life without overplaying it and moves beyond the image of a mere utility. The platform now counts 480,000 non-profits and 20 million citizens, and its scope is widening – into public interest through the Fund and into new tools. “One identity could no longer carry such different roles without creating confusion. We needed a parent brand, readable variations and shared rules, so everyone knows who is speaking, and on whose behalf,” he explains.",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/HelloAsso-Bruno-01.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586188/HelloAsso-Bruno-01.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "Since 2009, HelloAsso has made life easier for non-profits across France. It is a free management platform that they use to organise events, donation drives and memberships. By acquiring tools from across the sector, it has expanded from one service into a range of solutions big enough for the largest organisations. To keep organisations as they grow, HelloAsso needed a rethink of its brand architecture – a parent brand, three offers called HelloAsso Sport, HelloAsso Generosity and HelloAsso Culture, and the HelloAsso Fund for Engagement. Global branding agency Bruno was commissioned to create HelloAsso’s strategic, verbal and visual identity, along with the web design, development, motion design, illustration and an online brand book."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586189/HelloAsso-Bruno-02.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "HelloAsso came to Bruno with a positioning that no longer matched what it had become: still seen as a tool for small organisations, with an identity that felt corporate and relied on generic stock imagery. Chief Brand Officer Charlie Tronche asked for a visual identity that “expresses our purpose, shows real life without overplaying it and moves beyond the image of a mere utility. The platform now counts 480,000 non-profits and 20 million citizens, and its scope is widening – into public interest through the Fund and into new tools. “One identity could no longer carry such different roles without creating confusion. We needed a parent brand, readable variations and shared rules, so everyone knows who is speaking, and on whose behalf,” he explains."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586190/HelloAsso-Bruno-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586196/HelloAsso-Bruno-04.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Bruno’s approach started from the insight that France’s favourite brands are brands with values. In the agency’s view, HelloAsso, which is free for non-profits and built on solidarity, had a place among them, and the identity “had to make some noise.” Bruno’s Co-founder & CEO Barthélémy Chalvet sums up the core idea as “the individual within the collective,” explaining that “a non-profit is a group of individuals, each with a face.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/HelloAsso-Bruno-05.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "A mosaic pattern translates the individual within the collective into a grid of portraits of real members, and the parent brand and every offer use it. Where a message has to appear, one square splits in two and its second half becomes the space for text. “Text never sits on top of a face; it takes the place of one,” Chalvet notes. The old identity used generic stock photography, but the candid photography that replaces it, which also runs across the offers, shows real members and real clubs without staging them. “It’s what makes the mosaic credible,” he adds. Motion was part of the concept from the start, since the idea was defined as a “graphic and animated” play. In motion, the mosaic assembles and splits, moving between the individuals and the collective. Tronche tells us that “it is not the brand that should be seen first, but what it carries and the people who carry it.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/HelloAsso-Bruno-06-v2.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The tone of voice rests on four attributes: concrete, knowing, assertive and committed. The copy starts from real situations on the ground, such as the treasurer, volunteer and membership fee, and its guiding line, Chalvet details, is “impertinence has never been more pertinent.” One slogan reads ‘Le service est offert par la maison,’ or ‘the service is on the house.’ Another, ‘It hasn’t got any better for non-profits since 1901,’ refers to the law passed on 1st July 1901, which established the freedom of association in France and allowed associations to exist without prior approval. “1901 is a foundational date in French history, one we all learn in school,” he explains."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586191/HelloAsso-Bruno-07.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586193/HelloAsso-Bruno-08.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Bruno developed the copy and the design together, so the typography is made for headlines. Every offer uses the same typeface, Morris Fuller Benton’s Franklin Gothic, “a grotesque with deep roots in 20th-century advertising and protest posters,” as Chalvet describes it. “HelloAsso is with the people: it is made for non-profits. As such, 1970s posters and newspapers were the reference because they are dense, bold and set to be read from across the street. Their slogans feel like they belong to everyone.” The HelloAsso wordmark has the same energy as those posters. “Black and white is the backbone: it’s the poster, the statement,” Chalvet continues. An extroverted palette sits around it, with green as the parent brand’s colour and one dominant colour for each offer."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586195/HelloAsso-Bruno-09.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586194/HelloAsso-Bruno-10.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Each offer’s logo is built from the same lockup of the HelloAsso wordmark, a pictogram and the offer’s name. HelloAsso Sport uses lime yellow and speaks the language of the pitch. HelloAsso Generosity has a warmer tone, with natural colours and rounder layouts. HelloAsso Culture draws on theatre posters, with a red, black and white palette, centred text and the mosaic rearranged into horizontal bands like theatre banners. The HelloAsso Fund for Engagement is closest to the parent brand, in black and white without the green. The brand guidelines are set out in an online brand book that covers logo, typography, colour, photography and verbal identity, so that HelloAsso’s teams can work from it on their own."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586192/HelloAsso-Bruno-11.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“Reactions are mixed, as everyone has an opinion on the subject, but there are plenty of them, not none. That already says something: part of the brief is fulfilled, to be less polished and conventional, and to leave a mark,” Tronche concludes."
-        }
-      ],
-      "caseStudyText": "Since 2009, HelloAsso has made life easier for non-profits across France. It is a free management platform that they use to organise events, donation drives and memberships. By acquiring tools from across the sector, it has expanded from one service into a range of solutions big enough for the largest organisations. To keep organisations as they grow, HelloAsso needed a rethink of its brand architecture – a parent brand, three offers called HelloAsso Sport, HelloAsso Generosity and HelloAsso Culture, and the HelloAsso Fund for Engagement. Global branding agency Bruno was commissioned to create HelloAsso’s strategic, verbal and visual identity, along with the web design, development, motion design, illustration and an online brand book.\n\nHelloAsso came to Bruno with a positioning that no longer matched what it had become: still seen as a tool for small organisations, with an identity that felt corporate and relied on generic stock imagery. Chief Brand Officer Charlie Tronche asked for a visual identity that “expresses our purpose, shows real life without overplaying it and moves beyond the image of a mere utility. The platform now counts 480,000 non-profits and 20 million citizens, and its scope is widening – into public interest through the Fund and into new tools. “One identity could no longer carry such different roles without creating confusion. We needed a parent brand, readable variations and shared rules, so everyone knows who is speaking, and on whose behalf,” he explains.\n\nBruno’s approach started from the insight that France’s favourite brands are brands with values. In the agency’s view, HelloAsso, which is free for non-profits and built on solidarity, had a place among them, and the identity “had to make some noise.” Bruno’s Co-founder & CEO Barthélémy Chalvet sums up the core idea as “the individual within the collective,” explaining that “a non-profit is a group of individuals, each with a face.”\n\nA mosaic pattern translates the individual within the collective into a grid of portraits of real members, and the parent brand and every offer use it. Where a message has to appear, one square splits in two and its second half becomes the space for text. “Text never sits on top of a face; it takes the place of one,” Chalvet notes. The old identity used generic stock photography, but the candid photography that replaces it, which also runs across the offers, shows real members and real clubs without staging them. “It’s what makes the mosaic credible,” he adds. Motion was part of the concept from the start, since the idea was defined as a “graphic and animated” play. In motion, the mosaic assembles and splits, moving between the individuals and the collective. Tronche tells us that “it is not the brand that should be seen first, but what it carries and the people who carry it.”\n\nThe tone of voice rests on four attributes: concrete, knowing, assertive and committed. The copy starts from real situations on the ground, such as the treasurer, volunteer and membership fee, and its guiding line, Chalvet details, is “impertinence has never been more pertinent.” One slogan reads ‘Le service est offert par la maison,’ or ‘the service is on the house.’ Another, ‘It hasn’t got any better for non-profits since 1901,’ refers to the law passed on 1st July 1901, which established the freedom of association in France and allowed associations to exist without prior approval. “1901 is a foundational date in French history, one we all learn in school,” he explains.\n\nBruno developed the copy and the design together, so the typography is made for headlines. Every offer uses the same typeface, Morris Fuller Benton’s Franklin Gothic, “a grotesque with deep roots in 20th-century advertising and protest posters,” as Chalvet describes it. “HelloAsso is with the people: it is made for non-profits. As such, 1970s posters and newspapers were the reference because they are dense, bold and set to be read from across the street. Their slogans feel like they belong to everyone.” The HelloAsso wordmark has the same energy as those posters. “Black and white is the backbone: it’s the poster, the statement,” Chalvet continues. An extroverted palette sits around it, with green as the parent brand’s colour and one dominant colour for each offer.\n\nEach offer’s logo is built from the same lockup of the HelloAsso wordmark, a pictogram and the offer’s name. HelloAsso Sport uses lime yellow and speaks the language of the pitch. HelloAsso Generosity has a warmer tone, with natural colours and rounder layouts. HelloAsso Culture draws on theatre posters, with a red, black and white palette, centred text and the mosaic rearranged into horizontal bands like theatre banners. The HelloAsso Fund for Engagement is closest to the parent brand, in black and white without the green. The brand guidelines are set out in an online brand book that covers logo, typography, colour, photography and verbal identity, so that HelloAsso’s teams can work from it on their own.\n\n“Reactions are mixed, as everyone has an opinion on the subject, but there are plenty of them, not none. That already says something: part of the brief is fulfilled, to be less polished and conventional, and to leave a mark,” Tronche concludes.",
-      "caseStudyMedia": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586188/HelloAsso-Bruno-01.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586189/HelloAsso-Bruno-02.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586190/HelloAsso-Bruno-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586196/HelloAsso-Bruno-04.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/HelloAsso-Bruno-05.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/HelloAsso-Bruno-06-v2.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586191/HelloAsso-Bruno-07.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586193/HelloAsso-Bruno-08.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586195/HelloAsso-Bruno-09.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586194/HelloAsso-Bruno-10.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/brunos-helloasso-identity-follows-frances-love-of-brands-with-values/_2000xAUTO_crop_center-center_85_none/15586192/HelloAsso-Bruno-11.webp"
         }
       ]
     }
