@@ -7,6 +7,186 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm",
+      "titleOriginal": "FIELD.IO creates Quantum Compass, a touchscreen experience for IBM",
+      "textOriginal": "IBM commissioned London and Berlin-based design and innovation practice FIELD.IO to help business leaders see how quantum computing could relate to their own challenges. The result, Quantum Compass, turns complex research into a starting point for conversation. Building on its earlier work designing the identity and brand system for IBM Quantum, IBM’s quantum computing department, the practice took the project from concept and system architecture through interface design and development.\n\nQuantum Compass is a self-contained touchscreen experience, designed to sit beside a quantum computer and presented at Quantum World Congress 2026 in Maryland, US. It recommends three case studies to each visitor from quantum work already underway with IBM and its collaborators. Visitors explore it at their own pace, moving from onboarding through the case studies to interactive content.",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-01.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/_2000xAUTO_crop_center-center_85_none/15595084/Quantum-Compass-FIELD-IO-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "IBM commissioned London and Berlin-based design and innovation practice FIELD.IO to help business leaders see how quantum computing could relate to their own challenges. The result, Quantum Compass, turns complex research into a starting point for conversation. Building on its earlier work designing the identity and brand system for IBM Quantum, IBM’s quantum computing department, the practice took the project from concept and system architecture through interface design and development."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/_2000xAUTO_crop_center-center_85_none/15595085/Quantum-Compass-FIELD-IO-02.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Quantum Compass is a self-contained touchscreen experience, designed to sit beside a quantum computer and presented at Quantum World Congress 2026 in Maryland, US. It recommends three case studies to each visitor from quantum work already underway with IBM and its collaborators. Visitors explore it at their own pace, moving from onboarding through the case studies to interactive content."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/_2000xAUTO_crop_center-center_85_none/15595086/Quantum-Compass-FIELD-IO-03.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Quantum is often seen as speculative and out of reach,” explains FIELD.IO’s Creative Lead Jann Choy. “Our role was to demystify it through tangible use cases that connect directly to people’s interests and the problems they already face in their work.” The experience draws from around 10 case studies, including those on Boeing, Moderna, HSBC and Cleveland Clinic. Each visitor answers three questions about the industry they are exploring, the goal that matters to them and the kind of quantum examples that would be useful. Their answers guide a search that points each visitor to three of the case studies, including some beyond their own industry. “Narrowing the possibilities down to three relevant examples makes the subject feel less overwhelming, giving each visitor a personal entry point and a reason to care,” she notes. “The compass came from the idea that quantum opens up many possible directions for a business. People need a way to find the ones that matter to them.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/_2000xAUTO_crop_center-center_85_none/15595087/Quantum-Compass-FIELD-IO-04.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-05.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The IBM Quantum brand system already supplied the colour palette, hero gradient, IBM Plex typography and principles for layout and imagery, and Quantum Compass extends it into motion and interaction. “Returning to an identity through a different medium lets us discover qualities that only emerge when someone starts using it,” Choy tells us. For the experience, FIELD.IO developed a set of qubit forms. “We started with the qubit, the basic unit of quantum information,” she explains. “A classical bit is either 0 or 1; a qubit can also be in a superposition of both. That duality inspired the half-gradient spheres and their flipping motion.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-06.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-07.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "In Quantum Compass, the hero gradient has a navigational role, rotating like a compass needle so that its colour and motion direct attention towards selected content. “We liked the idea that something already recognisable within the brand could help people use the experience,” Choy notes. “The gradient gains a function, and the navigation gains a character specific to IBM Quantum.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-08.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/_2000xAUTO_crop_center-center_85_none/15595092/Quantum-Compass-FIELD-IO-09.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“The experience needed to be inviting to explore, with enough visual presence to sit beside the quantum computer, a beautiful piece of engineering in its own right,” Choy details. “Its sculptural form and polished metal surfaces gave us a useful reference for the care and precision we wanted in the digital experience. We wanted the experience to carry that same sense of precision and refinement, while bringing a complementary softer, more playful quality through colour and motion.” The qubit forms flip, pulse, gather and respond to touch, and soft colour transitions give them a luminous finish. Across the experience, they radiate, converge and align to guide visitors through their personalised route. In the idle state, they pulse in a gentle rhythm that she calls “almost hypnotic,” inviting people to approach the screen."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-10.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "FIELD.IO built an internal browser tool to animate its design frames. The tool’s Wind, Ripple and Sweep controls let the team change a colour stop, adjust the rhythm and see how a ripple moved through the qubit forms in real time. “Our designers were also learning to vibe code, turning their frames into working prototypes. That made the handover to developers much smoother,” Choy tells us. “A working prototype carries details that can be difficult to capture in a static frame or a written brief. It gave designers and developers something concrete to refine together, helping preserve the character of the motion in the final experience.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-11.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/_2000xAUTO_crop_center-center_85_none/15595095/Quantum-Compass-FIELD-IO-12.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The typography uses IBM Plex Sans, in line with IBM’s brand guidelines. A light weight of Plex Sans sets the larger text. The team tested sizing and readability throughout and left plenty of space around the text and controls. “With such a complex subject, typography and pacing do a lot of the work,” Choy explains. “We wanted the screen to feel calm and approachable, with a clear hierarchy and enough breathing room for people to take in one idea at a time. That restraint helped us give the more expressive parts of the identity space without making the experience feel busy.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-13.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Quantum Compass also includes an interactive explainer that visualises how computational demands grow. FIELD.IO and IBM worked through it in successive prototypes to keep it accessible yet technically grounded. “IBM’s scientific writers would correct our interpretations, sketch alternatives and sometimes vibe code small examples themselves that helped us understand what they meant,” Choy notes. “The hardest part was showing why quantum could be useful through a simple interaction. We kept coming back to the difference between explaining what quantum is and showing what it could help us do,” she continues. “A movement could feel right visually and still suggest the wrong thing scientifically, so we had to keep refining both together.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-14.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Each route ends with a scannable card that brings together the case studies a visitor explored, contact details and one of four profiles, so the conversation with IBM can continue afterwards. “The Explorer, Architect, Optimiser and Navigator came from different ways people approach problems: discovering something new, designing something better, improving a solution or navigating uncertainty,” Choy explains. “They gave us a familiar, playful way to connect people’s interests with quantum.” A visitor’s answers and choices through the experience guide which profile they receive. “We wanted people to leave with something that reflected their choices and felt worth keeping.”"
+        }
+      ],
+      "caseStudyText": "IBM commissioned London and Berlin-based design and innovation practice FIELD.IO to help business leaders see how quantum computing could relate to their own challenges. The result, Quantum Compass, turns complex research into a starting point for conversation. Building on its earlier work designing the identity and brand system for IBM Quantum, IBM’s quantum computing department, the practice took the project from concept and system architecture through interface design and development.\n\nQuantum Compass is a self-contained touchscreen experience, designed to sit beside a quantum computer and presented at Quantum World Congress 2026 in Maryland, US. It recommends three case studies to each visitor from quantum work already underway with IBM and its collaborators. Visitors explore it at their own pace, moving from onboarding through the case studies to interactive content.\n\n“Quantum is often seen as speculative and out of reach,” explains FIELD.IO’s Creative Lead Jann Choy. “Our role was to demystify it through tangible use cases that connect directly to people’s interests and the problems they already face in their work.” The experience draws from around 10 case studies, including those on Boeing, Moderna, HSBC and Cleveland Clinic. Each visitor answers three questions about the industry they are exploring, the goal that matters to them and the kind of quantum examples that would be useful. Their answers guide a search that points each visitor to three of the case studies, including some beyond their own industry. “Narrowing the possibilities down to three relevant examples makes the subject feel less overwhelming, giving each visitor a personal entry point and a reason to care,” she notes. “The compass came from the idea that quantum opens up many possible directions for a business. People need a way to find the ones that matter to them.”\n\nThe IBM Quantum brand system already supplied the colour palette, hero gradient, IBM Plex typography and principles for layout and imagery, and Quantum Compass extends it into motion and interaction. “Returning to an identity through a different medium lets us discover qualities that only emerge when someone starts using it,” Choy tells us. For the experience, FIELD.IO developed a set of qubit forms. “We started with the qubit, the basic unit of quantum information,” she explains. “A classical bit is either 0 or 1; a qubit can also be in a superposition of both. That duality inspired the half-gradient spheres and their flipping motion.”\n\nIn Quantum Compass, the hero gradient has a navigational role, rotating like a compass needle so that its colour and motion direct attention towards selected content. “We liked the idea that something already recognisable within the brand could help people use the experience,” Choy notes. “The gradient gains a function, and the navigation gains a character specific to IBM Quantum.”\n\n“The experience needed to be inviting to explore, with enough visual presence to sit beside the quantum computer, a beautiful piece of engineering in its own right,” Choy details. “Its sculptural form and polished metal surfaces gave us a useful reference for the care and precision we wanted in the digital experience. We wanted the experience to carry that same sense of precision and refinement, while bringing a complementary softer, more playful quality through colour and motion.” The qubit forms flip, pulse, gather and respond to touch, and soft colour transitions give them a luminous finish. Across the experience, they radiate, converge and align to guide visitors through their personalised route. In the idle state, they pulse in a gentle rhythm that she calls “almost hypnotic,” inviting people to approach the screen.\n\nFIELD.IO built an internal browser tool to animate its design frames. The tool’s Wind, Ripple and Sweep controls let the team change a colour stop, adjust the rhythm and see how a ripple moved through the qubit forms in real time. “Our designers were also learning to vibe code, turning their frames into working prototypes. That made the handover to developers much smoother,” Choy tells us. “A working prototype carries details that can be difficult to capture in a static frame or a written brief. It gave designers and developers something concrete to refine together, helping preserve the character of the motion in the final experience.”\n\nThe typography uses IBM Plex Sans, in line with IBM’s brand guidelines. A light weight of Plex Sans sets the larger text. The team tested sizing and readability throughout and left plenty of space around the text and controls. “With such a complex subject, typography and pacing do a lot of the work,” Choy explains. “We wanted the screen to feel calm and approachable, with a clear hierarchy and enough breathing room for people to take in one idea at a time. That restraint helped us give the more expressive parts of the identity space without making the experience feel busy.”\n\nQuantum Compass also includes an interactive explainer that visualises how computational demands grow. FIELD.IO and IBM worked through it in successive prototypes to keep it accessible yet technically grounded. “IBM’s scientific writers would correct our interpretations, sketch alternatives and sometimes vibe code small examples themselves that helped us understand what they meant,” Choy notes. “The hardest part was showing why quantum could be useful through a simple interaction. We kept coming back to the difference between explaining what quantum is and showing what it could help us do,” she continues. “A movement could feel right visually and still suggest the wrong thing scientifically, so we had to keep refining both together.”\n\nEach route ends with a scannable card that brings together the case studies a visitor explored, contact details and one of four profiles, so the conversation with IBM can continue afterwards. “The Explorer, Architect, Optimiser and Navigator came from different ways people approach problems: discovering something new, designing something better, improving a solution or navigating uncertainty,” Choy explains. “They gave us a familiar, playful way to connect people’s interests with quantum.” A visitor’s answers and choices through the experience guide which profile they receive. “We wanted people to leave with something that reflected their choices and felt worth keeping.”",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/_2000xAUTO_crop_center-center_85_none/15595084/Quantum-Compass-FIELD-IO-01.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/_2000xAUTO_crop_center-center_85_none/15595085/Quantum-Compass-FIELD-IO-02.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/_2000xAUTO_crop_center-center_85_none/15595086/Quantum-Compass-FIELD-IO-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/_2000xAUTO_crop_center-center_85_none/15595087/Quantum-Compass-FIELD-IO-04.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-05.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-06.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-07.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-08.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/_2000xAUTO_crop_center-center_85_none/15595092/Quantum-Compass-FIELD-IO-09.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-10.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-11.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/_2000xAUTO_crop_center-center_85_none/15595095/Quantum-Compass-FIELD-IO-12.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-13.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm/Quantum-Compass-FIELD-IO-14.mp4"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/baillat-studios-beachy-modular-identity-for-a-summer-music-festival",
       "titleOriginal": "Baillat Studio’s beachy, modular identity for a summer music festival",
       "textOriginal": "Founded in 1968, the Festival d’été de Québec (FEQ) is an 11-day summer music festival in Quebec City, Canada, and the first event to kick off the city’s seasonal cultural programming. Montreal-based Baillat Studio was commissioned to create the identity and campaign for the 58th edition. FEQ’s permanent brand foundation, known as ‘marque zéro,’ carries over from year to year, covering the festival’s logo, typography, core colours and the system that identifies its sites. “For each edition, we build a new creative platform on top of that foundation to tell that year’s story,” explains Pierre-Antoine Lavoie, Senior Director at BLEUFEU – the organiser behind the festival.\n\n“We asked Baillat Studio to capture what summer feels like and turn it into something people would remember,” he tells us. “We wanted you to look at it and almost feel the heat of the sun.” The campaign ran under the tagline ‘Bain de foule.’ Translating literally as ‘crowd bath,’ the phrase evokes a beachy, summery theme, and Baillat Studio also glosses it as crowd immersion. “While every edition of the FEQ is numbered to underscore its long and rich history, the 58th edition also offered an opportunity to build on that legacy and set the stage for the milestone 60th edition,” explains Designer & Artistic Director Véronique Meloche, who worked on the design with designer Léon Lo and Creative Director Jean-Sébastien Baillat. “Rather than making the number itself the focal point, we saw it as a stepping stone towards an even bigger celebration in the years to come.”",
@@ -4443,157 +4623,6 @@ const snapshot={
         {
           "type": "image",
           "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15588286/NeueHaus-NeueHaus-27.webp"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook",
-      "titleOriginal": "How BonTemps© sequenced Sandy Ho’s cookbook like a photobook",
-      "textOriginal": "Cooking Notes Vol. II, a self-published edition of 800 copies, is the second in chef Sandy Ho’s series of cookbooks, bringing together a collection of her recipes and cooking notes. Creative agency BonTemps , which designed Vol. I, and has also worked on Ho’s identity as a chef through her website, logotype and printed materials, led the creative direction and book design, with photography by Drew Escriva.\n\nVol. II draws on Ho’s life, from the beaches of Sydney to years spent sailing and cooking around the world. “My connection to water is the through line to how tasting and ideating recipes bring me home to a sense of self, to my Vietnamese roots and to my Australian upbringing,” Ho tells us. The recipes in Vol. II are more complex than those in Vol. I and call for a more meditative approach to cooking. On the page, Vol. I is densely layered, but Vol. II is more airy and minimal – an approach that came from BonTemps’ experience of designing the earlier book. The amount of text is broadly the same, but there are fewer photographs. “We had documented a lot of the individual steps in the first volume, and looking back, we felt we could let the written instructions do more of the work. That freed the photography to focus on emotion, atmosphere and storytelling,” Co-founder & Strategy Director John Vallance notes.",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/bontemps-lets-the-photographs-tell-stories-in-sandy-hos-cookbook/Cooking-Notes-Vol-II-BonTemps-01.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/bontemps-lets-the-photographs-tell-stories-in-sandy-hos-cookbook/_2000xAUTO_crop_center-center_85_none/15586802/Cooking-Notes-Vol-II-BonTemps-01.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "Cooking Notes Vol. II, a self-published edition of 800 copies, is the second in chef Sandy Ho’s series of cookbooks, bringing together a collection of her recipes and cooking notes. Creative agency BonTemps , which designed Vol. I, and has also worked on Ho’s identity as a chef through her website, logotype and printed materials, led the creative direction and book design, with photography by Drew Escriva."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15586805/Cooking-Notes-Vol-II-BonTemps-04.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Vol. II draws on Ho’s life, from the beaches of Sydney to years spent sailing and cooking around the world. “My connection to water is the through line to how tasting and ideating recipes bring me home to a sense of self, to my Vietnamese roots and to my Australian upbringing,” Ho tells us. The recipes in Vol. II are more complex than those in Vol. I and call for a more meditative approach to cooking. On the page, Vol. I is densely layered, but Vol. II is more airy and minimal – an approach that came from BonTemps’ experience of designing the earlier book. The amount of text is broadly the same, but there are fewer photographs. “We had documented a lot of the individual steps in the first volume, and looking back, we felt we could let the written instructions do more of the work. That freed the photography to focus on emotion, atmosphere and storytelling,” Co-founder & Strategy Director John Vallance notes."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15588112/Cooking-Notes-Vol.-II-BonTemps-16.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/Cooking-Notes-Vol.-II-BonTemps-18.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Drawing on Co-founder & Design Director Albert Mestres’ love of photobooks, BonTemps sequenced the spreads almost like one, with images and text moving from spread to spread without a strict grid. “There’s something fascinating about how two photographs, when placed together, can create a third meaning that neither carries on its own,” Mestres explains. Some pairings are quite literal, and others are more about colour, texture, movement or atmosphere. In the spread for Poached Black Cod Toast, a photograph of Ho preparing the fish sits opposite an image of water moving across sand, and the waves in the cod’s flesh echo the lines along the shoreline."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15588114/Cooking-Notes-Vol.-II-BonTemps-19.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Escriva shot Vol. II on film. BonTemps’ detailed brief for the shoot covered subject matter and atmosphere, and set out a preference for medium-format film and wider shots. “Vol. I had included a lot of close-ups, and we wanted more of the kitchen, the table and the surrounding life,” Vallance details. Vol. I was photographed in Ho’s Los Angeles apartment. For Vol. II, BonTemps encouraged Ho to hold the shoot in the kitchen of her friend, jewellery designer Jess Hannah, for a warmer and more personal setting. Ho was the first to suggest taking part of the shoot to the ocean, and developed the idea together with BonTemps throughout the brief."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15586803/Cooking-Notes-Vol-II-BonTemps-09.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The studio organised the photography around unexpected details, the cooking process, ingredients in context, and community. “A half-eaten plate, boxes from the market, a well-used cutting board or flour on someone’s hands could all tell us something about the experience of cooking,” Vallance adds. Gathering around a meal is just as important, with hands at work and plates being passed."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15588110/Cooking-Notes-Vol.-II-BonTemps-15.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“One of the things we wanted to explore further in this second volume was the sensory dimension of the book itself,” Mestres tells us. “Cooking is such a physical experience. It’s about touching, smelling, tasting, observing and understanding how different elements come together. We wanted the book to contain some of those qualities, even if the person reading it is not actually preparing a dish.” Handwritten notes share Ho’s advice and observations from her experience as a chef. “We wanted them to feel personal, almost as though Sandy had been cooking alongside you and left a few thoughts in the margins,” he continues. Semi-transparent vellum pages sit at the start of each recipe. “The transparent pages introduced another layer to the reading experience, both literally and conceptually. They allow images and text to overlap, to reveal or conceal information, and to create these small moments of discovery as you move through the book,” he adds. “There’s something quite beautiful about seeing an image through another page, or having a fragment of information appear before you fully arrive at it. It felt connected to the way we remember things, through impressions and fragments rather than a perfectly linear sequence.” The placement of the notes and the vellum is largely guided by the rhythm of each recipe."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15587320/Cooking-Notes-Vol.-II-BonTemps-14.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Ingredients and equipment follow a consistent structure from recipe to recipe, but the instructions break into smaller fragments that move across the page, with some steps given more space and others brought closer together. “We were interested in the idea of typography suggesting movement, as if the words were being carried by water or wind,” Mestres details. The book is set in Dinamo’s ABC Gaisyr, which has been part of Cooking Notes since Vol. I. “It has a strong presence without constantly demanding attention, which allows the photography, the handwritten elements and the more experimental layouts to coexist naturally.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/Cooking-Notes-Vol-II-BonTemps-11.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15588128/Cooking-Notes-Vol.-II-BonTemps-21.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“A book offers a completely different relationship with time,” Mestres notes. “There’s something particularly meaningful about making physical objects today, when so much of our daily experience happens through screens.” From the beginning, Ho and BonTemps imagined Cooking Notes as “something you might keep on your kitchen counter, but also on your bookshelf or coffee table.” A hardcover was always part of that idea, and Vol. II finally has one. Working with Barcelona-based printer Nova Era, BonTemps compared paper samples, weights and textures, and how the images would reproduce on different papers, before settling on Fedrigoni’s Arena Natural Smooth at 120 gsm for the main pages – a paper chosen for how its natural warmth sits with Escriva’s film photography."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15588111/Cooking-Notes-Vol.-II-BonTemps-17.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Ho is proud of “the many, many hours BonTemps and I put into fine-tuning even the tiniest minutiae” and of a book that “emerged from pushing each other creatively.” “It’s a book about food, but also about the pleasure of making things, sharing experiences and paying attention to the world around us,” Mestres concludes. “We wanted the object itself to embody some of those ideas.”"
-        }
-      ],
-      "caseStudyText": "Cooking Notes Vol. II, a self-published edition of 800 copies, is the second in chef Sandy Ho’s series of cookbooks, bringing together a collection of her recipes and cooking notes. Creative agency BonTemps , which designed Vol. I, and has also worked on Ho’s identity as a chef through her website, logotype and printed materials, led the creative direction and book design, with photography by Drew Escriva.\n\nVol. II draws on Ho’s life, from the beaches of Sydney to years spent sailing and cooking around the world. “My connection to water is the through line to how tasting and ideating recipes bring me home to a sense of self, to my Vietnamese roots and to my Australian upbringing,” Ho tells us. The recipes in Vol. II are more complex than those in Vol. I and call for a more meditative approach to cooking. On the page, Vol. I is densely layered, but Vol. II is more airy and minimal – an approach that came from BonTemps’ experience of designing the earlier book. The amount of text is broadly the same, but there are fewer photographs. “We had documented a lot of the individual steps in the first volume, and looking back, we felt we could let the written instructions do more of the work. That freed the photography to focus on emotion, atmosphere and storytelling,” Co-founder & Strategy Director John Vallance notes.\n\nDrawing on Co-founder & Design Director Albert Mestres’ love of photobooks, BonTemps sequenced the spreads almost like one, with images and text moving from spread to spread without a strict grid. “There’s something fascinating about how two photographs, when placed together, can create a third meaning that neither carries on its own,” Mestres explains. Some pairings are quite literal, and others are more about colour, texture, movement or atmosphere. In the spread for Poached Black Cod Toast, a photograph of Ho preparing the fish sits opposite an image of water moving across sand, and the waves in the cod’s flesh echo the lines along the shoreline.\n\nEscriva shot Vol. II on film. BonTemps’ detailed brief for the shoot covered subject matter and atmosphere, and set out a preference for medium-format film and wider shots. “Vol. I had included a lot of close-ups, and we wanted more of the kitchen, the table and the surrounding life,” Vallance details. Vol. I was photographed in Ho’s Los Angeles apartment. For Vol. II, BonTemps encouraged Ho to hold the shoot in the kitchen of her friend, jewellery designer Jess Hannah, for a warmer and more personal setting. Ho was the first to suggest taking part of the shoot to the ocean, and developed the idea together with BonTemps throughout the brief.\n\nThe studio organised the photography around unexpected details, the cooking process, ingredients in context, and community. “A half-eaten plate, boxes from the market, a well-used cutting board or flour on someone’s hands could all tell us something about the experience of cooking,” Vallance adds. Gathering around a meal is just as important, with hands at work and plates being passed.\n\n“One of the things we wanted to explore further in this second volume was the sensory dimension of the book itself,” Mestres tells us. “Cooking is such a physical experience. It’s about touching, smelling, tasting, observing and understanding how different elements come together. We wanted the book to contain some of those qualities, even if the person reading it is not actually preparing a dish.” Handwritten notes share Ho’s advice and observations from her experience as a chef. “We wanted them to feel personal, almost as though Sandy had been cooking alongside you and left a few thoughts in the margins,” he continues. Semi-transparent vellum pages sit at the start of each recipe. “The transparent pages introduced another layer to the reading experience, both literally and conceptually. They allow images and text to overlap, to reveal or conceal information, and to create these small moments of discovery as you move through the book,” he adds. “There’s something quite beautiful about seeing an image through another page, or having a fragment of information appear before you fully arrive at it. It felt connected to the way we remember things, through impressions and fragments rather than a perfectly linear sequence.” The placement of the notes and the vellum is largely guided by the rhythm of each recipe.\n\nIngredients and equipment follow a consistent structure from recipe to recipe, but the instructions break into smaller fragments that move across the page, with some steps given more space and others brought closer together. “We were interested in the idea of typography suggesting movement, as if the words were being carried by water or wind,” Mestres details. The book is set in Dinamo’s ABC Gaisyr, which has been part of Cooking Notes since Vol. I. “It has a strong presence without constantly demanding attention, which allows the photography, the handwritten elements and the more experimental layouts to coexist naturally.”\n\n“A book offers a completely different relationship with time,” Mestres notes. “There’s something particularly meaningful about making physical objects today, when so much of our daily experience happens through screens.” From the beginning, Ho and BonTemps imagined Cooking Notes as “something you might keep on your kitchen counter, but also on your bookshelf or coffee table.” A hardcover was always part of that idea, and Vol. II finally has one. Working with Barcelona-based printer Nova Era, BonTemps compared paper samples, weights and textures, and how the images would reproduce on different papers, before settling on Fedrigoni’s Arena Natural Smooth at 120 gsm for the main pages – a paper chosen for how its natural warmth sits with Escriva’s film photography.\n\nHo is proud of “the many, many hours BonTemps and I put into fine-tuning even the tiniest minutiae” and of a book that “emerged from pushing each other creatively.” “It’s a book about food, but also about the pleasure of making things, sharing experiences and paying attention to the world around us,” Mestres concludes. “We wanted the object itself to embody some of those ideas.”",
-      "caseStudyMedia": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/bontemps-lets-the-photographs-tell-stories-in-sandy-hos-cookbook/_2000xAUTO_crop_center-center_85_none/15586802/Cooking-Notes-Vol-II-BonTemps-01.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15586805/Cooking-Notes-Vol-II-BonTemps-04.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15588112/Cooking-Notes-Vol.-II-BonTemps-16.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/Cooking-Notes-Vol.-II-BonTemps-18.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15588114/Cooking-Notes-Vol.-II-BonTemps-19.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15586803/Cooking-Notes-Vol-II-BonTemps-09.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15588110/Cooking-Notes-Vol.-II-BonTemps-15.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15587320/Cooking-Notes-Vol.-II-BonTemps-14.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/Cooking-Notes-Vol-II-BonTemps-11.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15588128/Cooking-Notes-Vol.-II-BonTemps-21.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-bontemps-sequenced-sandy-hos-cookbook-like-a-photobook/_2000xAUTO_crop_center-center_85_none/15588111/Cooking-Notes-Vol.-II-BonTemps-17.webp"
         }
       ]
     }
