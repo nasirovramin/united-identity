@@ -7,6 +7,316 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage",
+      "titleOriginal": ".raw’s identity for Tunel Studio is inspired by racing and road signage",
+      "textOriginal": "Tunel Studio is a Webflow agency that designs, builds and optimises high-performance websites for tech companies. It’s the first Webflow Premium Partner in Bosnia and Herzegovina, with more than 85 projects behind it for clients across the UK, the US and the DACH region of Germany, Austria and Switzerland. Ljubljana-based branding and marketing studio .raw designed the agency’s identity, brand guidelines and website.\n\nTunel Studio’s five brand values are high-end, efficient, serious, limitless and trustworthy. Asked which of them mattered most going into the work with .raw, the agency’s CEO Nemanja Janjic tells us, “Trustworthy, without hesitation. The other four you can show. Trust has to be earned before anyone gives you the chance to show anything. We are a small team from Banja Luka asking companies in Munich, London and New York to hand over their most visible asset. The identity had to close that distance in seconds: serious enough that nobody asks where we are from, confident enough that nobody asks whether we can.”",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-01.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/_2000xAUTO_crop_center-center_85_none/15596707/Tunel-raw-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "Tunel Studio is a Webflow agency that designs, builds and optimises high-performance websites for tech companies. It’s the first Webflow Premium Partner in Bosnia and Herzegovina, with more than 85 projects behind it for clients across the UK, the US and the DACH region of Germany, Austria and Switzerland. Ljubljana-based branding and marketing studio .raw designed the agency’s identity, brand guidelines and website."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-02.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Tunel Studio’s five brand values are high-end, efficient, serious, limitless and trustworthy. Asked which of them mattered most going into the work with .raw, the agency’s CEO Nemanja Janjic tells us, “Trustworthy, without hesitation. The other four you can show. Trust has to be earned before anyone gives you the chance to show anything. We are a small team from Banja Luka asking companies in Munich, London and New York to hand over their most visible asset. The identity had to close that distance in seconds: serious enough that nobody asks where we are from, confident enough that nobody asks whether we can.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-03.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“We started with the name. Tunel means ‘tunnel’ in Bosnian, and a tunnel creates a direct route through difficult terrain,” explains .raw’s Design Lead Rob Svenšek. “That became a metaphor for what Tunel does for its clients: removing obstacles and improving the speed and performance of their websites. It also gave us a way to express transformation, from a complex route to a clearer path forward.” “A tunnel is where you go flat out,” Janjic notes, “and a wind tunnel is where performance gets proven, not claimed.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-04.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“We sell performance, so the brand had to be honest about it,” Janjic explains. “Every site we ship gets judged in milliseconds: load time, interaction, conversion. Racing is the one visual language where speed is not a metaphor; it is the entire point.” Inspired by racetrack layouts, the custom wordmark has curved forms and sharp terminals that connect it to the headline typeface, the pipe-like LD_TECHD by experimental type foundry T72T. The typeface’s industrial construction draws inspiration from road signage and automotive design. “The wordmark looks like it is accelerating while standing still,” Janjic notes. Optimo’s geometric sans serif Apax sets the body text, and the brand guidelines single out the racing-inspired form of its ‘S.’ The monospaced APK Praktikal, largely in uppercase, appears in annotations and interface details."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/_2000xAUTO_crop_center-center_85_none/15596720/Tunel-raw-05.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/_2000xAUTO_crop_center-center_85_none/15596723/Tunel-raw-06.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Layouts use deep black backgrounds with off-white text and graphics. “Dark mode is familiar in the development world, so it kept Tunel connected to its sector while the rest of the identity pushed beyond its usual visual language,” Svenšek tells us. The accent green is a vivid tone used for emphasis. “Green worked on two levels. It feels at home in a tech setting, and it links directly to the traffic light within our automotive concept. It signals the start of something: movement, momentum and acceleration.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/_2000xAUTO_crop_center-center_85_none/15596732/Tunel-raw-07.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "On Tunel Studio’s values, Svenšek details, “These five words helped us balance an expressive concept with the qualities Tunel needed to communicate. They guided how far we pushed the racing references and how we kept the overall identity clear, considered and appropriate for the studio. We created a high-end feel through generous empty space, transparency and layering. The layers add depth and give the identity a high-tech quality. Efficiency comes through in the curved typography, which creates a sense of flow, and the punchy green, which adds energy. Dark backgrounds bring a more serious tone, while the mechanical monospaced typeface suggests precision, stability and technical expertise.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-08.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The graphic system draws on the visual language of land transport, from car dashboard symbols and licence plates to road signs, racing stickers and the technical documentation placed on windscreens. A set of custom icons translates development terms into that language. The set includes icons for design, development and SEO, each with some form of border shape inspired by real road signs. “The risk with a concept this expressive is that it tips into style over substance,” Svenšek explains. “Tunel needed to feel high-end and creative, while also feeling like a team you’d trust with a fast, secure, business-critical website. The challenge was making those qualities reinforce each other. We felt that tension most in the icons. They needed to be inventive enough to express the limitless idea, while still communicating the development concepts they represented. Finding that balance between expression and function took longer than almost anything else in the project.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/_2000xAUTO_crop_center-center_85_none/15596735/Tunel-raw-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/_2000xAUTO_crop_center-center_85_none/15596744/Tunel-raw-10.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“Trustworthiness comes from consistency and attention to detail: how the typography, colours, icons and layouts work together,” Svenšek notes. The applications include business cards, a T-shirt, an Instagram feed, pitch decks, car wraps and keychains. “Each format can use as much or as little of the visual language as it needs, while retaining the same recognisable character,” Svenšek adds. Janjic expects the brand to work hardest “in the 30 seconds before anyone talks to us.” “That is where the identity earns its keep: the website, the decks, the case studies,” Janjic explains. “It carries the credibility so the work only has to confirm it. The car wrap is the part everyone loves. The proposal template is the part that pays rent.”"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-11.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-12.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": ".raw designed a set of racing helmets for its case study on the project, and Tunel Studio has since had them made for its team, along with jerseys to match."
+        }
+      ],
+      "caseStudyText": "Tunel Studio is a Webflow agency that designs, builds and optimises high-performance websites for tech companies. It’s the first Webflow Premium Partner in Bosnia and Herzegovina, with more than 85 projects behind it for clients across the UK, the US and the DACH region of Germany, Austria and Switzerland. Ljubljana-based branding and marketing studio .raw designed the agency’s identity, brand guidelines and website.\n\nTunel Studio’s five brand values are high-end, efficient, serious, limitless and trustworthy. Asked which of them mattered most going into the work with .raw, the agency’s CEO Nemanja Janjic tells us, “Trustworthy, without hesitation. The other four you can show. Trust has to be earned before anyone gives you the chance to show anything. We are a small team from Banja Luka asking companies in Munich, London and New York to hand over their most visible asset. The identity had to close that distance in seconds: serious enough that nobody asks where we are from, confident enough that nobody asks whether we can.”\n\n“We started with the name. Tunel means ‘tunnel’ in Bosnian, and a tunnel creates a direct route through difficult terrain,” explains .raw’s Design Lead Rob Svenšek. “That became a metaphor for what Tunel does for its clients: removing obstacles and improving the speed and performance of their websites. It also gave us a way to express transformation, from a complex route to a clearer path forward.” “A tunnel is where you go flat out,” Janjic notes, “and a wind tunnel is where performance gets proven, not claimed.”\n\n“We sell performance, so the brand had to be honest about it,” Janjic explains. “Every site we ship gets judged in milliseconds: load time, interaction, conversion. Racing is the one visual language where speed is not a metaphor; it is the entire point.” Inspired by racetrack layouts, the custom wordmark has curved forms and sharp terminals that connect it to the headline typeface, the pipe-like LD_TECHD by experimental type foundry T72T. The typeface’s industrial construction draws inspiration from road signage and automotive design. “The wordmark looks like it is accelerating while standing still,” Janjic notes. Optimo’s geometric sans serif Apax sets the body text, and the brand guidelines single out the racing-inspired form of its ‘S.’ The monospaced APK Praktikal, largely in uppercase, appears in annotations and interface details.\n\nLayouts use deep black backgrounds with off-white text and graphics. “Dark mode is familiar in the development world, so it kept Tunel connected to its sector while the rest of the identity pushed beyond its usual visual language,” Svenšek tells us. The accent green is a vivid tone used for emphasis. “Green worked on two levels. It feels at home in a tech setting, and it links directly to the traffic light within our automotive concept. It signals the start of something: movement, momentum and acceleration.”\n\nOn Tunel Studio’s values, Svenšek details, “These five words helped us balance an expressive concept with the qualities Tunel needed to communicate. They guided how far we pushed the racing references and how we kept the overall identity clear, considered and appropriate for the studio. We created a high-end feel through generous empty space, transparency and layering. The layers add depth and give the identity a high-tech quality. Efficiency comes through in the curved typography, which creates a sense of flow, and the punchy green, which adds energy. Dark backgrounds bring a more serious tone, while the mechanical monospaced typeface suggests precision, stability and technical expertise.”\n\nThe graphic system draws on the visual language of land transport, from car dashboard symbols and licence plates to road signs, racing stickers and the technical documentation placed on windscreens. A set of custom icons translates development terms into that language. The set includes icons for design, development and SEO, each with some form of border shape inspired by real road signs. “The risk with a concept this expressive is that it tips into style over substance,” Svenšek explains. “Tunel needed to feel high-end and creative, while also feeling like a team you’d trust with a fast, secure, business-critical website. The challenge was making those qualities reinforce each other. We felt that tension most in the icons. They needed to be inventive enough to express the limitless idea, while still communicating the development concepts they represented. Finding that balance between expression and function took longer than almost anything else in the project.”\n\n“Trustworthiness comes from consistency and attention to detail: how the typography, colours, icons and layouts work together,” Svenšek notes. The applications include business cards, a T-shirt, an Instagram feed, pitch decks, car wraps and keychains. “Each format can use as much or as little of the visual language as it needs, while retaining the same recognisable character,” Svenšek adds. Janjic expects the brand to work hardest “in the 30 seconds before anyone talks to us.” “That is where the identity earns its keep: the website, the decks, the case studies,” Janjic explains. “It carries the credibility so the work only has to confirm it. The car wrap is the part everyone loves. The proposal template is the part that pays rent.”\n\n.raw designed a set of racing helmets for its case study on the project, and Tunel Studio has since had them made for its team, along with jerseys to match.",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/_2000xAUTO_crop_center-center_85_none/15596707/Tunel-raw-01.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-02.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-03.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-04.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/_2000xAUTO_crop_center-center_85_none/15596720/Tunel-raw-05.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/_2000xAUTO_crop_center-center_85_none/15596723/Tunel-raw-06.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/_2000xAUTO_crop_center-center_85_none/15596732/Tunel-raw-07.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-08.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/_2000xAUTO_crop_center-center_85_none/15596735/Tunel-raw-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/_2000xAUTO_crop_center-center_85_none/15596744/Tunel-raw-10.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-11.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage/Tunel-raw-12.mp4"
+        }
+      ]
+    },
+    {
+      "canonicalUrl": "https://the-brandidentity.com/project/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up",
+      "titleOriginal": "How Studio zur Strassen built a pitch-ready brand for a fusion start-up",
+      "textOriginal": "Founded in March 2026 by Dr. Ana Koller and Jonathan Janssen, Starforge builds reactors for fusion energy – power generated by fusing atoms, the same process that powers the stars. Rather than building giant one-off reactors, the company plans to mass-produce small, modular ones, starting with its first product, Unit One. Ahead of its pre-seed funding round, Starforge brought in Munich-based Studio zur Strassen to shape the story it would tell investors and to design its identity.\n\nKoller and Janssen came to the studio as soon as they knew they were starting Starforge, with the thesis, roadmap, founding team and name in place. “But the company didn’t exist yet, and neither did the pitch deck we needed to raise the money to get it off the ground,” Koller tells us. The co-founders asked the studio for a narrative, an identity and a pitch deck. “Having worked at a VC, we knew how much those things matter in a funding round, so we put in our own money to commission the work,” she adds.",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/Starforge-Studio-zur-Strassen-01.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15596667/Starforge-Studio-zur-Strassen-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "Founded in March 2026 by Dr. Ana Koller and Jonathan Janssen, Starforge builds reactors for fusion energy – power generated by fusing atoms, the same process that powers the stars. Rather than building giant one-off reactors, the company plans to mass-produce small, modular ones, starting with its first product, Unit One. Ahead of its pre-seed funding round, Starforge brought in Munich-based Studio zur Strassen to shape the story it would tell investors and to design its identity."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15597227/Starforge-Studio-zur-Strassen-12.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Koller and Janssen came to the studio as soon as they knew they were starting Starforge, with the thesis, roadmap, founding team and name in place. “But the company didn’t exist yet, and neither did the pitch deck we needed to raise the money to get it off the ground,” Koller tells us. The co-founders asked the studio for a narrative, an identity and a pitch deck. “Having worked at a VC, we knew how much those things matter in a funding round, so we put in our own money to commission the work,” she adds."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15596669/Starforge-Studio-zur-Strassen-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15596671/Starforge-Studio-zur-Strassen-04.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“First, we needed help turning a complex idea into a clear story, one we could tell investors but also future employees, partners and everyone else we need on board,” Koller explains of the decision to build the brand before the round. “Second, we believe a visual brand helps enormously with identification inside the company. It sets the tone and the ambition. When your story and identity are precise and made with care, they remind you every day of the company you want to be.” The feedback on the pitch deck and on the video that announced the pre-seed round has been “amazing,” in Koller’s words. Next, the identity will be used across a fully built website, employer branding as the team grows and future funding rounds."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/Starforge-Studio-zur-Strassen-05.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“It was one of those moments where we were in awe of the technology, but just as much of Ana’s ability to explain a very complex physics and engineering process in the simplest words,” Creative Director Yannick zur Strassen tells us of sitting down with Koller and Janssen to go through how they wanted to pitch the idea to investors. With the founders’ story already in place, the studio sharpened it around industrialisation and modularity, and turned it into a tone of voice and a visual story built on one point, which zur Strassen sums up as “the physics is solved, and making fusion a viable energy source is now an engineering challenge. That’s why the identity stays away from glowing plasma imagery and looks like an industrial company.” For inspiration, the studio looked back to the 1960s, “a decade when engineering solved world-changing problems,” he adds, from the Apollo moon missions to the Shinkansen high-speed railway and the first communication satellites."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/Starforge-Studio-zur-Strassen-07.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Modularity came first, and the studio made it “the hero of the visual story” before there was a mark. While experimenting with the logo, the team found that the letters ‘S’ and ‘F’ could be built from the same modular parts, and that “the white space between them forms an abstract version of the fusion process: two particles colliding, merging and releasing energy at the core,” zur Strassen notes. “The mark’s geometry became the grid, and the grid became the system everything else is built on. Luckily, the client was as excited about the discovery as we were.” The same white space forms a four-point star, in keeping with the Starforge name."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/Starforge-Studio-zur-Strassen-14.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Motion started with the logo, too. “We wanted to capture the moment of collision through a horizontal movement that feels serene and natural rather than explosive,” zur Strassen details. Across the wider system, motion is the “fluid counterpart” to an industrial identity, with modules sliding into place on the grid “like components being assembled.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15596681/Starforge-Studio-zur-Strassen-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15596683/Starforge-Studio-zur-Strassen-10.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“FK Grotesk is a mechanical, constructed sans serif that still feels approachable. We paired it with the much more functional and less approachable NB Grotesk in its 35M weight, because we wanted tension between the two. The thin strokes and very constructed letterforms reminded us of the early technical drawings the Starforge team shared with us,” zur Strassen explains of the typography. The identity extends to signage and wayfinding, where icons and bespoke numerals are built from the same shapes and grid as the logo. “We liked the idea of big, bold iconography next to the delicate type. That contrast runs through the whole identity, mirroring the heavy machines on the outside and the precise physical process happening inside them.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15596675/Starforge-Studio-zur-Strassen-06.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The palette formed around yellow, after the studio learned that the glow inside a reactor is closer to yellow than its usual portrayals suggest. Greys inspired by metals used in the process, such as steel, aluminium and tungsten, represent the engineering side, and a brown sits alongside them. “The brown was more of a wild shot. We can’t fully rationalise it, other than that we wanted a colour that felt unexpected and broke the pattern of an otherwise industrial palette,” zur Strassen tells us."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/Starforge-Studio-zur-Strassen-02.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "With Starforge’s first prototype underway, the studio’s visuals of the reactor combine technical drawings, 3D models staged with the help of AI, X-ray versions of those models, open-source imagery and abstract simulations of how particles behave inside the reactor. “The main reason for the mix is that we didn’t want to pretend something exists that doesn’t yet: a working reactor,” zur Strassen concludes."
+        }
+      ],
+      "caseStudyText": "Founded in March 2026 by Dr. Ana Koller and Jonathan Janssen, Starforge builds reactors for fusion energy – power generated by fusing atoms, the same process that powers the stars. Rather than building giant one-off reactors, the company plans to mass-produce small, modular ones, starting with its first product, Unit One. Ahead of its pre-seed funding round, Starforge brought in Munich-based Studio zur Strassen to shape the story it would tell investors and to design its identity.\n\nKoller and Janssen came to the studio as soon as they knew they were starting Starforge, with the thesis, roadmap, founding team and name in place. “But the company didn’t exist yet, and neither did the pitch deck we needed to raise the money to get it off the ground,” Koller tells us. The co-founders asked the studio for a narrative, an identity and a pitch deck. “Having worked at a VC, we knew how much those things matter in a funding round, so we put in our own money to commission the work,” she adds.\n\n“First, we needed help turning a complex idea into a clear story, one we could tell investors but also future employees, partners and everyone else we need on board,” Koller explains of the decision to build the brand before the round. “Second, we believe a visual brand helps enormously with identification inside the company. It sets the tone and the ambition. When your story and identity are precise and made with care, they remind you every day of the company you want to be.” The feedback on the pitch deck and on the video that announced the pre-seed round has been “amazing,” in Koller’s words. Next, the identity will be used across a fully built website, employer branding as the team grows and future funding rounds.\n\n“It was one of those moments where we were in awe of the technology, but just as much of Ana’s ability to explain a very complex physics and engineering process in the simplest words,” Creative Director Yannick zur Strassen tells us of sitting down with Koller and Janssen to go through how they wanted to pitch the idea to investors. With the founders’ story already in place, the studio sharpened it around industrialisation and modularity, and turned it into a tone of voice and a visual story built on one point, which zur Strassen sums up as “the physics is solved, and making fusion a viable energy source is now an engineering challenge. That’s why the identity stays away from glowing plasma imagery and looks like an industrial company.” For inspiration, the studio looked back to the 1960s, “a decade when engineering solved world-changing problems,” he adds, from the Apollo moon missions to the Shinkansen high-speed railway and the first communication satellites.\n\nModularity came first, and the studio made it “the hero of the visual story” before there was a mark. While experimenting with the logo, the team found that the letters ‘S’ and ‘F’ could be built from the same modular parts, and that “the white space between them forms an abstract version of the fusion process: two particles colliding, merging and releasing energy at the core,” zur Strassen notes. “The mark’s geometry became the grid, and the grid became the system everything else is built on. Luckily, the client was as excited about the discovery as we were.” The same white space forms a four-point star, in keeping with the Starforge name.\n\nMotion started with the logo, too. “We wanted to capture the moment of collision through a horizontal movement that feels serene and natural rather than explosive,” zur Strassen details. Across the wider system, motion is the “fluid counterpart” to an industrial identity, with modules sliding into place on the grid “like components being assembled.”\n\n“FK Grotesk is a mechanical, constructed sans serif that still feels approachable. We paired it with the much more functional and less approachable NB Grotesk in its 35M weight, because we wanted tension between the two. The thin strokes and very constructed letterforms reminded us of the early technical drawings the Starforge team shared with us,” zur Strassen explains of the typography. The identity extends to signage and wayfinding, where icons and bespoke numerals are built from the same shapes and grid as the logo. “We liked the idea of big, bold iconography next to the delicate type. That contrast runs through the whole identity, mirroring the heavy machines on the outside and the precise physical process happening inside them.”\n\nThe palette formed around yellow, after the studio learned that the glow inside a reactor is closer to yellow than its usual portrayals suggest. Greys inspired by metals used in the process, such as steel, aluminium and tungsten, represent the engineering side, and a brown sits alongside them. “The brown was more of a wild shot. We can’t fully rationalise it, other than that we wanted a colour that felt unexpected and broke the pattern of an otherwise industrial palette,” zur Strassen tells us.\n\nWith Starforge’s first prototype underway, the studio’s visuals of the reactor combine technical drawings, 3D models staged with the help of AI, X-ray versions of those models, open-source imagery and abstract simulations of how particles behave inside the reactor. “The main reason for the mix is that we didn’t want to pretend something exists that doesn’t yet: a working reactor,” zur Strassen concludes.",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15596667/Starforge-Studio-zur-Strassen-01.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15597227/Starforge-Studio-zur-Strassen-12.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15596669/Starforge-Studio-zur-Strassen-03.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15596671/Starforge-Studio-zur-Strassen-04.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/Starforge-Studio-zur-Strassen-05.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/Starforge-Studio-zur-Strassen-07.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/Starforge-Studio-zur-Strassen-14.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15596681/Starforge-Studio-zur-Strassen-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15596683/Starforge-Studio-zur-Strassen-10.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/_2000xAUTO_crop_center-center_85_none/15596675/Starforge-Studio-zur-Strassen-06.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/how-studio-zur-strassen-built-a-pitch-ready-brand-for-a-fusion-start-up/Starforge-Studio-zur-Strassen-02.mp4"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/fieldio-creates-quantum-compass-a-touchscreen-experience-for-ibm",
       "titleOriginal": "FIELD.IO creates Quantum Compass, a touchscreen experience for IBM",
       "textOriginal": "IBM commissioned London and Berlin-based design and innovation practice FIELD.IO to help business leaders see how quantum computing could relate to their own challenges. The result, Quantum Compass, turns complex research into a starting point for conversation. Building on its earlier work designing the identity and brand system for IBM Quantum, IBM’s quantum computing department, the practice took the project from concept and system architecture through interface design and development.\n\nQuantum Compass is a self-contained touchscreen experience, designed to sit beside a quantum computer and presented at Quantum World Congress 2026 in Maryland, US. It recommends three case studies to each visitor from quantum work already underway with IBM and its collaborators. Visitors explore it at their own pace, moving from onboarding through the case studies to interactive content.",
@@ -4312,317 +4622,6 @@ const snapshot={
         {
           "type": "iframe",
           "url": "https://player.vimeo.com/video/1245869601?autoplay=0&loop=1&autopause=1&dnt=1"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture",
-      "titleOriginal": "Fix Studio",
-      "textOriginal": "Instituto de Observación Colectiva (IOC) is an initiative that artist Christopher Gregory-Rivera founded in 2026 to support photography engaging with the histories of Puerto Rico and its diaspora, through fellowships, mentorship, workshops and public programming. Its first grant and mentorship programme is titled Counter Histories: Puerto Rico. Brooklyn-based Fix Studio , which had worked with Gregory-Rivera before, came on board from the start to create IOC’s identity and website. “While I had a strong idea of what the mission was, I did not have a clear idea of what that looked like,” Gregory-Rivera tells us.\n\n“We started with the question of what an archive of Puerto Rican and Caribbean culture looks like,” explains Fix Studio’s Co-founder & Design Director, Alejandro Torres Viera. He points to the austere institutional treatment normally associated with an archive. “We were interested in the tension between that and the vibrancy of Puerto Rico’s visual culture. The archive has never been a neutral space, and a lot of our past work with Chris has been about questioning its claim to absolute truth.”",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15586836.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/IOC-Fix-Studio-01-v3.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "Instituto de Observación Colectiva (IOC) is an initiative that artist Christopher Gregory-Rivera founded in 2026 to support photography engaging with the histories of Puerto Rico and its diaspora, through fellowships, mentorship, workshops and public programming. Its first grant and mentorship programme is titled Counter Histories: Puerto Rico. Brooklyn-based Fix Studio , which had worked with Gregory-Rivera before, came on board from the start to create IOC’s identity and website. “While I had a strong idea of what the mission was, I did not have a clear idea of what that looked like,” Gregory-Rivera tells us."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/_2000xAUTO_crop_center-center_85_none/15586840/IOC-Fix-Studio-02.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/_2000xAUTO_crop_center-center_85_none/15586839/IOC-Fix-Studio-03.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“We started with the question of what an archive of Puerto Rican and Caribbean culture looks like,” explains Fix Studio’s Co-founder & Design Director, Alejandro Torres Viera. He points to the austere institutional treatment normally associated with an archive. “We were interested in the tension between that and the vibrancy of Puerto Rico’s visual culture. The archive has never been a neutral space, and a lot of our past work with Chris has been about questioning its claim to absolute truth.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/_2000xAUTO_crop_center-center_85_none/15586838/IOC-Fix-Studio-04.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Instituto de Observación Colectiva is a long name, so Fix Studio built the mark from the acronym, IOC. In English, the name translates as ‘Collective Observation Institute.’ “We opted for interlocking letters because they read immediately as ‘together’ and represent the interdependence of every participant in this process,” Torres Viera explains. The interlocking ‘O’ and ‘C’ resemble an infinity symbol, which Torres Viera ties to “the never-ending, iterative practice and constant evolution behind IOC’s mission.” A ligature joins the ‘I’ to the other two letters. Fix Studio drew the ligature so that the ‘I’ still looks like an ‘I’ rather than a lowercase ‘r,’ and matched it to FK Roman Standard, the serif typeface that the mark started from."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/IOC-Fix-Studio-05.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "FK Roman Standard reimagines Times New Roman as a neutral serif, and was drawn with vertical metrics that match FK Grotesk Neue, a neo-grotesque sans serif, so the two pair naturally. “We wanted the type choices to feel institutional, so from very early on we knew we needed a sans and serif pairing that could stay out of the way and support the photography, or take centre stage when needed,” Torres Viera tells us. “The IOC identity hinges on the tension between neutrality and the idiosyncrasies of visual culture in Puerto Rico and the Caribbean, and these two typefaces hold that tension well.” FK Roman Standard is the base for the mark, body copy and longer texts, and FK Grotesk Neue handles the titles, wayfinding and captions. “It feels ‘neutral’ and ‘Swiss’ at a glance, but on closer inspection it has a particular approach to its forms that gives it real character,” Torres Viera adds of the sans serif."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/_2000xAUTO_crop_center-center_85_none/15586837/IOC-Fix-Studio-07.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/IOC-Fix-Studio-06-v3.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Fix Studio needed a graphic gesture that confronts the traditional idea of an archive yet “still feels like it belongs in the institutional world,” Torres Viera notes. “Concrete poetry felt like a natural way in. I’ve always been drawn to how expressive it can be in spite of the restrictions of the typewriter. In many ways, it’s like living in the Caribbean: you gotta do a lot with less; you gotta be resourceful.” Fix Studio built playful typographic compositions in which words break out of the grid. On the website, as the reader scrolls through IOC’s mission, the text breaks away and forms the Caribbean archipelago. “We try not to be too prescriptive about when to use the gesture; this felt like the perfect moment,” Torres Viera details, adding of the launch: “With no cohort selected yet, we had very few images to work with, which pushed us to let the typography carry more of the expression.” Most of those images come from Gregory-Rivera’s own body of work, and as IOC completes fellowship cycles and programming, the imagery will become a rotating archive of work IOC has supported and work it is aligned with. “These interventions work as visual gestures reminding us that the visual culture of Puerto Rico and the region can never be fully contained within a grid, an index, or a fixed category,” Torres Viera adds."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/IOC-Fix-Studio-08.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Drawing on the way an archive is organised, Fix Studio proposed a navigation for IOC’s website that nests categories inside one another so that the hierarchies and relationships between them are visible. In simplified form, the same nesting can also be applied to poster headers and social posts. Torres Viera sees this nested system as the counterpoint to the concrete poetry compositions."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/_2000xAUTO_crop_center-center_85_none/15587558/IOC-Fix-Studio-11.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Fix Studio began with a brighter palette, drawn from the vibrant colours of Caribbean culture and everyday life in Puerto Rico. “We quickly realised it needed to be pared back so it wouldn’t compete with the imagery,” Torres Viera notes. The palette is mainly off-white and off-black, with complementary pastel blue, green, yellow and red used as accents or where there is no photography. On social media, the background colour changes depending on whether a post is in Spanish or English."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/IOC-Fix-Studio-11.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/IOC-Fix-Studio-10-v2.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“It’s a brand system in motion: a set of ‘rules’ we’ll keep testing and revising as the identity gets used,” Torres Viera concludes. “Our close relationship with Chris gives us room to evolve it in a way that most client work doesn’t allow.”"
-        }
-      ],
-      "caseStudyText": "Instituto de Observación Colectiva (IOC) is an initiative that artist Christopher Gregory-Rivera founded in 2026 to support photography engaging with the histories of Puerto Rico and its diaspora, through fellowships, mentorship, workshops and public programming. Its first grant and mentorship programme is titled Counter Histories: Puerto Rico. Brooklyn-based Fix Studio , which had worked with Gregory-Rivera before, came on board from the start to create IOC’s identity and website. “While I had a strong idea of what the mission was, I did not have a clear idea of what that looked like,” Gregory-Rivera tells us.\n\n“We started with the question of what an archive of Puerto Rican and Caribbean culture looks like,” explains Fix Studio’s Co-founder & Design Director, Alejandro Torres Viera. He points to the austere institutional treatment normally associated with an archive. “We were interested in the tension between that and the vibrancy of Puerto Rico’s visual culture. The archive has never been a neutral space, and a lot of our past work with Chris has been about questioning its claim to absolute truth.”\n\nInstituto de Observación Colectiva is a long name, so Fix Studio built the mark from the acronym, IOC. In English, the name translates as ‘Collective Observation Institute.’ “We opted for interlocking letters because they read immediately as ‘together’ and represent the interdependence of every participant in this process,” Torres Viera explains. The interlocking ‘O’ and ‘C’ resemble an infinity symbol, which Torres Viera ties to “the never-ending, iterative practice and constant evolution behind IOC’s mission.” A ligature joins the ‘I’ to the other two letters. Fix Studio drew the ligature so that the ‘I’ still looks like an ‘I’ rather than a lowercase ‘r,’ and matched it to FK Roman Standard, the serif typeface that the mark started from.\n\nFK Roman Standard reimagines Times New Roman as a neutral serif, and was drawn with vertical metrics that match FK Grotesk Neue, a neo-grotesque sans serif, so the two pair naturally. “We wanted the type choices to feel institutional, so from very early on we knew we needed a sans and serif pairing that could stay out of the way and support the photography, or take centre stage when needed,” Torres Viera tells us. “The IOC identity hinges on the tension between neutrality and the idiosyncrasies of visual culture in Puerto Rico and the Caribbean, and these two typefaces hold that tension well.” FK Roman Standard is the base for the mark, body copy and longer texts, and FK Grotesk Neue handles the titles, wayfinding and captions. “It feels ‘neutral’ and ‘Swiss’ at a glance, but on closer inspection it has a particular approach to its forms that gives it real character,” Torres Viera adds of the sans serif.\n\nFix Studio needed a graphic gesture that confronts the traditional idea of an archive yet “still feels like it belongs in the institutional world,” Torres Viera notes. “Concrete poetry felt like a natural way in. I’ve always been drawn to how expressive it can be in spite of the restrictions of the typewriter. In many ways, it’s like living in the Caribbean: you gotta do a lot with less; you gotta be resourceful.” Fix Studio built playful typographic compositions in which words break out of the grid. On the website, as the reader scrolls through IOC’s mission, the text breaks away and forms the Caribbean archipelago. “We try not to be too prescriptive about when to use the gesture; this felt like the perfect moment,” Torres Viera details, adding of the launch: “With no cohort selected yet, we had very few images to work with, which pushed us to let the typography carry more of the expression.” Most of those images come from Gregory-Rivera’s own body of work, and as IOC completes fellowship cycles and programming, the imagery will become a rotating archive of work IOC has supported and work it is aligned with. “These interventions work as visual gestures reminding us that the visual culture of Puerto Rico and the region can never be fully contained within a grid, an index, or a fixed category,” Torres Viera adds.\n\nDrawing on the way an archive is organised, Fix Studio proposed a navigation for IOC’s website that nests categories inside one another so that the hierarchies and relationships between them are visible. In simplified form, the same nesting can also be applied to poster headers and social posts. Torres Viera sees this nested system as the counterpoint to the concrete poetry compositions.\n\nFix Studio began with a brighter palette, drawn from the vibrant colours of Caribbean culture and everyday life in Puerto Rico. “We quickly realised it needed to be pared back so it wouldn’t compete with the imagery,” Torres Viera notes. The palette is mainly off-white and off-black, with complementary pastel blue, green, yellow and red used as accents or where there is no photography. On social media, the background colour changes depending on whether a post is in Spanish or English.\n\n“It’s a brand system in motion: a set of ‘rules’ we’ll keep testing and revising as the identity gets used,” Torres Viera concludes. “Our close relationship with Chris gives us room to evolve it in a way that most client work doesn’t allow.”",
-      "caseStudyMedia": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/IOC-Fix-Studio-01-v3.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/_2000xAUTO_crop_center-center_85_none/15586840/IOC-Fix-Studio-02.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/_2000xAUTO_crop_center-center_85_none/15586839/IOC-Fix-Studio-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/_2000xAUTO_crop_center-center_85_none/15586838/IOC-Fix-Studio-04.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/IOC-Fix-Studio-05.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/_2000xAUTO_crop_center-center_85_none/15586837/IOC-Fix-Studio-07.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/IOC-Fix-Studio-06-v3.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/IOC-Fix-Studio-08.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/_2000xAUTO_crop_center-center_85_none/15587558/IOC-Fix-Studio-11.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/IOC-Fix-Studio-11.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/fix-studios-identity-asks-how-to-archive-puerto-rican-visual-culture/IOC-Fix-Studio-10-v2.mp4"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/how-the-neuehaus-identity-became-a-platform-for-its-members-work",
-      "titleOriginal": "How the NeueHaus identity became a platform for its members’ work",
-      "textOriginal": "NeueHaus is a membership-based network of creative professionals from the design and technology world, positioned as the “new creative guild.” Informed by the ideas and feedback of its members, the Büro – the studio behind the platform – relaunched NeueHaus ’ identity across the website, app, social media and brand artefacts. The core team bringing it to life included Co-founder Alessandro Amato on design, motion and creative engineering, Co-founder Lena Pia Hammerstingl on creative direction and NeueHaus member Tom Mussak on art direction and design.\n\n“Our identity is meant to enable our members as a platform: it’s opinionated, but only to a point, allowing projects and different aesthetics from our members to shine,” Amato tells us. “The whole identity was deeply inspired by our members’ work and the feedback they shared with us throughout this journey.”",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15588280.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/NeueHaus-NeueHaus-00-v2.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "NeueHaus is a membership-based network of creative professionals from the design and technology world, positioned as the “new creative guild.” Informed by the ideas and feedback of its members, the Büro – the studio behind the platform – relaunched NeueHaus ’ identity across the website, app, social media and brand artefacts. The core team bringing it to life included Co-founder Alessandro Amato on design, motion and creative engineering, Co-founder Lena Pia Hammerstingl on creative direction and NeueHaus member Tom Mussak on art direction and design."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/NeueHaus-NeueHaus-24-v2.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“Our identity is meant to enable our members as a platform: it’s opinionated, but only to a point, allowing projects and different aesthetics from our members to shine,” Amato tells us. “The whole identity was deeply inspired by our members’ work and the feedback they shared with us throughout this journey.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15586825/NeueHaus-NeueHaus-05.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/NeueHaus-NeueHaus-04.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "NeueHaus was built for the people that the team calls ‘The Externals’ – teams or independent freelancers who come in, solve a problem and move on. A case study that the Büro published on the relaunch introduces them through Mr Wolfe, the Pulp Fiction character whom Amato has always seen as “the embodiment of a freelancer.” Looking further into the origins of independent work, Amato and Hammerstingl drew on Italian and German roots, studying how Bauhaus and the guilds of Florence “created platforms for independent talents to thrive.” In the team’s account, the guild of Medici and Speziali, Florence’s physicians and apothecaries, was home to Andrea Verrocchio’s workshop, which paved the way for Sandro Botticelli and Leonardo da Vinci. Among the values that the guilds promoted, and that Walter Gropius later used as the foundation of Bauhaus, was “allowing workshops to pursue their individual brands and products.” Bauhaus’ influence on NeueHaus, Amato writes, “has less to do with design and more with how we think about business, our brand and how we enable our members to build their own identities within NeueHaus, using the network as a platform. That’s what we call a platform identity.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15588284/NeueHaus-NeueHaus-25.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15587944/NeueHaus-NeueHaus-21.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "NeueHaus’ mark “is not exactly a logo, but more of a code, a symbol that signifies belonging,” Amato explains. Mussak, who designed it, “was obsessing over a ‘logo you can type’ concept for some time,” Amato tells us. “When he drew ‘NH’ in these unusual characters and started stretching and compressing them, we knew that was it.” Members are free to use the mark to “signal they’re part of our network,” Amato says, “as long as they keep the characters. We love seeing how they use it in comments or posts about their work or our events.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15587948/NeueHaus-NeueHaus-22.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15587389/NeueHaus-NeueHaus-15.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The primary typeface is LL Bradford, a serif designed by Laurenz Brunner for Lineto, chosen for its “inherent authoritativeness.” “Its regular looks institutional like an encyclopedia, but its quirky glyphs and italics give it the crafty appeal that signals independence,” Amato notes. Settling Bradford and the mark “unlocked the rest of the brand.” The team then turned to “making it a dynamic, fluid identity that can work with several different visuals and colours, opinionated enough to be recognisable but not too much to overshadow the diverse creative work happening inside NeueHaus,” he continues."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15586819/NeueHaus-NeueHaus-09.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/NeueHaus-NeueHaus-10.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The secondary typeface, used mostly in Light for interface elements such as buttons, inputs, member profile snippets and tags, is ABC Favorit, a sans serif from Dinamo whose “geometric yet quirky characters blend perfectly with Bradford’s authority. It’s especially useful for balancing the app UI,” Amato explains. The UI system is built from boxes that resize to fit the text that they hold."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/NeueHaus-NeueHaus-02.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/NeueHaus-NeueHaus-13.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Spring-based transitions, morphing boxes and subtle fades tie the website and app to NeueHaus’ editorial content. Amato developed the motion principles directly in code, using Anime.js, before they were adopted more widely in the identity. “I prefer using spring physics as they allow you to build more interesting and natural movements than predictable easings. I also see motion more as infrastructure rather than pure embellishment.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15588285/NeueHaus-NeueHaus-26.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15588286/NeueHaus-NeueHaus-27.webp"
-        }
-      ],
-      "caseStudyText": "NeueHaus is a membership-based network of creative professionals from the design and technology world, positioned as the “new creative guild.” Informed by the ideas and feedback of its members, the Büro – the studio behind the platform – relaunched NeueHaus ’ identity across the website, app, social media and brand artefacts. The core team bringing it to life included Co-founder Alessandro Amato on design, motion and creative engineering, Co-founder Lena Pia Hammerstingl on creative direction and NeueHaus member Tom Mussak on art direction and design.\n\n“Our identity is meant to enable our members as a platform: it’s opinionated, but only to a point, allowing projects and different aesthetics from our members to shine,” Amato tells us. “The whole identity was deeply inspired by our members’ work and the feedback they shared with us throughout this journey.”\n\nNeueHaus was built for the people that the team calls ‘The Externals’ – teams or independent freelancers who come in, solve a problem and move on. A case study that the Büro published on the relaunch introduces them through Mr Wolfe, the Pulp Fiction character whom Amato has always seen as “the embodiment of a freelancer.” Looking further into the origins of independent work, Amato and Hammerstingl drew on Italian and German roots, studying how Bauhaus and the guilds of Florence “created platforms for independent talents to thrive.” In the team’s account, the guild of Medici and Speziali, Florence’s physicians and apothecaries, was home to Andrea Verrocchio’s workshop, which paved the way for Sandro Botticelli and Leonardo da Vinci. Among the values that the guilds promoted, and that Walter Gropius later used as the foundation of Bauhaus, was “allowing workshops to pursue their individual brands and products.” Bauhaus’ influence on NeueHaus, Amato writes, “has less to do with design and more with how we think about business, our brand and how we enable our members to build their own identities within NeueHaus, using the network as a platform. That’s what we call a platform identity.”\n\nNeueHaus’ mark “is not exactly a logo, but more of a code, a symbol that signifies belonging,” Amato explains. Mussak, who designed it, “was obsessing over a ‘logo you can type’ concept for some time,” Amato tells us. “When he drew ‘NH’ in these unusual characters and started stretching and compressing them, we knew that was it.” Members are free to use the mark to “signal they’re part of our network,” Amato says, “as long as they keep the characters. We love seeing how they use it in comments or posts about their work or our events.”\n\nThe primary typeface is LL Bradford, a serif designed by Laurenz Brunner for Lineto, chosen for its “inherent authoritativeness.” “Its regular looks institutional like an encyclopedia, but its quirky glyphs and italics give it the crafty appeal that signals independence,” Amato notes. Settling Bradford and the mark “unlocked the rest of the brand.” The team then turned to “making it a dynamic, fluid identity that can work with several different visuals and colours, opinionated enough to be recognisable but not too much to overshadow the diverse creative work happening inside NeueHaus,” he continues.\n\nThe secondary typeface, used mostly in Light for interface elements such as buttons, inputs, member profile snippets and tags, is ABC Favorit, a sans serif from Dinamo whose “geometric yet quirky characters blend perfectly with Bradford’s authority. It’s especially useful for balancing the app UI,” Amato explains. The UI system is built from boxes that resize to fit the text that they hold.\n\nSpring-based transitions, morphing boxes and subtle fades tie the website and app to NeueHaus’ editorial content. Amato developed the motion principles directly in code, using Anime.js, before they were adopted more widely in the identity. “I prefer using spring physics as they allow you to build more interesting and natural movements than predictable easings. I also see motion more as infrastructure rather than pure embellishment.”",
-      "caseStudyMedia": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/NeueHaus-NeueHaus-00-v2.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/NeueHaus-NeueHaus-24-v2.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15586825/NeueHaus-NeueHaus-05.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/NeueHaus-NeueHaus-04.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15588284/NeueHaus-NeueHaus-25.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15587944/NeueHaus-NeueHaus-21.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15587948/NeueHaus-NeueHaus-22.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15587389/NeueHaus-NeueHaus-15.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15586819/NeueHaus-NeueHaus-09.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/NeueHaus-NeueHaus-10.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/NeueHaus-NeueHaus-02.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/NeueHaus-NeueHaus-13.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15588285/NeueHaus-NeueHaus-26.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-the-neuehaus-identity-became-a-platform-for-its-members-work/_2000xAUTO_crop_center-center_85_none/15588286/NeueHaus-NeueHaus-27.webp"
         }
       ]
     }
