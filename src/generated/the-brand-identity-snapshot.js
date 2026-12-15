@@ -7,6 +7,131 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet",
+      "titleOriginal": "Unfound takes oral-health brand Thredy out of the bathroom cabinet",
+      "textOriginal": "Thredy , an oral-health brand, launched in December 2026 with flossers made from 100% recycled material and coconut-oil thread. Co-founder Shane Stewart recalls meeting Unfound Studio ’s Founder & Creative Director Jay Topham over a catch-up coffee: “Within the first few minutes, I told him, ‘I’m working on something…’ Before I even said what it was, he said, ‘I’m in.’” The London-based design studio went on to create the strategy and positioning, visual and verbal identity, brand voice, art direction, photography, packaging and website.\n\nMost dentists recommend flossing daily, yet only 30% of adults floss. “Thredy came to us wanting to make flossing cool,” Topham explains. “For us, the bigger job was making a brand that encourages people to actually floss. There’s always something in your teeth, so we looked at where that actually happens – over good food, with friends, out and about – and built the brand around those moments.” Unfound took its cues from lifestyle. “Rather than a laborious activity before bed, Thredy is designed like a toothpick after dinner, or a freshen-up before a big meeting. This meant aligning with foodies, the morning pastry or pizza after work,” he adds.",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/Thredy-Unfound-Studio-01.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15597944/Thredy-Unfound-Studio-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "Thredy , an oral-health brand, launched in December 2026 with flossers made from 100% recycled material and coconut-oil thread. Co-founder Shane Stewart recalls meeting Unfound Studio ’s Founder & Creative Director Jay Topham over a catch-up coffee: “Within the first few minutes, I told him, ‘I’m working on something…’ Before I even said what it was, he said, ‘I’m in.’” The London-based design studio went on to create the strategy and positioning, visual and verbal identity, brand voice, art direction, photography, packaging and website."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/Thredy-Unfound-Studio-04.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Most dentists recommend flossing daily, yet only 30% of adults floss. “Thredy came to us wanting to make flossing cool,” Topham explains. “For us, the bigger job was making a brand that encourages people to actually floss. There’s always something in your teeth, so we looked at where that actually happens – over good food, with friends, out and about – and built the brand around those moments.” Unfound took its cues from lifestyle. “Rather than a laborious activity before bed, Thredy is designed like a toothpick after dinner, or a freshen-up before a big meeting. This meant aligning with foodies, the morning pastry or pizza after work,” he adds."
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Thredy’s flossers are bright pink. “I always wanted the flosser to stand out, hence the pink, but we didn’t want the brand to be only pink,” Stewart notes. Unfound balanced the pink with plenty of white space. “We had to work to bring restraint into the brand, so that Thredy didn’t feel trend-driven but could still fight for attention on busy shelves,” Topham details."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15597953/Thredy-Unfound-Studio-10.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15597946/Thredy-Unfound-Studio-03.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“The wordmark uses an edited type that we added subtle imperfections to in order to create a more playful feel, supported by a hand-drawn star,” Topham reveals. The star represents the glisten of freshly cleaned teeth and nods to the sparkling smiles of vintage cinema and advertising. It appears over images, between people’s teeth and occasionally on the wordmark. “We didn’t want a traditional icon x wordmark lockup, so we shared multiple variations of the logo that the brand could use to test and learn, as they figure out exactly how Thredy shows up in people’s lives,” he adds. The typefaces are Vercel’s Geist, a sans serif, and its monospaced companion Geist Mono. Their “simplicity counteracts the brand’s bold use of pink, the attitudinal tone of voice and art direction that is full of life,” he tells us. Geist Mono sets the detail-focused copy on oral health and the microbiome."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/Thredy-Unfound-Studio-13.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "For the verbal identity, Unfound created a tone-of-voice framework and the messaging for Thredy’s website and products. “We played with the idea of joy for a while, the notion that clean teeth make you want to smile. But to land a brand of stand-out self-care, we needed more substance than polished surface-level smiles,” Topham notes. “Thredy needed a confident opinion; ‘Live life without your mouth shut’ is a line to capture that attitude. It provokes a rebellious spirit that encourages people to stand out, floss in public without hesitation but also understanding why flossing is so important for their oral health.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15597949/Thredy-Unfound-Studio-06.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15597952/Thredy-Unfound-Studio-09.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Topham pitched the matchbox-style case that holds Thredy’s 30 flossers, and Unfound developed the pack through to print-ready production. “Current flosser pouches are designed to live in the cabinet, but Thredy is destined to live outside of the bathroom. The matchbox format encourages sharing, and came from our research into restaurants, work bags and all the everyday moments we wanted Thredy to show up in,” he explains. “We used an off-white stock to provide a mature feel, but added a spot gloss to the pink so that it would pop whenever we use it.” For Stewart, “the packaging allows the flossers to do the talking once the box is open, while the box finds itself a timeless design that can sit next to your premium everyday products such as Aesop and Apple.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15598002/Thredy-Unfound-Studio-14.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15597955/Thredy-Unfound-Studio-12.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Shot on pink backdrops with a candid feel, the photography shows people flossing around food, in company. Unfound also made stop-motion sequences of the packs stacking for Thredy’s Instagram and TikTok. “Throughout the brand, we have leant into imperfections and distinctly human moments, which meant Thredy felt more suited to grainy stop motion with lens flashes, rather than slow pans and glossy CGI,” Topham concludes."
+        }
+      ],
+      "caseStudyText": "Thredy , an oral-health brand, launched in December 2026 with flossers made from 100% recycled material and coconut-oil thread. Co-founder Shane Stewart recalls meeting Unfound Studio ’s Founder & Creative Director Jay Topham over a catch-up coffee: “Within the first few minutes, I told him, ‘I’m working on something…’ Before I even said what it was, he said, ‘I’m in.’” The London-based design studio went on to create the strategy and positioning, visual and verbal identity, brand voice, art direction, photography, packaging and website.\n\nMost dentists recommend flossing daily, yet only 30% of adults floss. “Thredy came to us wanting to make flossing cool,” Topham explains. “For us, the bigger job was making a brand that encourages people to actually floss. There’s always something in your teeth, so we looked at where that actually happens – over good food, with friends, out and about – and built the brand around those moments.” Unfound took its cues from lifestyle. “Rather than a laborious activity before bed, Thredy is designed like a toothpick after dinner, or a freshen-up before a big meeting. This meant aligning with foodies, the morning pastry or pizza after work,” he adds.\n\nThredy’s flossers are bright pink. “I always wanted the flosser to stand out, hence the pink, but we didn’t want the brand to be only pink,” Stewart notes. Unfound balanced the pink with plenty of white space. “We had to work to bring restraint into the brand, so that Thredy didn’t feel trend-driven but could still fight for attention on busy shelves,” Topham details.\n\n“The wordmark uses an edited type that we added subtle imperfections to in order to create a more playful feel, supported by a hand-drawn star,” Topham reveals. The star represents the glisten of freshly cleaned teeth and nods to the sparkling smiles of vintage cinema and advertising. It appears over images, between people’s teeth and occasionally on the wordmark. “We didn’t want a traditional icon x wordmark lockup, so we shared multiple variations of the logo that the brand could use to test and learn, as they figure out exactly how Thredy shows up in people’s lives,” he adds. The typefaces are Vercel’s Geist, a sans serif, and its monospaced companion Geist Mono. Their “simplicity counteracts the brand’s bold use of pink, the attitudinal tone of voice and art direction that is full of life,” he tells us. Geist Mono sets the detail-focused copy on oral health and the microbiome.\n\nFor the verbal identity, Unfound created a tone-of-voice framework and the messaging for Thredy’s website and products. “We played with the idea of joy for a while, the notion that clean teeth make you want to smile. But to land a brand of stand-out self-care, we needed more substance than polished surface-level smiles,” Topham notes. “Thredy needed a confident opinion; ‘Live life without your mouth shut’ is a line to capture that attitude. It provokes a rebellious spirit that encourages people to stand out, floss in public without hesitation but also understanding why flossing is so important for their oral health.”\n\nTopham pitched the matchbox-style case that holds Thredy’s 30 flossers, and Unfound developed the pack through to print-ready production. “Current flosser pouches are designed to live in the cabinet, but Thredy is destined to live outside of the bathroom. The matchbox format encourages sharing, and came from our research into restaurants, work bags and all the everyday moments we wanted Thredy to show up in,” he explains. “We used an off-white stock to provide a mature feel, but added a spot gloss to the pink so that it would pop whenever we use it.” For Stewart, “the packaging allows the flossers to do the talking once the box is open, while the box finds itself a timeless design that can sit next to your premium everyday products such as Aesop and Apple.”\n\nShot on pink backdrops with a candid feel, the photography shows people flossing around food, in company. Unfound also made stop-motion sequences of the packs stacking for Thredy’s Instagram and TikTok. “Throughout the brand, we have leant into imperfections and distinctly human moments, which meant Thredy felt more suited to grainy stop motion with lens flashes, rather than slow pans and glossy CGI,” Topham concludes.",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15597944/Thredy-Unfound-Studio-01.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/Thredy-Unfound-Studio-04.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15597953/Thredy-Unfound-Studio-10.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15597946/Thredy-Unfound-Studio-03.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/Thredy-Unfound-Studio-13.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15597949/Thredy-Unfound-Studio-06.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15597952/Thredy-Unfound-Studio-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15598002/Thredy-Unfound-Studio-14.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/unfound-takes-oral-health-brand-thredy-out-of-the-bathroom-cabinet/_2000xAUTO_crop_center-center_85_none/15597955/Thredy-Unfound-Studio-12.webp"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/raws-identity-for-tunel-studio-is-inspired-by-racing-and-road-signage",
       "titleOriginal": ".raw’s identity for Tunel Studio is inspired by racing and road signage",
       "textOriginal": "Tunel Studio is a Webflow agency that designs, builds and optimises high-performance websites for tech companies. It’s the first Webflow Premium Partner in Bosnia and Herzegovina, with more than 85 projects behind it for clients across the UK, the US and the DACH region of Germany, Austria and Switzerland. Ljubljana-based branding and marketing studio .raw designed the agency’s identity, brand guidelines and website.\n\nTunel Studio’s five brand values are high-end, efficient, serious, limitless and trustworthy. Asked which of them mattered most going into the work with .raw, the agency’s CEO Nemanja Janjic tells us, “Trustworthy, without hesitation. The other four you can show. Trust has to be earned before anyone gives you the chance to show anything. We are a small team from Banja Luka asking companies in Munich, London and New York to hand over their most visible asset. The identity had to close that distance in seconds: serious enough that nobody asks where we are from, confident enough that nobody asks whether we can.”",
@@ -4476,152 +4601,6 @@ const snapshot={
         {
           "type": "image",
           "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/omois-identity-for-eclipse-space-looks-back-to-the-apollo-programme/_2000xAUTO_crop_center-center_85_none/15587469/Eclipse-Space-Omoi-17.webp"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible",
-      "titleOriginal": "How .raw reworked STOW’s identity to make its coffee roasting visible",
-      "textOriginal": "Founded in 2015, STOW is a Slovenian speciality coffee company, with its roastery in Kamnik and cafés in Ljubljana. It brought in branding and marketing studio .raw to rework its existing look into an identity that would translate STOW’s scientific approach into visual form. “We reached a point where the work happening behind the scenes – the sourcing decisions, the roasting parameters, the testing – wasn’t visible in how the brand presented itself,” explains Peter Ševič from STOW. “We knew what we stood for, but the identity wasn’t carrying that across.”\n\nFor many of the team at .raw, STOW was their introduction to speciality coffee. “The guys at .raw are our friends, customers and share our love for coffee so we know that they would treat the redesign with the same rigour we bring to coffee,” Ševič notes. “At .raw, we see STOW as Slovenia’s best coffee roaster and among the best in the world,” Senior Designer Rob Svenšek tells us.",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/STOW-raw-15.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15588006/STOW-raw-15.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "Founded in 2015, STOW is a Slovenian speciality coffee company, with its roastery in Kamnik and cafés in Ljubljana. It brought in branding and marketing studio .raw to rework its existing look into an identity that would translate STOW’s scientific approach into visual form. “We reached a point where the work happening behind the scenes – the sourcing decisions, the roasting parameters, the testing – wasn’t visible in how the brand presented itself,” explains Peter Ševič from STOW. “We knew what we stood for, but the identity wasn’t carrying that across.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587457/STOW-raw-02.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "For many of the team at .raw, STOW was their introduction to speciality coffee. “The guys at .raw are our friends, customers and share our love for coffee so we know that they would treat the redesign with the same rigour we bring to coffee,” Ševič notes. “At .raw, we see STOW as Slovenia’s best coffee roaster and among the best in the world,” Senior Designer Rob Svenšek tells us."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587454/STOW-raw-05.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“We wanted to make STOW’s perfectionist mindset and scientific approach to coffee visible,” he explains. “Behind each cup are parameters, graphs, extraction data and repeated tests, but much of that work is usually hidden from the customer.” Yet, “STOW’s work ultimately leads to a sensory experience, so we also had to make room for flavour. The challenge was to express STOW’s depth of knowledge in a way that felt approachable, whether someone encountered the brand on a café menu, a bag or a catalogue.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587998/STOW-raw-11.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15588004/STOW-raw-13-v2.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": ".raw kept STOW’s symbol, a stylised outline of the historic STOL factory and its chimney in Kamnik, where the brand was founded. The mark has been with STOW since the beginning. “We weren’t interested in erasing that history,” Ševič details. “The redesign gave it a stronger context: better typography, a more consistent system, a clearer logic. The mark stayed, but everything around it was built to make it work harder.” .raw also created a new wordmark built on clean geometry, an evolution of the bold uppercase sans serif STOW used before."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587453/STOW-raw-07.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587452/STOW-raw-08.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Around the mark, the system draws on coffee roasting documentation, with its graphs, parameters and structured layouts. “That reference shaped both the character of the identity and how it works,” Svenšek explains. “The typography gives it a precise, technical voice, while the layouts create a consistent way to organise coffee information across packaging, menus and other applications.” The primary typeface is CoType Foundry’s monospaced Aeonik Mono, set in Light for headlines and long-form text, with Medium reserved for emphasis and hierarchy. Square brackets, a device borrowed from scientific notation and data formatting, recur throughout."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587455/STOW-raw-03-v2.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587456/STOW-raw-04-v2.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The palette is white, grey and black, and the standard bags come in white or black. Colour appears only in a set of five accents, each representing a flavour profile. “The idea was to emphasise each coffee’s character and make those differences accessible, even to someone new to speciality coffee,” Svenšek tells us. “We wanted colour to encourage people to think about taste and, over time, help them recognise the profiles they enjoy. We placed the colour at the top of the bags so that, when they’re displayed on a counter, you can distinguish the flavour profiles at a glance without having to read the tasting notes.”"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/STOW-raw-09-v2.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“We wanted to balance the scientific precision of the visuals with playful copywriting, giving STOW more character and making the brand feel approachable,” Svenšek notes. “The lines are short and confident, with dry humour that never stops to explain itself.” Lines such as ‘Caffeine delivery system’ and ‘Batch-tested. 100% effective’ “borrow the authority of technical language,” he explains, while ‘Unregulated sensory experience’ and ‘250g of pure bliss’ “bring in the pleasure underneath.” The same voice appears on the merch, with t-shirts reading ‘EXPERIMENT NO. 100G.’ “Together, the lines treat coffee as an experiment in emotion and perception, giving STOW a voice that can move between precise product information and more provocative brand statements.”"
-        },
-        {
-          "type": "iframe",
-          "url": "https://player.vimeo.com/video/1245869601?autoplay=0&loop=1&autopause=1&dnt=1"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "STOW Rare, a small selection of premium coffees, comes in metallic, embossed packaging that references laboratory materials, using the same typography and structured layouts as the mainline range. “The materials ask you to slow down before you even open the bag,” Ševič concludes."
-        }
-      ],
-      "caseStudyText": "Founded in 2015, STOW is a Slovenian speciality coffee company, with its roastery in Kamnik and cafés in Ljubljana. It brought in branding and marketing studio .raw to rework its existing look into an identity that would translate STOW’s scientific approach into visual form. “We reached a point where the work happening behind the scenes – the sourcing decisions, the roasting parameters, the testing – wasn’t visible in how the brand presented itself,” explains Peter Ševič from STOW. “We knew what we stood for, but the identity wasn’t carrying that across.”\n\nFor many of the team at .raw, STOW was their introduction to speciality coffee. “The guys at .raw are our friends, customers and share our love for coffee so we know that they would treat the redesign with the same rigour we bring to coffee,” Ševič notes. “At .raw, we see STOW as Slovenia’s best coffee roaster and among the best in the world,” Senior Designer Rob Svenšek tells us.\n\n“We wanted to make STOW’s perfectionist mindset and scientific approach to coffee visible,” he explains. “Behind each cup are parameters, graphs, extraction data and repeated tests, but much of that work is usually hidden from the customer.” Yet, “STOW’s work ultimately leads to a sensory experience, so we also had to make room for flavour. The challenge was to express STOW’s depth of knowledge in a way that felt approachable, whether someone encountered the brand on a café menu, a bag or a catalogue.”\n\n.raw kept STOW’s symbol, a stylised outline of the historic STOL factory and its chimney in Kamnik, where the brand was founded. The mark has been with STOW since the beginning. “We weren’t interested in erasing that history,” Ševič details. “The redesign gave it a stronger context: better typography, a more consistent system, a clearer logic. The mark stayed, but everything around it was built to make it work harder.” .raw also created a new wordmark built on clean geometry, an evolution of the bold uppercase sans serif STOW used before.\n\nAround the mark, the system draws on coffee roasting documentation, with its graphs, parameters and structured layouts. “That reference shaped both the character of the identity and how it works,” Svenšek explains. “The typography gives it a precise, technical voice, while the layouts create a consistent way to organise coffee information across packaging, menus and other applications.” The primary typeface is CoType Foundry’s monospaced Aeonik Mono, set in Light for headlines and long-form text, with Medium reserved for emphasis and hierarchy. Square brackets, a device borrowed from scientific notation and data formatting, recur throughout.\n\nThe palette is white, grey and black, and the standard bags come in white or black. Colour appears only in a set of five accents, each representing a flavour profile. “The idea was to emphasise each coffee’s character and make those differences accessible, even to someone new to speciality coffee,” Svenšek tells us. “We wanted colour to encourage people to think about taste and, over time, help them recognise the profiles they enjoy. We placed the colour at the top of the bags so that, when they’re displayed on a counter, you can distinguish the flavour profiles at a glance without having to read the tasting notes.”\n\n“We wanted to balance the scientific precision of the visuals with playful copywriting, giving STOW more character and making the brand feel approachable,” Svenšek notes. “The lines are short and confident, with dry humour that never stops to explain itself.” Lines such as ‘Caffeine delivery system’ and ‘Batch-tested. 100% effective’ “borrow the authority of technical language,” he explains, while ‘Unregulated sensory experience’ and ‘250g of pure bliss’ “bring in the pleasure underneath.” The same voice appears on the merch, with t-shirts reading ‘EXPERIMENT NO. 100G.’ “Together, the lines treat coffee as an experiment in emotion and perception, giving STOW a voice that can move between precise product information and more provocative brand statements.”\n\nSTOW Rare, a small selection of premium coffees, comes in metallic, embossed packaging that references laboratory materials, using the same typography and structured layouts as the mainline range. “The materials ask you to slow down before you even open the bag,” Ševič concludes.",
-      "caseStudyMedia": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15588006/STOW-raw-15.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587457/STOW-raw-02.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587454/STOW-raw-05.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587998/STOW-raw-11.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15588004/STOW-raw-13-v2.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587453/STOW-raw-07.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587452/STOW-raw-08.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587455/STOW-raw-03-v2.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/_2000xAUTO_crop_center-center_85_none/15587456/STOW-raw-04-v2.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-raw-reworked-stows-identity-to-make-its-coffee-roasting-visible/STOW-raw-09-v2.mp4"
-        },
-        {
-          "type": "iframe",
-          "url": "https://player.vimeo.com/video/1245869601?autoplay=0&loop=1&autopause=1&dnt=1"
         }
       ]
     }
