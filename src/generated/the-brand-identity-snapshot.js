@@ -7,6 +7,167 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users",
+      "titleOriginal": "Serviceplan Innovation and Bolt improve maps for wheelchair users",
+      "textOriginal": "Wheels4Wheels turns e-scooter data into better maps for wheelchair users. It was developed by Serviceplan Innovation , the R&D arm of Serviceplan Group, in collaboration with 1ar labs and Bolt , the mobility platform with ride-hailing, scooter and e-bike rentals, car-sharing and food delivery in more than 50 countries. The project was piloted in Tallinn, Estonia, where Bolt is headquartered, and introduced through a media campaign.\n\nFor 80 million wheelchair users worldwide, rough ground causes chronic pain, and 83% say planning trips around accessibility adds anxiety. Some navigation apps give information on the accessibility of places, but they cannot route wheelchair users through the space in between, because even in well-mapped cities, surface-quality data is less than 15% complete.",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15596753.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-02.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "Wheels4Wheels turns e-scooter data into better maps for wheelchair users. It was developed by Serviceplan Innovation , the R&D arm of Serviceplan Group, in collaboration with 1ar labs and Bolt , the mobility platform with ride-hailing, scooter and e-bike rentals, car-sharing and food delivery in more than 50 countries. The project was piloted in Tallinn, Estonia, where Bolt is headquartered, and introduced through a media campaign."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/_2000xAUTO_crop_center-center_85_none/15596752/Wheels4Wheels-Serviceplan-Innovation-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "For 80 million wheelchair users worldwide, rough ground causes chronic pain, and 83% say planning trips around accessibility adds anxiety. Some navigation apps give information on the accessibility of places, but they cannot route wheelchair users through the space in between, because even in well-mapped cities, surface-quality data is less than 15% complete."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-03.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“It started as an open R&D question. Our scooters already collect sensor data for day-to-day operations, safety and product improvement. What else could we learn from that data, and could it be useful to people who never ride our scooters?” explains Bolt’s Director of Vehicles Ardo Reinsalu. Those sensors include accelerometers, gyroscopes and cameras. Serviceplan Innovation identified a practical use for their readings: estimating how smooth or rough a street is from the vibrations that a scooter picks up."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-04.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-05.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The pipeline and tools that turn those readings into surface ratings were built by 1ar labs. The ratings were checked against manual mapping and existing data in OpenStreetMap, a shared, open-source map database that routing services can draw on, including tools for wheelchair navigation. The reviewed ratings were then added to OpenStreetMap itself. “We’re not building a new app – we’re improving the maps people already use,” Reinsalu states. The data is available to map developers including Apple and Microsoft, and flows automatically into apps such as OpenRouteService. Both the data and the tools are open, so any map developer, city or fleet operator can use them. The Tallinn pilot covered 550km across every district of the city, processing 40.5 million accelerometer readings into 66,088 surface ratings and increasing the surface-quality information available there by 26%."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-06.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-07.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The engineers at Bolt and 1ar labs took the creative team through the process early on, from how scooter rides are matched to streets to how the vibrations recorded on a ride become a surface rating. “Once we understood the process, we could use the maps, legend and visual identity to explain it to someone who simply wants to know what kind of surface to expect along a route,” details Serviceplan Group’s Global Executive Creative Director Franz Röppischer. Serviceplan Innovation chose five colours to stand out against the dark Bolt green of the media campaign – green for Excellent, light green for Good, pale yellow for Intermediate, pale pink for Bad and bright pink for Very Bad. “We stayed away from the usual traffic-light colours because the presence of a rating mattered in its own right. On streets where the map had no surface information before, a colour tells you both that there’s now a rating and what kind of surface you might encounter. Even a ‘Very Bad’ rating gives you something useful to go on when planning a route,” he explains. Macan Stencil by type foundry TIGHTYPE was the starting point for the wordmark and for the lettering used mainly in campaign headlines. Stencil-like breaks divide its letterforms into sections, some of them coloured, each colour standing for a surface condition as it does in the ratings. “We built a small tool to customise the letterforms so the cuts and segments would feel like streets on a map,” Röppischer notes. The project’s documentation website is set in Inter and Roboto Mono."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-08.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Wheelchair users helped the creative team understand which details matter on an everyday journey, urban planners helped it work out what a street-level map could convey, and the engineers gave it a way to compare surface conditions from one street segment to the next. The website was developed by Plan.Net. Its interactive map is a demo built on sample rides in Tallinn. Mapbox let the team customise the look of the street map, which draws on OpenStreetMap data, and place the sample ratings directly on each street segment, so colour shows at a glance where the surface changes. Selecting a ride brings up its ratings and how confident the team is in each one. The street surfaces themselves appear in the campaign materials and on the website, sometimes as a texture behind a browser window with a chart of the data. “Even when you’re looking at a graph, you can see that the data came from a real street someone had ridden along,” Röppischer tells us."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-09.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The launch film follows Hendra Raud, a content creator, UX designer and wheelchair user from Tallinn, who talks about the challenges that wheelchair users and e-scooter riders share, and how scooter data could help her get around more easily. “Hearing her tell the story in her own words made it clear who we were doing the technical work for,” Röppischer explains. The fast-paced edit cuts between wheelchair users and scooter riders. “Those cuts bring your eye back to the street beneath both sets of wheels, so you can see the connection before anyone explains the technology,” he notes. As with the film, Serviceplan Innovation took a documentary approach to the photography, working with Tallinn-based photojournalist Kiur Kaasik to show everyday journeys through the city as wheelchair users and scooter riders make them. Wide views place people in their surroundings, from the Old Town and park paths to pavements and crossings in office districts and on the outskirts. “Closer frames pick up details you might miss in a wider shot, like a kerb or the point where smooth paving gives way to cobblestones. Those details help you see how the city changes over the course of a journey,” Röppischer observes."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/_2000xAUTO_crop_center-center_85_none/15596762/Wheels4Wheels-Serviceplan-Innovation-11.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/_2000xAUTO_crop_center-center_85_none/15596761/Wheels4Wheels-Serviceplan-Innovation-10.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Wheels4Wheels is set to scale across Bolt’s more than 230,000 vehicles in more than 270 cities, and Bolt is exploring opportunities in the US, the UK, Germany and Poland. Wheelchair users and people who build routing services have given encouraging feedback, Reinsalu tells us. “In the launch comments, people kept asking when Wheels4Wheels could come to their city. We designed the pilot with that in mind from the start,” he adds."
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Serviceplan Innovation"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Serviceplan Innovation"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Macan by TIGHTYPE , Inter by Rasmus Andersson and Roboto Mono by Christian Robertson"
+        }
+      ],
+      "caseStudyText": "Wheels4Wheels turns e-scooter data into better maps for wheelchair users. It was developed by Serviceplan Innovation , the R&D arm of Serviceplan Group, in collaboration with 1ar labs and Bolt , the mobility platform with ride-hailing, scooter and e-bike rentals, car-sharing and food delivery in more than 50 countries. The project was piloted in Tallinn, Estonia, where Bolt is headquartered, and introduced through a media campaign.\n\nFor 80 million wheelchair users worldwide, rough ground causes chronic pain, and 83% say planning trips around accessibility adds anxiety. Some navigation apps give information on the accessibility of places, but they cannot route wheelchair users through the space in between, because even in well-mapped cities, surface-quality data is less than 15% complete.\n\n“It started as an open R&D question. Our scooters already collect sensor data for day-to-day operations, safety and product improvement. What else could we learn from that data, and could it be useful to people who never ride our scooters?” explains Bolt’s Director of Vehicles Ardo Reinsalu. Those sensors include accelerometers, gyroscopes and cameras. Serviceplan Innovation identified a practical use for their readings: estimating how smooth or rough a street is from the vibrations that a scooter picks up.\n\nThe pipeline and tools that turn those readings into surface ratings were built by 1ar labs. The ratings were checked against manual mapping and existing data in OpenStreetMap, a shared, open-source map database that routing services can draw on, including tools for wheelchair navigation. The reviewed ratings were then added to OpenStreetMap itself. “We’re not building a new app – we’re improving the maps people already use,” Reinsalu states. The data is available to map developers including Apple and Microsoft, and flows automatically into apps such as OpenRouteService. Both the data and the tools are open, so any map developer, city or fleet operator can use them. The Tallinn pilot covered 550km across every district of the city, processing 40.5 million accelerometer readings into 66,088 surface ratings and increasing the surface-quality information available there by 26%.\n\nThe engineers at Bolt and 1ar labs took the creative team through the process early on, from how scooter rides are matched to streets to how the vibrations recorded on a ride become a surface rating. “Once we understood the process, we could use the maps, legend and visual identity to explain it to someone who simply wants to know what kind of surface to expect along a route,” details Serviceplan Group’s Global Executive Creative Director Franz Röppischer. Serviceplan Innovation chose five colours to stand out against the dark Bolt green of the media campaign – green for Excellent, light green for Good, pale yellow for Intermediate, pale pink for Bad and bright pink for Very Bad. “We stayed away from the usual traffic-light colours because the presence of a rating mattered in its own right. On streets where the map had no surface information before, a colour tells you both that there’s now a rating and what kind of surface you might encounter. Even a ‘Very Bad’ rating gives you something useful to go on when planning a route,” he explains. Macan Stencil by type foundry TIGHTYPE was the starting point for the wordmark and for the lettering used mainly in campaign headlines. Stencil-like breaks divide its letterforms into sections, some of them coloured, each colour standing for a surface condition as it does in the ratings. “We built a small tool to customise the letterforms so the cuts and segments would feel like streets on a map,” Röppischer notes. The project’s documentation website is set in Inter and Roboto Mono.\n\nWheelchair users helped the creative team understand which details matter on an everyday journey, urban planners helped it work out what a street-level map could convey, and the engineers gave it a way to compare surface conditions from one street segment to the next. The website was developed by Plan.Net. Its interactive map is a demo built on sample rides in Tallinn. Mapbox let the team customise the look of the street map, which draws on OpenStreetMap data, and place the sample ratings directly on each street segment, so colour shows at a glance where the surface changes. Selecting a ride brings up its ratings and how confident the team is in each one. The street surfaces themselves appear in the campaign materials and on the website, sometimes as a texture behind a browser window with a chart of the data. “Even when you’re looking at a graph, you can see that the data came from a real street someone had ridden along,” Röppischer tells us.\n\nThe launch film follows Hendra Raud, a content creator, UX designer and wheelchair user from Tallinn, who talks about the challenges that wheelchair users and e-scooter riders share, and how scooter data could help her get around more easily. “Hearing her tell the story in her own words made it clear who we were doing the technical work for,” Röppischer explains. The fast-paced edit cuts between wheelchair users and scooter riders. “Those cuts bring your eye back to the street beneath both sets of wheels, so you can see the connection before anyone explains the technology,” he notes. As with the film, Serviceplan Innovation took a documentary approach to the photography, working with Tallinn-based photojournalist Kiur Kaasik to show everyday journeys through the city as wheelchair users and scooter riders make them. Wide views place people in their surroundings, from the Old Town and park paths to pavements and crossings in office districts and on the outskirts. “Closer frames pick up details you might miss in a wider shot, like a kerb or the point where smooth paving gives way to cobblestones. Those details help you see how the city changes over the course of a journey,” Röppischer observes.\n\nWheels4Wheels is set to scale across Bolt’s more than 230,000 vehicles in more than 270 cities, and Bolt is exploring opportunities in the US, the UK, Germany and Poland. Wheelchair users and people who build routing services have given encouraging feedback, Reinsalu tells us. “In the launch comments, people kept asking when Wheels4Wheels could come to their city. We designed the pilot with that in mind from the start,” he adds.\n\nServiceplan Innovation\n\nServiceplan Innovation\n\nMacan by TIGHTYPE , Inter by Rasmus Andersson and Roboto Mono by Christian Robertson",
+      "caseStudyMedia": [
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-02.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/_2000xAUTO_crop_center-center_85_none/15596752/Wheels4Wheels-Serviceplan-Innovation-01.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-03.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-04.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-05.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-06.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-07.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-08.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/Wheels4Wheels-Serviceplan-Innovation-09.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/_2000xAUTO_crop_center-center_85_none/15596762/Wheels4Wheels-Serviceplan-Innovation-11.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users/_2000xAUTO_crop_center-center_85_none/15596761/Wheels4Wheels-Serviceplan-Innovation-10.webp"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/old-meets-new-in-walk-a-thoughts-identity-for-earplug-brand-gob",
       "titleOriginal": "Old meets new in Walk A Thought’s identity for earplug brand Gob",
       "textOriginal": "Gob makes bio-based, compostable replacements for everyday single-use products, starting with earplugs and an accompanying carrier case. The company is a team of material scientists and industrial designers who use proprietary materials instead of petrochemicals, making the products non-toxic. They are invented in California, grown in Northern Europe and manufactured in the USA. Founder & CEO Lauryn Menard first hired Walk A Thought in 2018, when she was Director of Product at another company, to help build out that company’s consumer line. For Gob, she commissioned the studio to design the identity, packaging graphics and website, and to art direct the photography. “They work across fashion, tech and a bunch of other worlds, so I knew they’d see things we wouldn’t. That’s exactly why I brought them back for Gob,” she tells us.\n\nMenard wanted people to feel “that the things we make are simple to use, made for real people and backed by science.” “We wanted Gob to be a name people could trust for single-use body care. Biomaterials are a huge part of how we get there, but I think what we leave out is often more relatable than what goes in,” she adds. Within that category, Gob is planning swaps for long-standing sleep and performance staples next, as well as new takes on a few recovery tools.",
@@ -4174,267 +4335,6 @@ const snapshot={
         {
           "type": "image",
           "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589105/Teamtailor-Teamtailor-15.webp"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand",
-      "titleOriginal": "How Kateryna Valterson designed YŪRA, a self-initiated matcha brand",
-      "textOriginal": "YŪRA is a self-initiated brand of ceremonial matcha, created by Germany-based brand and graphic designer Kateryna Valterson , who designed its identity, handwritten logotype, packaging, typography and layout.\n\n“It began as a response to the idea of matcha being seen as something purely traditional,” she explains. “Matcha has long travelled far beyond Japan and become part of everyday life around the world, and I wanted to capture exactly that feeling: a contemporary, modern kind of luxury that still respects the ceremony behind the tea. I’m always drawn to exploring unexpected, non-obvious combinations, and this project grew out of my own curiosity about how tradition and modernity can live inside one brand.”",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/YURA-Kateryna-Valterson-01.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588305/YURA-Kateryna-Valterson-01.webp"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "YŪRA is a self-initiated brand of ceremonial matcha, created by Germany-based brand and graphic designer Kateryna Valterson , who designed its identity, handwritten logotype, packaging, typography and layout."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588306/YURA-Kateryna-Valterson-02.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“It began as a response to the idea of matcha being seen as something purely traditional,” she explains. “Matcha has long travelled far beyond Japan and become part of everyday life around the world, and I wanted to capture exactly that feeling: a contemporary, modern kind of luxury that still respects the ceremony behind the tea. I’m always drawn to exploring unexpected, non-obvious combinations, and this project grew out of my own curiosity about how tradition and modernity can live inside one brand.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588307/YURA-Kateryna-Valterson-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588308/YURA-Kateryna-Valterson-04.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The name had to be “short and easy to remember for non-Japanese speakers, while still having roots in Japanese culture,” she adds. YŪRA has no single widely accepted meaning in Japanese, since that depends on the characters used to write it. Written with certain characters, it can suggest calm and balance."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588309/YURA-Kateryna-Valterson-05.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588310/YURA-Kateryna-Valterson-06.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Valterson drew around 10 versions of the logotype by hand, then explored similar typefaces in Illustrator, and built the final logotype from a customised version of Adobe Handwriting. “I wanted the logotype to be delicate and understated, almost quiet, so that it communicates craftsmanship, individuality and tradition without shouting,” she tells us. “It also needed contrast: the soft, human line of the logotype is meant to sit against the cool, precise surface of the packaging.” Valterson chose stainless-steel tins, which “carry the modern side of the brand.” The labels are designed to be printed on matte paper, which “brings a feeling of natural materials and authenticity,” she adds. “That combination of warm paper and cool metal became the core idea of the packaging.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588311/YURA-Kateryna-Valterson-07.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588312/YURA-Kateryna-Valterson-08.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The labels distinguish three blends: Nishio, Yame and Uji. “The palette was restrained from the very beginning, so the work was really about shades rather than bold colour changes,” Valterson details. Nishio came first as “the base of a balanced, everyday matcha” and has a calm grey label. Yame, with a silkier, more umami flavour, has a soft blue label, and the first-harvest Uji has a soft green one. “Each colour is quiet on its own, but together they form a family that is easy to tell apart without breaking the minimalist feel,” she notes."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588313/YURA-Kateryna-Valterson-09.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The typography on the labels is minimal, with a line in Japanese at the bottom of each tin that translates as “Japanese tradition – a daily ritual.” “Although I wanted to bring a more modern atmosphere to matcha, it was important to me that consumers don’t forget where it comes from. The Japanese text adds authenticity and character to the packaging, and it quietly connects the contemporary design to the cultural roots of matcha.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588314/YURA-Kateryna-Valterson-10.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588315/YURA-Kateryna-Valterson-11.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "For Valterson, “the identity of a quality packaging brand should live far beyond the packaging itself.” A poster in a similar minimalist style gives the brand “a presence of its own.” A keyring with a matcha whisk “expands the identity into something people can carry with them, and it presents matcha as a daily attribute for the younger generation rather than something reserved for special occasions,” she concludes."
-        }
-      ],
-      "caseStudyText": "YŪRA is a self-initiated brand of ceremonial matcha, created by Germany-based brand and graphic designer Kateryna Valterson , who designed its identity, handwritten logotype, packaging, typography and layout.\n\n“It began as a response to the idea of matcha being seen as something purely traditional,” she explains. “Matcha has long travelled far beyond Japan and become part of everyday life around the world, and I wanted to capture exactly that feeling: a contemporary, modern kind of luxury that still respects the ceremony behind the tea. I’m always drawn to exploring unexpected, non-obvious combinations, and this project grew out of my own curiosity about how tradition and modernity can live inside one brand.”\n\nThe name had to be “short and easy to remember for non-Japanese speakers, while still having roots in Japanese culture,” she adds. YŪRA has no single widely accepted meaning in Japanese, since that depends on the characters used to write it. Written with certain characters, it can suggest calm and balance.\n\nValterson drew around 10 versions of the logotype by hand, then explored similar typefaces in Illustrator, and built the final logotype from a customised version of Adobe Handwriting. “I wanted the logotype to be delicate and understated, almost quiet, so that it communicates craftsmanship, individuality and tradition without shouting,” she tells us. “It also needed contrast: the soft, human line of the logotype is meant to sit against the cool, precise surface of the packaging.” Valterson chose stainless-steel tins, which “carry the modern side of the brand.” The labels are designed to be printed on matte paper, which “brings a feeling of natural materials and authenticity,” she adds. “That combination of warm paper and cool metal became the core idea of the packaging.”\n\nThe labels distinguish three blends: Nishio, Yame and Uji. “The palette was restrained from the very beginning, so the work was really about shades rather than bold colour changes,” Valterson details. Nishio came first as “the base of a balanced, everyday matcha” and has a calm grey label. Yame, with a silkier, more umami flavour, has a soft blue label, and the first-harvest Uji has a soft green one. “Each colour is quiet on its own, but together they form a family that is easy to tell apart without breaking the minimalist feel,” she notes.\n\nThe typography on the labels is minimal, with a line in Japanese at the bottom of each tin that translates as “Japanese tradition – a daily ritual.” “Although I wanted to bring a more modern atmosphere to matcha, it was important to me that consumers don’t forget where it comes from. The Japanese text adds authenticity and character to the packaging, and it quietly connects the contemporary design to the cultural roots of matcha.”\n\nFor Valterson, “the identity of a quality packaging brand should live far beyond the packaging itself.” A poster in a similar minimalist style gives the brand “a presence of its own.” A keyring with a matcha whisk “expands the identity into something people can carry with them, and it presents matcha as a daily attribute for the younger generation rather than something reserved for special occasions,” she concludes.",
-      "caseStudyMedia": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588305/YURA-Kateryna-Valterson-01.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588306/YURA-Kateryna-Valterson-02.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588307/YURA-Kateryna-Valterson-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588308/YURA-Kateryna-Valterson-04.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588309/YURA-Kateryna-Valterson-05.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588310/YURA-Kateryna-Valterson-06.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588311/YURA-Kateryna-Valterson-07.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588312/YURA-Kateryna-Valterson-08.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588313/YURA-Kateryna-Valterson-09.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588314/YURA-Kateryna-Valterson-10.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-kateryna-valterson-designed-y%C5%ABra-a-self-initiated-matcha-brand/_2000xAUTO_crop_center-center_85_none/15588315/YURA-Kateryna-Valterson-11.webp"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity",
-      "titleOriginal": "Hochburg brings together pizza and hip-hop in L’Artista’s identity",
-      "textOriginal": "L’Artista is a Neapolitan pizza brand in Stuttgart, Germany, shaped by the personality and social media presence of its Founder & Owner, Nico Zingariello. In 2022, while he was still running L’Artista inside his family’s restaurant, he asked Stuttgart-based design agency Hochburg to create its identity. In 2025, the agency brought that identity into the restaurant he opened in the city centre.\n\n“The name was there. The pizza was there. I’d even made a logo myself. But I knew this thing could go much further,” Zingariello tells us. “We built the wordmark and visual language with the future of L’Artista in mind, including more than one location,” explains Hochburg’s Co-founder & Creative Director Florian Boyd.",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15587855.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/LArtista-Hochburg-01-v2.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "L’Artista is a Neapolitan pizza brand in Stuttgart, Germany, shaped by the personality and social media presence of its Founder & Owner, Nico Zingariello. In 2022, while he was still running L’Artista inside his family’s restaurant, he asked Stuttgart-based design agency Hochburg to create its identity. In 2025, the agency brought that identity into the restaurant he opened in the city centre."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/_2000xAUTO_crop_center-center_85_none/15588194/LArtista-Hochburg-14.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“The name was there. The pizza was there. I’d even made a logo myself. But I knew this thing could go much further,” Zingariello tells us. “We built the wordmark and visual language with the future of L’Artista in mind, including more than one location,” explains Hochburg’s Co-founder & Creative Director Florian Boyd."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/LArtista-Hochburg-13-v2.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/LArtista-Hochburg-05.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "“We quickly discovered a shared love for hip-hop, old MTV graphics and the raw visual culture of New York streets. We liked the contrast between that energy and traditional Neapolitan pizza-making.” Instead of familiar Italian restaurant cues, the agency used expressive lettering, wide type and bold, direct compositions across the identity. “We weren’t trying to recreate a New York pizza shop in Stuttgart. We wanted something that felt like Nico,” Boyd adds."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/LArtista-Hochburg-04-v2.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The bold, deliberately scrawled wordmark was custom-drawn in Adobe Illustrator in several versions that subtly shift in proportion and shape. “Much like the pizzas themselves, no two versions are exactly alike,” the agency notes. The wordmark has no fixed crop, so any version can be scaled, pushed beyond an edge or reduced to fragments to suit the format. Motion was part of the idea from the start, and Boyd’s first test was a rough stop-motion GIF that flicked through the different hand-drawn versions. “It showed that the lettering could keep changing shape and still be recognisable,” Boyd details. Motion designer Nadine Klumpp took that sketch further, making the animation more precise for use in video and on social media."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/LArtista-Hochburg-10-v2.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/_2000xAUTO_crop_center-center_85_none/15587856/LArtista-Hochburg-02.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Multype Studio’s wide and bold Rekind Expanded has been part of the identity from the beginning, used for headlines and short, direct statements in contrast to the hand-drawn wordmark. For the move into the city centre, Hochburg added Letters from Sweden’s Ivar Mono to the typography, replacing the secondary typeface that had been in place since 2022. “Its more restrained character balances the louder elements without changing the identity’s overall feel,” Boyd explains. On the pizza box, the wordmark runs off the edges, and the line ‘Came for the vibe, stayed for the pizza’ sits on the lid. “Designed for the new restaurant, its oversized lettering turns the box into something people carry through the city almost like a fashion-store bag,” he tells us."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/LArtista-Hochburg-06-v2.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/_2000xAUTO_crop_center-center_85_none/15587863/LArtista-Hochburg-09.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The imagery and video by photographer Felix Schlenker were shot mostly on the streets around the city-centre restaurant, with Zingariello in front of the camera. “The restaurant is the statement. The boxes, the big menus on the walls, the shirts, the merch. Sometimes it feels more like a little hip-hop label than a pizzeria,” he concludes."
-        }
-      ],
-      "caseStudyText": "L’Artista is a Neapolitan pizza brand in Stuttgart, Germany, shaped by the personality and social media presence of its Founder & Owner, Nico Zingariello. In 2022, while he was still running L’Artista inside his family’s restaurant, he asked Stuttgart-based design agency Hochburg to create its identity. In 2025, the agency brought that identity into the restaurant he opened in the city centre.\n\n“The name was there. The pizza was there. I’d even made a logo myself. But I knew this thing could go much further,” Zingariello tells us. “We built the wordmark and visual language with the future of L’Artista in mind, including more than one location,” explains Hochburg’s Co-founder & Creative Director Florian Boyd.\n\n“We quickly discovered a shared love for hip-hop, old MTV graphics and the raw visual culture of New York streets. We liked the contrast between that energy and traditional Neapolitan pizza-making.” Instead of familiar Italian restaurant cues, the agency used expressive lettering, wide type and bold, direct compositions across the identity. “We weren’t trying to recreate a New York pizza shop in Stuttgart. We wanted something that felt like Nico,” Boyd adds.\n\nThe bold, deliberately scrawled wordmark was custom-drawn in Adobe Illustrator in several versions that subtly shift in proportion and shape. “Much like the pizzas themselves, no two versions are exactly alike,” the agency notes. The wordmark has no fixed crop, so any version can be scaled, pushed beyond an edge or reduced to fragments to suit the format. Motion was part of the idea from the start, and Boyd’s first test was a rough stop-motion GIF that flicked through the different hand-drawn versions. “It showed that the lettering could keep changing shape and still be recognisable,” Boyd details. Motion designer Nadine Klumpp took that sketch further, making the animation more precise for use in video and on social media.\n\nMultype Studio’s wide and bold Rekind Expanded has been part of the identity from the beginning, used for headlines and short, direct statements in contrast to the hand-drawn wordmark. For the move into the city centre, Hochburg added Letters from Sweden’s Ivar Mono to the typography, replacing the secondary typeface that had been in place since 2022. “Its more restrained character balances the louder elements without changing the identity’s overall feel,” Boyd explains. On the pizza box, the wordmark runs off the edges, and the line ‘Came for the vibe, stayed for the pizza’ sits on the lid. “Designed for the new restaurant, its oversized lettering turns the box into something people carry through the city almost like a fashion-store bag,” he tells us.\n\nThe imagery and video by photographer Felix Schlenker were shot mostly on the streets around the city-centre restaurant, with Zingariello in front of the camera. “The restaurant is the statement. The boxes, the big menus on the walls, the shirts, the merch. Sometimes it feels more like a little hip-hop label than a pizzeria,” he concludes.",
-      "caseStudyMedia": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/LArtista-Hochburg-01-v2.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/_2000xAUTO_crop_center-center_85_none/15588194/LArtista-Hochburg-14.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/LArtista-Hochburg-13-v2.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/LArtista-Hochburg-05.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/LArtista-Hochburg-04-v2.mp4"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/LArtista-Hochburg-10-v2.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/_2000xAUTO_crop_center-center_85_none/15587856/LArtista-Hochburg-02.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/LArtista-Hochburg-06-v2.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/hochburg-brings-together-pizza-and-hip-hop-in-lartistas-identity/_2000xAUTO_crop_center-center_85_none/15587863/LArtista-Hochburg-09.webp"
         }
       ]
     }
