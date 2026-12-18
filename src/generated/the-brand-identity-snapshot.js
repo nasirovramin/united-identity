@@ -7,6 +7,165 @@ const snapshot={
   },
   "items": [
     {
+      "canonicalUrl": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity",
+      "titleOriginal": "AREA 17 draws on the history of contracts for Spellbook’s identity",
+      "textOriginal": "Spellbook began as a Microsoft Word add-in for contract drafting and review but has since grown into an AI platform that manages contracts autonomously – with more than 5,000 in-house teams and law firms using it. Paris and New York-based agency AREA 17 , whose earlier AI clients include OpenAI and ElevenLabs, was commissioned to rebrand it, working across strategy, identity and product, with motion design by Thru.\n\n“We came to AREA 17 to mature our brand,” explains Spellbook’s Creative Director Grace Walker. “As we started to gain traction with an enterprise audience, we needed to refine our positioning and expand our identity. We also wanted to find more opportunities to tie our magic name into our brand world, and to build a sense of power in contrast to the playfulness of our previous identity.” Legal AI was filling with new players every day, and Spellbook’s brand did not reflect the size of its customer base or the scale of its ambitions. The brief asked for a premium brand that could cut through, a market position that would set Spellbook apart from its competitors and a strategy that would appeal to non-legal teams and enterprise. AREA 17’s answer was to take Spellbook beyond legal AI into contract AI, a broader category.",
+      "agency": "",
+      "media": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-01.jpg"
+        }
+      ],
+      "hasCaseStudy": true,
+      "caseStudyBlocks": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/_2000xAUTO_crop_center-center_85_none/15598378/Spellbook-AREA-17-01.webp"
+        },
+        {
+          "type": "text",
+          "tag": "h2",
+          "text": "Spellbook began as a Microsoft Word add-in for contract drafting and review but has since grown into an AI platform that manages contracts autonomously – with more than 5,000 in-house teams and law firms using it. Paris and New York-based agency AREA 17 , whose earlier AI clients include OpenAI and ElevenLabs, was commissioned to rebrand it, working across strategy, identity and product, with motion design by Thru."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-15-v2.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“We came to AREA 17 to mature our brand,” explains Spellbook’s Creative Director Grace Walker. “As we started to gain traction with an enterprise audience, we needed to refine our positioning and expand our identity. We also wanted to find more opportunities to tie our magic name into our brand world, and to build a sense of power in contrast to the playfulness of our previous identity.” Legal AI was filling with new players every day, and Spellbook’s brand did not reflect the size of its customer base or the scale of its ambitions. The brief asked for a premium brand that could cut through, a market position that would set Spellbook apart from its competitors and a strategy that would appeal to non-legal teams and enterprise. AREA 17’s answer was to take Spellbook beyond legal AI into contract AI, a broader category."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/_2000xAUTO_crop_center-center_85_none/15598380/Spellbook-AREA-17-03.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "AREA 17 points out that contracts are where 99% of law happens in enterprises. The move to contract AI shifts Spellbook’s attention from lawyers to everyone in a business who touches a contract – from sales and procurement to finance. “Contract AI extends our vision beyond legal teams and lets us speak to the impact we can have wherever our customers’ contracts need to move faster,” Walker notes."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-04.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The strategy is built on AREA 17’s insight that contracts are the invisible threads that tie the economy together, yet people rarely think about them. It takes 3,000 agreements to launch a rocket and 400 to run an NBA game. The agency reframed contracts from the red tape that slows business down to something essential to global commerce, expressed in one idea – ‘The world runs on contracts.’ “Legal AI predominantly lives in the world of prestige law: suits, steakhouses and the billable hour,” explains Senior Strategy Director Jassica Bouvier. “But Spellbook is different. It’s for in-house teams that get the hard work done every day. What we made needed to reflect this mindset.” AREA 17 focused instead on the commercial impact and results that enterprises care about, and set out to make the identity pragmatic, with moments for energy and character."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-02.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Contracts are among the oldest tools people use to agree with each other. They were written on clay and stone, copied by hand and later printed. The identity draws on that history. “We needed to balance the strength and stability of infrastructure with the magic and momentum of the Spellbook personality,” notes Head of Brand Thomas Squire. “The Spellbook name, the world of contracts and AI’s transformation of business gave us plenty of directions to explore,” he adds. “Many of them pulled against each other, though, and none added up to a world Spellbook could own and keep building on. So we defined the materials that exist in that world to give experimentation some logic and limits. Contract and print honour the history Spellbook is reinventing, and metal stands for modern infrastructure. What’s left out matters as much: glass, for example, was a deliberate no.”"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/_2000xAUTO_crop_center-center_85_none/15598383/Spellbook-AREA-17-06.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "“The logo, what we would later call the Spellbook Sigil, pulled us in from the start,” Walker recalls. “When we saw it in our first-round presentation, it immediately felt right. The Sigil opened the door to a late Middle Ages fantasy world that inspired elements across the identity.” Based on old documents and historic letterforms, the symbol has four readings: a double diamond for two parties coming to an agreement, a hidden hourglass for businesses moving faster, an ‘S’ for Spellbook and blackletter for a renaissance in contracts."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-07.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-08.mp4"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "Spellbook Sans is the custom workhorse typeface, and its “ruthless neutrality gives Spellbook the steady feel of infrastructure,” Squire tells us. For more expressive moments, AREA 17 created Spellbook Scribe with type foundry Sharp Type – inspired by historic contracts. It adds personality and tactility, and brings the logo’s blackletter roots into the wider identity. Scribe is a Rotunda blackletter, and Squire describes how “its rounder forms and fine hairlines feel more modern than the angular Textura and Fraktur styles most people know.” Its letterforms include geometric diamonds that echo the Sigil and the diamonds used across the system."
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/_2000xAUTO_crop_center-center_85_none/15598386/Spellbook-AREA-17-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/_2000xAUTO_crop_center-center_85_none/15598387/Spellbook-AREA-17-10.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "The palette mixes old paper and ink with industrial metals, which appear in the secondary colours as Ore, Copper, Iron and Pewter. A vibrant green is the hero colour, chosen to suggest replacing red tape with green lights. “Go-ahead green brings modern progress and momentum, while the metals feel calmer and more historical,” Squire explains. The illustration style came out of a long, experimental process that combined the grainy print texture of old contracts with the metals of modern infrastructure."
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-11.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/_2000xAUTO_crop_center-center_85_none/15598389/Spellbook-AREA-17-12.webp"
+        },
+        {
+          "type": "text",
+          "tag": "p",
+          "text": "In the product, the Sigil is the signal for every agentic action – each task Spellbook’s AI carries out on its own. “The shapes that build the mark became a language for motion,” Squire details. “The two diamonds meet to show a comparison against market data, or they pass through the centre rapidly during automated intake and review along with many other states.” The hero green takes a prominent role in active states, to suggest momentum and attract attention. Outside the product, Scribe leads in content such as blog posts and social and digital ads, where the brand needs to be at its loudest. It also set the tone for Spellbook’s first out-of-home campaign, which launched the rebrand. “So much of the brand’s personality is inspired by the precision and rigour our customers bring to their work,” Walker concludes."
+        }
+      ],
+      "caseStudyText": "Spellbook began as a Microsoft Word add-in for contract drafting and review but has since grown into an AI platform that manages contracts autonomously – with more than 5,000 in-house teams and law firms using it. Paris and New York-based agency AREA 17 , whose earlier AI clients include OpenAI and ElevenLabs, was commissioned to rebrand it, working across strategy, identity and product, with motion design by Thru.\n\n“We came to AREA 17 to mature our brand,” explains Spellbook’s Creative Director Grace Walker. “As we started to gain traction with an enterprise audience, we needed to refine our positioning and expand our identity. We also wanted to find more opportunities to tie our magic name into our brand world, and to build a sense of power in contrast to the playfulness of our previous identity.” Legal AI was filling with new players every day, and Spellbook’s brand did not reflect the size of its customer base or the scale of its ambitions. The brief asked for a premium brand that could cut through, a market position that would set Spellbook apart from its competitors and a strategy that would appeal to non-legal teams and enterprise. AREA 17’s answer was to take Spellbook beyond legal AI into contract AI, a broader category.\n\nAREA 17 points out that contracts are where 99% of law happens in enterprises. The move to contract AI shifts Spellbook’s attention from lawyers to everyone in a business who touches a contract – from sales and procurement to finance. “Contract AI extends our vision beyond legal teams and lets us speak to the impact we can have wherever our customers’ contracts need to move faster,” Walker notes.\n\nThe strategy is built on AREA 17’s insight that contracts are the invisible threads that tie the economy together, yet people rarely think about them. It takes 3,000 agreements to launch a rocket and 400 to run an NBA game. The agency reframed contracts from the red tape that slows business down to something essential to global commerce, expressed in one idea – ‘The world runs on contracts.’ “Legal AI predominantly lives in the world of prestige law: suits, steakhouses and the billable hour,” explains Senior Strategy Director Jassica Bouvier. “But Spellbook is different. It’s for in-house teams that get the hard work done every day. What we made needed to reflect this mindset.” AREA 17 focused instead on the commercial impact and results that enterprises care about, and set out to make the identity pragmatic, with moments for energy and character.\n\nContracts are among the oldest tools people use to agree with each other. They were written on clay and stone, copied by hand and later printed. The identity draws on that history. “We needed to balance the strength and stability of infrastructure with the magic and momentum of the Spellbook personality,” notes Head of Brand Thomas Squire. “The Spellbook name, the world of contracts and AI’s transformation of business gave us plenty of directions to explore,” he adds. “Many of them pulled against each other, though, and none added up to a world Spellbook could own and keep building on. So we defined the materials that exist in that world to give experimentation some logic and limits. Contract and print honour the history Spellbook is reinventing, and metal stands for modern infrastructure. What’s left out matters as much: glass, for example, was a deliberate no.”\n\n“The logo, what we would later call the Spellbook Sigil, pulled us in from the start,” Walker recalls. “When we saw it in our first-round presentation, it immediately felt right. The Sigil opened the door to a late Middle Ages fantasy world that inspired elements across the identity.” Based on old documents and historic letterforms, the symbol has four readings: a double diamond for two parties coming to an agreement, a hidden hourglass for businesses moving faster, an ‘S’ for Spellbook and blackletter for a renaissance in contracts.\n\nSpellbook Sans is the custom workhorse typeface, and its “ruthless neutrality gives Spellbook the steady feel of infrastructure,” Squire tells us. For more expressive moments, AREA 17 created Spellbook Scribe with type foundry Sharp Type – inspired by historic contracts. It adds personality and tactility, and brings the logo’s blackletter roots into the wider identity. Scribe is a Rotunda blackletter, and Squire describes how “its rounder forms and fine hairlines feel more modern than the angular Textura and Fraktur styles most people know.” Its letterforms include geometric diamonds that echo the Sigil and the diamonds used across the system.\n\nThe palette mixes old paper and ink with industrial metals, which appear in the secondary colours as Ore, Copper, Iron and Pewter. A vibrant green is the hero colour, chosen to suggest replacing red tape with green lights. “Go-ahead green brings modern progress and momentum, while the metals feel calmer and more historical,” Squire explains. The illustration style came out of a long, experimental process that combined the grainy print texture of old contracts with the metals of modern infrastructure.\n\nIn the product, the Sigil is the signal for every agentic action – each task Spellbook’s AI carries out on its own. “The shapes that build the mark became a language for motion,” Squire details. “The two diamonds meet to show a comparison against market data, or they pass through the centre rapidly during automated intake and review along with many other states.” The hero green takes a prominent role in active states, to suggest momentum and attract attention. Outside the product, Scribe leads in content such as blog posts and social and digital ads, where the brand needs to be at its loudest. It also set the tone for Spellbook’s first out-of-home campaign, which launched the rebrand. “So much of the brand’s personality is inspired by the precision and rigour our customers bring to their work,” Walker concludes.",
+      "caseStudyMedia": [
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/_2000xAUTO_crop_center-center_85_none/15598378/Spellbook-AREA-17-01.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-15-v2.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/_2000xAUTO_crop_center-center_85_none/15598380/Spellbook-AREA-17-03.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-04.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-02.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/_2000xAUTO_crop_center-center_85_none/15598383/Spellbook-AREA-17-06.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-07.mp4"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-08.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/_2000xAUTO_crop_center-center_85_none/15598386/Spellbook-AREA-17-09.webp"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/_2000xAUTO_crop_center-center_85_none/15598387/Spellbook-AREA-17-10.webp"
+        },
+        {
+          "type": "video",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/Spellbook-AREA-17-11.mp4"
+        },
+        {
+          "type": "image",
+          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/12/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity/_2000xAUTO_crop_center-center_85_none/15598389/Spellbook-AREA-17-12.webp"
+        }
+      ]
+    },
+    {
       "canonicalUrl": "https://the-brandidentity.com/project/serviceplan-innovation-and-bolt-improve-maps-for-wheelchair-users",
       "titleOriginal": "Serviceplan Innovation and Bolt improve maps for wheelchair users",
       "textOriginal": "Wheels4Wheels turns e-scooter data into better maps for wheelchair users. It was developed by Serviceplan Innovation , the R&D arm of Serviceplan Group, in collaboration with 1ar labs and Bolt , the mobility platform with ride-hailing, scooter and e-bike rentals, car-sharing and food delivery in more than 50 countries. The project was piloted in Tallinn, Estonia, where Bolt is headquartered, and introduced through a media campaign.\n\nFor 80 million wheelchair users worldwide, rough ground causes chronic pain, and 83% say planning trips around accessibility adds anxiety. Some navigation apps give information on the accessibility of places, but they cannot route wheelchair users through the space in between, because even in well-mapped cities, surface-quality data is less than 15% complete.",
@@ -4199,142 +4358,6 @@ const snapshot={
         {
           "type": "video",
           "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/how-never-thought-studio-rebranded-an-online-coffee-brand-for-retail/De-Koffiejongens-Never-Thought-Studio-27.mp4"
-        }
-      ]
-    },
-    {
-      "canonicalUrl": "https://the-brandidentity.com/project/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol",
-      "titleOriginal": "Teamtailor lets teamwork shape its identity, from wordmark to symbol",
-      "textOriginal": "Since 2013, Teamtailor has created technology for the people responsible for hiring, from recruiters and hiring managers to the teams that they represent. To match its growth from a Swedish start-up into a global business, its in-house team redesigned the identity system – covering the wordmark, typography, colour, imagery and graphic elements, with Ermir Peci as Creative Director. “From the beginning, we saw this as an evolution rather than a reinvention,” he tells us. “Playfulness, warmth and personality were never things we wanted to grow out of, even as the company itself was growing up.”\n\nThe identity is rooted in Teamtailor’s brand idea, ‘For hiring people,’ which has a deliberate double meaning. Read one way, it names the people that the company builds its technology for. “For us, technology has never been about replacing the human element, but about creating more room for it,” explains Co-founder & CEO Erik Andersson. Read the other way, the phrase expresses a belief in people and the opportunities that come from bringing the right individuals together. “The idea also influenced how the identity works. Rather than creating a rigid system that depends on a small group of designers to maintain it, we’ve focused on building something that people across the organisation can understand, use and contribute to,” Peci notes.",
-      "agency": "",
-      "media": [
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/_video-thumbnails/15588337.jpg"
-        }
-      ],
-      "hasCaseStudy": true,
-      "caseStudyBlocks": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/Teamtailor-Teamtailor-01.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "h2",
-          "text": "Since 2013, Teamtailor has created technology for the people responsible for hiring, from recruiters and hiring managers to the teams that they represent. To match its growth from a Swedish start-up into a global business, its in-house team redesigned the identity system – covering the wordmark, typography, colour, imagery and graphic elements, with Ermir Peci as Creative Director. “From the beginning, we saw this as an evolution rather than a reinvention,” he tells us. “Playfulness, warmth and personality were never things we wanted to grow out of, even as the company itself was growing up.”"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589100/Teamtailor-Teamtailor-10.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589099/Teamtailor-Teamtailor-09.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The identity is rooted in Teamtailor’s brand idea, ‘For hiring people,’ which has a deliberate double meaning. Read one way, it names the people that the company builds its technology for. “For us, technology has never been about replacing the human element, but about creating more room for it,” explains Co-founder & CEO Erik Andersson. Read the other way, the phrase expresses a belief in people and the opportunities that come from bringing the right individuals together. “The idea also influenced how the identity works. Rather than creating a rigid system that depends on a small group of designers to maintain it, we’ve focused on building something that people across the organisation can understand, use and contribute to,” Peci notes."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589101/Teamtailor-Teamtailor-11.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15588336/Teamtailor-Teamtailor-02.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The wordmark mixes upper and lowercase forms. “We found inspiration in two seemingly distant worlds: the historical character of handwritten lettering and the optimistic, almost romantic vision of the future expressed through technology and design during the Y2K era,” Peci details. The lowercase ‘m’ took the most exploration, going through more than 100 variations, but the wordmark’s character comes from the relationship between its letters – their proportions, spacing and rhythm, and the balance between ‘Team’ and ‘tailor.’ “There’s a natural connection to our belief in teamwork: no single letter defines the wordmark, just as no single individual defines a great team,” he adds. Teamtailor’s symbol pairs two mirrored ‘T’s, one for each half of the name, with neither taking precedence over the other. For Peci, the mirroring adds the idea that “what you put in is what you get back.” The symbol stands in for the wordmark where space is limited, such as the app icon, and appears on merchandise and simpler touchpoints."
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/Teamtailor-Teamtailor-12.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15588338/Teamtailor-Teamtailor-03.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "Pink has been part of Teamtailor’s identity since the beginning. Over the years, the company has become known, in Peci’s words, as “the pink recruitment tech company,” so the colour stayed. “Letting go of it would have meant leaving behind something that genuinely sets us apart in our category,” he explains. The palette balances two sides of Teamtailor – the clarity, reliability and confidence of a technology company, and the warmth of a company built around people. Pink represents that warmth. Yellow brings optimism and energy, and an earthy brown adds depth, grounding the brighter colours. “How colours interact, create hierarchy and perform in different contexts became just as important as the colours themselves,” Peci observes."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589103/Teamtailor-Teamtailor-13.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/Teamtailor-Teamtailor-06.mp4"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "For the typography, the in-house team looked for a typeface that could be used across the brand and product and throughout the organisation. Peci points to “a sophistication to its construction” in Archivo, an open-source grotesque by Héctor Gatti at Omnibus-Type. It’s available through Google Fonts and in Google Workspace, so everyone at Teamtailor can set presentations, documents and everyday communication in the same typeface without specialised design tools. “We saw an opportunity to create something distinctive through how we use the typeface, rather than relying on the typeface itself to do all the work. For us, that meant leaning heavily into its lighter weights,” he explains."
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589104/Teamtailor-Teamtailor-14.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589105/Teamtailor-Teamtailor-15.webp"
-        },
-        {
-          "type": "text",
-          "tag": "p",
-          "text": "The double meaning of ‘For hiring people’ also shows up in the imagery, which reflects both sides of hiring – the recruiters and the candidates. “We wanted the identity to feel human without becoming overly sentimental or illustrative,” Peci concludes."
-        }
-      ],
-      "caseStudyText": "Since 2013, Teamtailor has created technology for the people responsible for hiring, from recruiters and hiring managers to the teams that they represent. To match its growth from a Swedish start-up into a global business, its in-house team redesigned the identity system – covering the wordmark, typography, colour, imagery and graphic elements, with Ermir Peci as Creative Director. “From the beginning, we saw this as an evolution rather than a reinvention,” he tells us. “Playfulness, warmth and personality were never things we wanted to grow out of, even as the company itself was growing up.”\n\nThe identity is rooted in Teamtailor’s brand idea, ‘For hiring people,’ which has a deliberate double meaning. Read one way, it names the people that the company builds its technology for. “For us, technology has never been about replacing the human element, but about creating more room for it,” explains Co-founder & CEO Erik Andersson. Read the other way, the phrase expresses a belief in people and the opportunities that come from bringing the right individuals together. “The idea also influenced how the identity works. Rather than creating a rigid system that depends on a small group of designers to maintain it, we’ve focused on building something that people across the organisation can understand, use and contribute to,” Peci notes.\n\nThe wordmark mixes upper and lowercase forms. “We found inspiration in two seemingly distant worlds: the historical character of handwritten lettering and the optimistic, almost romantic vision of the future expressed through technology and design during the Y2K era,” Peci details. The lowercase ‘m’ took the most exploration, going through more than 100 variations, but the wordmark’s character comes from the relationship between its letters – their proportions, spacing and rhythm, and the balance between ‘Team’ and ‘tailor.’ “There’s a natural connection to our belief in teamwork: no single letter defines the wordmark, just as no single individual defines a great team,” he adds. Teamtailor’s symbol pairs two mirrored ‘T’s, one for each half of the name, with neither taking precedence over the other. For Peci, the mirroring adds the idea that “what you put in is what you get back.” The symbol stands in for the wordmark where space is limited, such as the app icon, and appears on merchandise and simpler touchpoints.\n\nPink has been part of Teamtailor’s identity since the beginning. Over the years, the company has become known, in Peci’s words, as “the pink recruitment tech company,” so the colour stayed. “Letting go of it would have meant leaving behind something that genuinely sets us apart in our category,” he explains. The palette balances two sides of Teamtailor – the clarity, reliability and confidence of a technology company, and the warmth of a company built around people. Pink represents that warmth. Yellow brings optimism and energy, and an earthy brown adds depth, grounding the brighter colours. “How colours interact, create hierarchy and perform in different contexts became just as important as the colours themselves,” Peci observes.\n\nFor the typography, the in-house team looked for a typeface that could be used across the brand and product and throughout the organisation. Peci points to “a sophistication to its construction” in Archivo, an open-source grotesque by Héctor Gatti at Omnibus-Type. It’s available through Google Fonts and in Google Workspace, so everyone at Teamtailor can set presentations, documents and everyday communication in the same typeface without specialised design tools. “We saw an opportunity to create something distinctive through how we use the typeface, rather than relying on the typeface itself to do all the work. For us, that meant leaning heavily into its lighter weights,” he explains.\n\nThe double meaning of ‘For hiring people’ also shows up in the imagery, which reflects both sides of hiring – the recruiters and the candidates. “We wanted the identity to feel human without becoming overly sentimental or illustrative,” Peci concludes.",
-      "caseStudyMedia": [
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/Teamtailor-Teamtailor-01.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589100/Teamtailor-Teamtailor-10.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589099/Teamtailor-Teamtailor-09.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589101/Teamtailor-Teamtailor-11.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15588336/Teamtailor-Teamtailor-02.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/Teamtailor-Teamtailor-12.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15588338/Teamtailor-Teamtailor-03.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589103/Teamtailor-Teamtailor-13.webp"
-        },
-        {
-          "type": "video",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/Teamtailor-Teamtailor-06.mp4"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589104/Teamtailor-Teamtailor-14.webp"
-        },
-        {
-          "type": "image",
-          "url": "https://fls-a308a4a0-40a0-4df8-8dbb-117b4b947e86.laravel.cloud/articles/2026/11/teamtailor-lets-teamwork-shape-its-identity-from-wordmark-to-symbol/_2000xAUTO_crop_center-center_85_none/15589105/Teamtailor-Teamtailor-15.webp"
         }
       ]
     }
